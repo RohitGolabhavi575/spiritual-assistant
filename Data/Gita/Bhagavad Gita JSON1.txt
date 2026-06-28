@@ -1,0 +1,1527 @@
+[
+{
+"id": "BG_1_1",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 1,
+"category": "Dharma",
+"topic": "The field of duty",
+"keywords": [
+"Kurukshetra",
+"battle",
+"duty",
+"conflict",
+"Dhritarashtra"
+],
+"verse_text": "Dhritarashtra said, 'What did my people and the sons of Pandu do when they had assembled together, eager for battle, on the holy plain of Kurukshetra, O Sanjaya?'",
+"teaching": "Life often places individuals in situations where duty and attachment come into conflict. The question sets the stage for a deeper exploration of righteousness, responsibility, and moral choice."
+},
+{
+"id": "BG_1_2",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 2,
+"category": "Career, Duty & Society",
+"topic": "Assessing challenges",
+"keywords": [
+"Duryodhana",
+"Drona",
+"leadership",
+"strategy",
+"battlefield"
+],
+"verse_text": "Sanjaya said: Having seen the army of the Pandavas drawn up in battle array, King Duryodhana approached his teacher, Drona, and spoke these words.",
+"teaching": "Leaders naturally evaluate challenges and seek counsel before major decisions. This verse highlights preparation, strategy, and the influence of mentors."
+},
+{
+"id": "BG_1_3",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 3,
+"category": "Career, Duty & Society",
+"topic": "Recognizing the strength of others",
+"keywords": [
+"Pandavas",
+"army",
+"Drona",
+"strategy",
+"opponents"
+],
+"verse_text": "Behold, O Teacher! This mighty army of the sons of Pandu, arrayed by the son of Drupada, thy wise disciple.",
+"teaching": "Wisdom requires accurately recognizing the capabilities and strengths of others instead of underestimating them."
+},
+{
+"id": "BG_1_4_6",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "4-6",
+"category": "Career, Duty & Society",
+"topic": "The power of teamwork",
+"keywords": [
+"heroes",
+"warriors",
+"team",
+"strength",
+"allies"
+],
+"verse_text": "Here are heroes, mighty archers, equal in battle to Bhima and Arjuna... all of them great charioteers.",
+"teaching": "Great achievements are rarely accomplished alone. Success often depends upon capable allies, cooperation, and collective strength."
+},
+{
+"id": "BG_1_7",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 7,
+"category": "Career, Duty & Society",
+"topic": "Knowing your resources",
+"keywords": [
+"leaders",
+"army",
+"organization",
+"planning",
+"strength"
+],
+"verse_text": "Know also, O best among the twice-born! the names of those who are the most distinguished amongst ourselves, the leaders of my army.",
+"teaching": "Effective leadership requires awareness of the people, talents, and resources available within one's own organization."
+},
+{
+"id": "BG_1_8",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 8,
+"category": "Career, Duty & Society",
+"topic": "Confidence in one's team",
+"keywords": [
+"Bhishma",
+"Karna",
+"Kripa",
+"Asvatthama",
+"warriors"
+],
+"verse_text": "Thou thyself, Bhishma, Karna, Kripa, the victorious in war, Asvatthama, Vikarna, and Bhurisrava, the son of Somadatta—all these are ready for battle.",
+"teaching": "Confidence grows when individuals recognize the experience, skills, and dedication of those who stand beside them."
+},
+{
+"id": "BG_1_9",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 9,
+"category": "Career, Duty & Society",
+"topic": "Commitment to a cause",
+"keywords": [
+"heroes",
+"sacrifice",
+"loyalty",
+"warriors",
+"commitment"
+],
+"verse_text": "And also many other heroes, ready to give up their lives for my sake, armed with various weapons and missiles, all well-skilled in battle.",
+"teaching": "Strong causes often inspire dedication and sacrifice. This verse highlights loyalty, preparedness, and commitment toward a shared objective."
+},
+{
+"id": "BG_1_10",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 10,
+"category": "Mind & Emotions",
+"topic": "Confidence and insecurity",
+"keywords": [
+"confidence",
+"fear",
+"comparison",
+"army",
+"perception"
+],
+"verse_text": "Our army, marshalled by Bhishma, is insufficient, whereas theirs, marshalled by Bhima, is sufficient.",
+"teaching": "People often evaluate success or failure based on their perceptions. Inner insecurity can arise even when external strength appears substantial."
+},
+{
+"id": "BG_1_11",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 11,
+"category": "Career, Duty & Society",
+"topic": "Protecting key leadership",
+"keywords": [
+"leadership",
+"Bhishma",
+"strategy",
+"organization",
+"protection"
+],
+"verse_text": "Therefore, do all of you, stationed in your respective positions in the several divisions of the army, protect Bhishma alone.",
+"teaching": "Organizations often depend on key leaders whose presence inspires confidence and stability. Strategic protection of vital resources is essential."
+},
+{
+"id": "BG_1_12",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 12,
+"category": "Career, Duty & Society",
+"topic": "Inspiring morale",
+"keywords": [
+"Bhishma",
+"morale",
+"leadership",
+"encouragement",
+"courage"
+],
+"verse_text": "His glorious grandsire, the oldest of the Kauravas, roared like a lion to cheer Duryodhana and blew his conch.",
+"teaching": "Great leaders uplift the confidence of others during critical moments through courage, presence, and encouragement."
+},
+{
+"id": "BG_1_13",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 13,
+"category": "Fear, Suffering & Adversity",
+"topic": "The atmosphere before conflict",
+"keywords": [
+"battle",
+"sound",
+"tension",
+"conflict",
+"war"
+],
+"verse_text": "Then, suddenly, conches, kettledrums, tabors, drums, and cow horns blared forth from the Kaurava side, and the sound was tremendous.",
+"teaching": "Major challenges are often preceded by intense anticipation and tension, which affect the minds of everyone involved."
+},
+{
+"id": "BG_1_14",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 14,
+"category": "Faith & Grace",
+"topic": "Divine presence before action",
+"keywords": [
+"Krishna",
+"Arjuna",
+"faith",
+"divine guidance",
+"courage"
+],
+"verse_text": "Then, Madhava (Krishna) and the son of Pandu (Arjuna), seated in the magnificent chariot yoked with white horses, blew divine conches.",
+"teaching": "Facing life's battles becomes easier when one acts with faith, guidance, and alignment with higher principles."
+},
+{
+"id": "BG_1_15",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 15,
+"category": "Faith & Grace",
+"topic": "Readiness guided by purpose",
+"keywords": [
+"Krishna",
+"Arjuna",
+"purpose",
+"readiness",
+"determination"
+],
+"verse_text": "Hrishikesha blew the Panchajanya, Arjuna blew the Devadatta, and Bhima blew the great conch Paundra.",
+"teaching": "Preparation and determination become meaningful when guided by a clear sense of purpose and higher values."
+},
+{
+"id": "BG_1_16_18",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "16-18",
+"category": "Career, Duty & Society",
+"topic": "Unity in collective action",
+"keywords": [
+"allies",
+"unity",
+"cooperation",
+"teamwork",
+"warriors"
+],
+"verse_text": "Yudhishthira, Nakula, Sahadeva, and many other warriors blew their conches separately.",
+"teaching": "Individuals with different strengths can unite behind a common purpose, creating collective power greater than individual effort."
+},
+{
+"id": "BG_1_19",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 19,
+"category": "Mind & Emotions",
+"topic": "The psychological impact of events",
+"keywords": [
+"fear",
+"emotion",
+"battle",
+"psychology",
+"reaction"
+],
+"verse_text": "The tumultuous sound rent the hearts of Dhritarashtra's party, reverberating through both heaven and earth.",
+"teaching": "External events often have a profound psychological impact, especially when they challenge deeply held expectations and confidence."
+},
+{
+"id": "BG_1_20",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 20,
+"category": "Mind & Emotions",
+"topic": "The beginning of inner conflict",
+"keywords": [
+"Arjuna",
+"conflict",
+"decision",
+"duty",
+"reflection"
+],
+"verse_text": "Then, seeing the people of Dhritarashtra's party standing arrayed and the discharge of weapons about to begin, Arjuna took up his bow and spoke to Krishna.",
+"teaching": "Moments of great responsibility often trigger deep self-reflection. Arjuna's inner struggle begins as he confronts the consequences of his duty."
+},
+{
+"id": "BG_1_21_22",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "21-22",
+"category": "Dharma",
+"topic": "Understanding the challenge before action",
+"keywords": [
+"Arjuna",
+"Krishna",
+"battle",
+"duty",
+"discernment"
+],
+"verse_text": "Arjuna said, 'O Krishna, place my chariot between the two armies so that I may observe those assembled here and understand with whom I must fight.'",
+"teaching": "Before making important decisions, one should clearly understand the situation, the people involved, and the consequences of one's actions."
+},
+{
+"id": "BG_1_23",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 23,
+"category": "Dharma",
+"topic": "Examining motives in conflict",
+"keywords": [
+"conflict",
+"motivation",
+"Duryodhana",
+"battle",
+"justice"
+],
+"verse_text": "For I desire to observe those who are assembled here to fight, wishing to please the evil-minded Duryodhana.",
+"teaching": "Understanding the motives behind actions and conflicts helps distinguish between righteous conduct and selfish ambition."
+},
+{
+"id": "BG_1_24",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 24,
+"category": "Faith & Grace",
+"topic": "Guidance from a trusted mentor",
+"keywords": [
+"Krishna",
+"guidance",
+"mentor",
+"trust",
+"leadership"
+],
+"verse_text": "Thus addressed by Arjuna, Krishna stationed the chariot in the midst of the two armies.",
+"teaching": "A trusted guide helps individuals face reality directly rather than avoiding difficult situations."
+},
+{
+"id": "BG_1_25",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 25,
+"category": "Faith & Grace",
+"topic": "Confronting reality",
+"keywords": [
+"Krishna",
+"awareness",
+"truth",
+"responsibility",
+"perspective"
+],
+"verse_text": "Krishna said, 'O Arjuna, behold these Kurus gathered together.'",
+"teaching": "Growth begins when we courageously face reality instead of looking away from uncomfortable truths."
+},
+{
+"id": "BG_1_26",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 26,
+"category": "Family & Relationships",
+"topic": "The bonds of family",
+"keywords": [
+"family",
+"relatives",
+"teachers",
+"friends",
+"relationships"
+],
+"verse_text": "Arjuna saw fathers, grandfathers, teachers, uncles, brothers, sons, grandsons, and friends standing in both armies.",
+"teaching": "Human decisions often become difficult when they involve people we love and respect."
+},
+{
+"id": "BG_1_27",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 27,
+"category": "Mind & Emotions",
+"topic": "Compassion and emotional conflict",
+"keywords": [
+"compassion",
+"emotion",
+"pity",
+"conflict",
+"Arjuna"
+],
+"verse_text": "Seeing all his kinsmen arrayed for battle, Arjuna became overwhelmed with sorrow and compassion.",
+"teaching": "Strong emotions often arise when moral responsibilities conflict with personal attachments."
+},
+{
+"id": "BG_1_28",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 28,
+"category": "Mind & Emotions",
+"topic": "Emotional overwhelm",
+"keywords": [
+"sorrow",
+"emotion",
+"stress",
+"attachment",
+"Arjuna"
+],
+"verse_text": "O Krishna, seeing my kinsmen gathered here eager to fight...",
+"teaching": "Emotional distress often begins when we imagine the painful consequences of events involving those close to us."
+},
+{
+"id": "BG_1_29_31",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "29-31",
+"category": "Fear, Suffering & Adversity",
+"topic": "The physical effects of anxiety",
+"keywords": [
+"anxiety",
+"fear",
+"stress",
+"panic",
+"emotions"
+],
+"verse_text": "My limbs fail, my mouth is parched, my body trembles, my hair stands on end, and my mind reels.",
+"teaching": "Mental distress often manifests physically through trembling, confusion, weakness, and loss of clarity. Emotional crises affect both mind and body."
+},
+{
+"id": "BG_1_32_33",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "32-33",
+"category": "Detachment & Renunciation",
+"topic": "The emptiness of worldly gains",
+"keywords": [
+"victory",
+"kingdom",
+"pleasure",
+"attachment",
+"purpose"
+],
+"verse_text": "I desire not victory, kingdom, or pleasures. What value do they have when those for whom we desire them stand here ready to die?",
+"teaching": "Worldly achievements lose their appeal when separated from meaningful relationships and deeper purpose."
+},
+{
+"id": "BG_1_34_35",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "34-35",
+"category": "Family & Relationships",
+"topic": "Attachment versus duty",
+"keywords": [
+"family",
+"attachment",
+"duty",
+"compassion",
+"relationships"
+],
+"verse_text": "I do not wish to kill my teachers, fathers, sons, grandfathers, and relatives even for dominion over the three worlds.",
+"teaching": "Deep attachment to loved ones can create profound moral dilemmas when personal relationships and responsibilities appear to conflict."
+},
+{
+"id": "BG_1_36_37",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "36-37",
+"category": "Dharma",
+"topic": "Moral consequences of violence",
+"keywords": [
+"sin",
+"violence",
+"ethics",
+"relatives",
+"consequences"
+],
+"verse_text": "By killing the sons of Dhritarashtra, what pleasure could be ours? Only sin would accrue from killing our own relatives.",
+"teaching": "Actions motivated by personal gain must be examined carefully when they conflict with moral principles and compassion."
+},
+{
+"id": "BG_1_38_39",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "38-39",
+"category": "Wisdom & Self-Knowledge",
+"topic": "Recognizing consequences ignored by others",
+"keywords": [
+"greed",
+"wisdom",
+"discernment",
+"consequences",
+"awareness"
+],
+"verse_text": "Though they see no evil due to greed, why should we not turn away from this sin when we clearly understand its consequences?",
+"teaching": "Wisdom requires acting according to truth even when others are blinded by selfish desires."
+},
+{
+"id": "BG_1_40",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 40,
+"category": "Dharma",
+"topic": "Preserving values and traditions",
+"keywords": [
+"family",
+"tradition",
+"values",
+"dharma",
+"culture"
+],
+"verse_text": "When a family is destroyed, its timeless traditions and spiritual practices also perish.",
+"teaching": "Strong values and ethical traditions are essential for maintaining social and spiritual stability across generations."
+},
+{
+"id": "BG_1_41",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 41,
+"category": "Family & Relationships",
+"topic": "The impact of moral decline",
+"keywords": [
+"family",
+"morality",
+"social order",
+"responsibility",
+"culture"
+],
+"verse_text": "When irreligion prevails, family structures weaken and social disorder emerges.",
+"teaching": "The moral health of individuals directly influences the stability and well-being of families and society."
+},
+{
+"id": "BG_1_42",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 42,
+"category": "Karma & Consequences",
+"topic": "Long-term effects of actions",
+"keywords": [
+"karma",
+"ancestors",
+"consequences",
+"responsibility",
+"legacy"
+],
+"verse_text": "The destruction of family values creates suffering for both present and future generations.",
+"teaching": "Our actions create consequences that extend far beyond ourselves and can affect entire family lineages."
+},
+{
+"id": "BG_1_43",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 43,
+"category": "Dharma",
+"topic": "The collapse of ethical foundations",
+"keywords": [
+"dharma",
+"family",
+"society",
+"ethics",
+"tradition"
+],
+"verse_text": "The destroyers of families undermine the eternal principles that sustain both family and society.",
+"teaching": "When ethical foundations are neglected, both personal and collective well-being begin to deteriorate."
+},
+{
+"id": "BG_1_44",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 44,
+"category": "Karma & Consequences",
+"topic": "Consequences of abandoning righteousness",
+"keywords": [
+"karma",
+"hell",
+"righteousness",
+"consequences",
+"dharma"
+],
+"verse_text": "Those whose families abandon righteous conduct are said to face prolonged suffering.",
+"teaching": "Neglecting ethical and spiritual responsibilities eventually leads to suffering for individuals and communities."
+},
+{
+"id": "BG_1_45_46",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": "45-46",
+"category": "Mind & Emotions",
+"topic": "Moral paralysis and guilt",
+"keywords": [
+"guilt",
+"despair",
+"conflict",
+"emotion",
+"sorrow"
+],
+"verse_text": "Alas, we are prepared to commit a great sin for the sake of a kingdom. It would be better for me to be slain unarmed than to kill my own relatives.",
+"teaching": "When emotions overwhelm judgment, individuals may become incapable of acting even when action is required."
+},
+{
+"id": "BG_1_47",
+"source": "Bhagavad Gita",
+"chapter": 1,
+"verse": 47,
+"category": "Fear, Suffering & Adversity",
+"topic": "Complete emotional breakdown",
+"keywords": [
+"despair",
+"crisis",
+"anxiety",
+"sorrow",
+"Arjuna"
+],
+"verse_text": "Overwhelmed by grief, Arjuna cast aside his bow and sat down in the chariot.",
+"teaching": "Profound emotional crises can temporarily paralyze even the strongest and most capable individuals, creating the need for wisdom and guidance."
+},
+{
+"id": "BG_2_1",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 1,
+"category": "Mind & Emotions",
+"topic": "Overwhelming grief",
+"keywords": [
+"sorrow",
+"compassion",
+"despair",
+"emotional turmoil",
+"Arjuna"
+],
+"verse_text": "Arjuna stood overwhelmed with pity, his eyes filled with tears and his mind disturbed.",
+"teaching": "Even noble-hearted individuals can become emotionally overwhelmed when facing difficult moral situations."
+},
+{
+"id": "BG_2_2",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 2,
+"category": "Fear, Suffering & Adversity",
+"topic": "Rejecting weakness",
+"keywords": [
+"discouragement",
+"weakness",
+"courage",
+"adversity",
+"honor"
+],
+"verse_text": "Krishna questions Arjuna's dejection and calls it unworthy of a noble person.",
+"teaching": "Moments of crisis should be faced with courage and clarity rather than surrendering to despair."
+},
+{
+"id": "BG_2_3",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 3,
+"category": "Strength & Courage",
+"topic": "Rise above weakness",
+"keywords": [
+"strength",
+"courage",
+"action",
+"warrior spirit",
+"determination"
+],
+"verse_text": "Cast off weakness of heart and rise to your duty.",
+"teaching": "Inner strength emerges when we refuse to identify with fear and instead act according to our higher purpose."
+},
+{
+"id": "BG_2_4",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 4,
+"category": "Family & Relationships",
+"topic": "Conflict between duty and affection",
+"keywords": [
+"teachers",
+"respect",
+"relationships",
+"duty",
+"conflict"
+],
+"verse_text": "Arjuna struggles with the idea of fighting revered elders like Bhishma and Drona.",
+"teaching": "Life often presents situations where personal relationships seem to conflict with responsibilities."
+},
+{
+"id": "BG_2_5",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 5,
+"category": "Dharma",
+"topic": "Ethics above material gain",
+"keywords": [
+"morality",
+"teachers",
+"wealth",
+"ethics",
+"righteousness"
+],
+"verse_text": "Arjuna feels that wealth gained through harming noble teachers would be tainted.",
+"teaching": "Material success loses its value when achieved at the cost of violating one's moral principles."
+},
+{
+"id": "BG_2_6",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 6,
+"category": "Wisdom & Self-Knowledge",
+"topic": "Confusion and indecision",
+"keywords": [
+"confusion",
+"uncertainty",
+"decision-making",
+"wisdom",
+"doubt"
+],
+"verse_text": "Arjuna cannot determine which outcome would be better.",
+"teaching": "When emotions dominate the mind, the ability to make wise decisions becomes clouded."
+},
+{
+"id": "BG_2_7",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 7,
+"category": "Guru & Guidance",
+"topic": "Surrendering to higher wisdom",
+"keywords": [
+"disciple",
+"guru",
+"guidance",
+"surrender",
+"learning"
+],
+"verse_text": "Arjuna accepts Krishna as his teacher and seeks guidance.",
+"teaching": "True learning begins when a person recognizes their limitations and sincerely seeks higher wisdom."
+},
+{
+"id": "BG_2_8",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 8,
+"category": "Mind & Emotions",
+"topic": "Limits of worldly achievements",
+"keywords": [
+"sorrow",
+"happiness",
+"kingdom",
+"material success",
+"inner peace"
+],
+"verse_text": "Arjuna declares that even unrivaled power and prosperity cannot remove his grief.",
+"teaching": "External success cannot heal inner suffering when the root problem lies within the mind and soul."
+},
+{
+"id": "BG_2_9_10",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": "9-10",
+"category": "Guru & Guidance",
+"topic": "The beginning of divine instruction",
+"keywords": [
+"Arjuna",
+"Krishna",
+"guidance",
+"teacher",
+"surrender"
+],
+"verse_text": "Arjuna declared that he would not fight. Seeing him overwhelmed by despair, Krishna prepared to impart divine wisdom.",
+"teaching": "Spiritual transformation often begins when a person acknowledges their limitations and becomes receptive to higher guidance."
+},
+{
+"id": "BG_2_11",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 11,
+"category": "Wisdom & Self-Knowledge",
+"topic": "The perspective of the wise",
+"keywords": [
+"wisdom",
+"grief",
+"life",
+"death",
+"knowledge"
+],
+"verse_text": "The wise grieve neither for the living nor for the dead.",
+"teaching": "True wisdom arises from understanding the eternal nature of existence beyond temporary bodily conditions."
+},
+{
+"id": "BG_2_12",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 12,
+"category": "Soul & Rebirth",
+"topic": "Eternal existence of the soul",
+"keywords": [
+"soul",
+"eternal",
+"existence",
+"birth",
+"death"
+],
+"verse_text": "There was never a time when we did not exist, nor will there be a time when we cease to exist.",
+"teaching": "The soul exists eternally beyond the limitations of physical birth and death."
+},
+{
+"id": "BG_2_13",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 13,
+"category": "Soul & Rebirth",
+"topic": "Transmigration of the soul",
+"keywords": [
+"rebirth",
+"soul",
+"body",
+"transmigration",
+"life cycle"
+],
+"verse_text": "Just as the body passes through childhood, youth, and old age, the soul passes into another body.",
+"teaching": "Death is merely another stage in the soul's continuous journey rather than its end."
+},
+{
+"id": "BG_2_14",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 14,
+"category": "Mind & Emotions",
+"topic": "Enduring temporary experiences",
+"keywords": [
+"pleasure",
+"pain",
+"endurance",
+"impermanence",
+"senses"
+],
+"verse_text": "Pleasure and pain arise from contact between senses and objects and are temporary.",
+"teaching": "Life's changing experiences should be endured with patience because they are temporary by nature."
+},
+{
+"id": "BG_2_15",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 15,
+"category": "Detachment & Renunciation",
+"topic": "Equanimity amidst dualities",
+"keywords": [
+"equanimity",
+"detachment",
+"immortality",
+"steadiness",
+"balance"
+],
+"verse_text": "One who remains undisturbed by pleasure and pain becomes fit for immortality.",
+"teaching": "Spiritual advancement requires maintaining balance amidst life's changing circumstances."
+},
+{
+"id": "BG_2_16",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 16,
+"category": "Wisdom & Self-Knowledge",
+"topic": "Reality and illusion",
+"keywords": [
+"truth",
+"reality",
+"illusion",
+"knowledge",
+"wisdom"
+],
+"verse_text": "The unreal has no lasting existence, while the real can never cease to exist.",
+"teaching": "Spiritual wisdom involves distinguishing the eternal reality from temporary appearances."
+},
+{
+"id": "BG_2_17_18",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": "17-18",
+"category": "Soul & Rebirth",
+"topic": "Indestructible soul and temporary body",
+"keywords": [
+"soul",
+"body",
+"eternal",
+"imperishable",
+"death"
+],
+"verse_text": "The soul is indestructible while the body is temporary and destined to perish.",
+"teaching": "Understanding the distinction between the eternal soul and temporary body removes fear of death."
+},
+{
+"id": "BG_2_19_21",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": "19-21",
+"category": "Soul & Rebirth",
+"topic": "The soul neither kills nor is killed",
+"keywords": [
+"soul",
+"death",
+"eternal",
+"action",
+"identity"
+],
+"verse_text": "The Self neither kills nor can be killed because it is eternal and unborn.",
+"teaching": "The true self exists beyond physical actions and bodily destruction."
+},
+{
+"id": "BG_2_22",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 22,
+"category": "Soul & Rebirth",
+"topic": "Changing bodies like clothes",
+"keywords": [
+"rebirth",
+"body",
+"soul",
+"clothes",
+"transformation"
+],
+"verse_text": "The soul discards worn-out bodies and accepts new ones just as a person changes clothes.",
+"teaching": "Physical death is a transition rather than a termination of existence."
+},
+{
+"id": "BG_2_23_24",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": "23-24",
+"category": "Soul & Rebirth",
+"topic": "The invincibility of the soul",
+"keywords": [
+"soul",
+"indestructible",
+"eternal",
+"spiritual",
+"immortal"
+],
+"verse_text": "Weapons, fire, water, and wind cannot affect the soul.",
+"teaching": "The soul transcends all material forces and remains forever untouched by physical change."
+},
+{
+"id": "BG_2_25",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 25,
+"category": "Soul & Rebirth",
+"topic": "The incomprehensible nature of the soul",
+"keywords": [
+"soul",
+"unmanifest",
+"eternal",
+"unchanging",
+"mystery"
+],
+"verse_text": "The Self is unmanifest, inconceivable, and unchangeable.",
+"teaching": "The soul cannot be fully understood through material perception but can be realized through spiritual knowledge."
+},
+{
+"id": "BG_2_26_27",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": "26-27",
+"category": "Fear, Suffering & Adversity",
+"topic": "Accepting the inevitability of death",
+"keywords": [
+"death",
+"birth",
+"acceptance",
+"impermanence",
+"life cycle"
+],
+"verse_text": "For one who is born, death is certain, and for one who dies, rebirth is certain.",
+"teaching": "Peace arises when we accept the natural and unavoidable cycles of existence."
+},
+{
+"id": "BG_2_28",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 28,
+"category": "Wisdom & Self-Knowledge",
+"topic": "The temporary manifestation of life",
+"keywords": [
+"manifestation",
+"existence",
+"life",
+"death",
+"wisdom"
+],
+"verse_text": "Living beings are unmanifest before birth and after death, appearing only temporarily in between.",
+"teaching": "Recognizing the temporary nature of worldly existence reduces unnecessary grief and attachment."
+},
+{
+"id": "BG_2_29",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 29,
+"category": "Soul & Rebirth",
+"topic": "The mystery of the soul",
+"keywords": [
+"soul",
+"wonder",
+"mystery",
+"self",
+"spiritual knowledge"
+],
+"verse_text": "The Self is seen, spoken of, and heard about as a wonder, yet few truly understand it.",
+"teaching": "The true nature of the soul is one of the deepest mysteries and can only be realized through spiritual insight."
+},
+{
+"id": "BG_2_30",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 30,
+"category": "Soul & Rebirth",
+"topic": "The indestructible indweller",
+"keywords": [
+"soul",
+"indestructible",
+"self",
+"body",
+"eternal"
+],
+"verse_text": "The indwelling Self in every body is eternal and indestructible.",
+"teaching": "Understanding the eternal nature of the soul removes unnecessary grief and fear regarding physical existence."
+},
+{
+"id": "BG_2_31_33",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": "31-33",
+"category": "Dharma",
+"topic": "Performing one's sacred duty",
+"keywords": [
+"dharma",
+"duty",
+"responsibility",
+"warrior",
+"righteousness"
+],
+"verse_text": "A warrior should not abandon a righteous battle, as fulfilling one's duty is a sacred obligation.",
+"teaching": "Personal emotions should not prevent the performance of righteous responsibilities."
+},
+{
+"id": "BG_2_34_36",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": "34-36",
+"category": "Dharma",
+"topic": "Honor and responsibility",
+"keywords": [
+"honor",
+"reputation",
+"courage",
+"duty",
+"character"
+],
+"verse_text": "Abandoning one's duty out of fear leads to dishonor and loss of respect.",
+"teaching": "Integrity requires acting according to principle even when circumstances are difficult."
+},
+{
+"id": "BG_2_37",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 37,
+"category": "Strength & Courage",
+"topic": "Fearless action",
+"keywords": [
+"courage",
+"fearlessness",
+"action",
+"victory",
+"duty"
+],
+"verse_text": "Whether victorious or slain, one who performs righteous duty gains a worthy outcome.",
+"teaching": "When actions are aligned with righteousness, there is no true loss."
+},
+{
+"id": "BG_2_38",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 38,
+"category": "Detachment & Renunciation",
+"topic": "Equanimity in action",
+"keywords": [
+"equanimity",
+"detachment",
+"victory",
+"defeat",
+"balance"
+],
+"verse_text": "Treat pleasure and pain, gain and loss, victory and defeat alike, and perform your duty.",
+"teaching": "Freedom from attachment to outcomes allows action to be performed without creating further bondage."
+},
+{
+"id": "BG_2_39",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 39,
+"category": "Karma Yoga",
+"topic": "The beginning of Karma Yoga",
+"keywords": [
+"karma yoga",
+"action",
+"wisdom",
+"liberation",
+"bondage"
+],
+"verse_text": "Krishna transitions from explaining wisdom to teaching Yoga, which frees one from the bondage of action.",
+"teaching": "Selfless action performed with proper understanding becomes a path to liberation."
+},
+{
+"id": "BG_2_40",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 40,
+"category": "Faith & Grace",
+"topic": "No effort is wasted",
+"keywords": [
+"spiritual progress",
+"faith",
+"effort",
+"protection",
+"growth"
+],
+"verse_text": "Even a little practice of this path protects one from great fear.",
+"teaching": "Every sincere spiritual effort produces lasting benefit and is never lost."
+},
+{
+"id": "BG_2_41",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 41,
+"category": "Mind & Senses",
+"topic": "Single-pointed determination",
+"keywords": [
+"focus",
+"determination",
+"discipline",
+"mind",
+"clarity"
+],
+"verse_text": "The resolute have a single-pointed intellect, while the indecisive are distracted in many directions.",
+"teaching": "Spiritual and worldly success both require focused commitment rather than scattered effort."
+},
+{
+"id": "BG_2_42_44",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": "42-44",
+"category": "Detachment & Renunciation",
+"topic": "Attachment to pleasure and rewards",
+"keywords": [
+"desire",
+"pleasure",
+"power",
+"attachment",
+"heaven"
+],
+"verse_text": "Those attached to pleasure, power, and heavenly rewards cannot develop steady spiritual intelligence.",
+"teaching": "Obsession with rewards and enjoyment distracts the mind from higher spiritual realization."
+},
+{
+"id": "BG_2_45",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 45,
+"category": "Detachment & Renunciation",
+"topic": "Transcending the three gunas",
+"keywords": [
+"gunas",
+"sattva",
+"detachment",
+"self-realization",
+"balance"
+],
+"verse_text": "Rise above the three modes of material nature and remain established in the Self.",
+"teaching": "Spiritual freedom requires transcending material conditioning and dualities."
+},
+{
+"id": "BG_2_46",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 46,
+"category": "Wisdom & Self-Knowledge",
+"topic": "The completeness of self-realization",
+"keywords": [
+"self-realization",
+"wisdom",
+"knowledge",
+"Vedas",
+"enlightenment"
+],
+"verse_text": "For one who has realized the Self, scriptural knowledge has served its purpose just as a reservoir becomes unnecessary during a flood.",
+"teaching": "Direct spiritual realization fulfills the ultimate purpose of scriptural study."
+},
+{
+"id": "BG_2_47",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 47,
+"category": "Karma Yoga",
+"topic": "Right to action, not results",
+"keywords": [
+"action",
+"karma",
+"detachment",
+"results",
+"duty"
+],
+"verse_text": "You have a right to perform your prescribed duty, but not to the fruits of your actions.",
+"teaching": "Focus on performing your responsibilities sincerely without becoming attached to success, failure, or rewards."
+},
+{
+"id": "BG_2_48",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 48,
+"category": "Karma Yoga",
+"topic": "Equanimity is Yoga",
+"keywords": [
+"equanimity",
+"balance",
+"success",
+"failure",
+"yoga"
+],
+"verse_text": "Remain steadfast in Yoga, abandoning attachment and maintaining balance in success and failure.",
+"teaching": "True Yoga is the ability to remain mentally balanced regardless of outcomes."
+},
+{
+"id": "BG_2_49",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 49,
+"category": "Wisdom & Self-Knowledge",
+"topic": "Wisdom over reward-seeking action",
+"keywords": [
+"wisdom",
+"knowledge",
+"action",
+"fruits",
+"intellect"
+],
+"verse_text": "Action motivated by rewards is inferior to action guided by wisdom.",
+"teaching": "Seek refuge in spiritual understanding rather than acting solely for personal gain."
+},
+{
+"id": "BG_2_50",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 50,
+"category": "Karma Yoga",
+"topic": "Yoga as skill in action",
+"keywords": [
+"yoga",
+"skill",
+"action",
+"equanimity",
+"wisdom"
+],
+"verse_text": "One established in wisdom transcends both good and bad reactions; Yoga is skill in action.",
+"teaching": "The highest skill is acting efficiently while remaining detached from karmic consequences."
+},
+{
+"id": "BG_2_51",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 51,
+"category": "Liberation & Moksha",
+"topic": "Freedom from rebirth",
+"keywords": [
+"moksha",
+"liberation",
+"rebirth",
+"karma",
+"freedom"
+],
+"verse_text": "The wise abandon attachment to the fruits of action and become free from the cycle of birth and death.",
+"teaching": "Liberation is attained through selfless action and freedom from attachment."
+},
+{
+"id": "BG_2_52",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 52,
+"category": "Wisdom & Self-Knowledge",
+"topic": "Crossing the mire of delusion",
+"keywords": [
+"delusion",
+"wisdom",
+"clarity",
+"knowledge",
+"awakening"
+],
+"verse_text": "When your intellect crosses beyond delusion, you become detached from endless doubts and opinions.",
+"teaching": "True wisdom arises when confusion and ignorance are overcome."
+},
+{
+"id": "BG_2_53",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 53,
+"category": "Meditation & Spiritual Practice",
+"topic": "Steady intellect and Self-realization",
+"keywords": [
+"meditation",
+"self-realization",
+"samadhi",
+"intellect",
+"stability"
+],
+"verse_text": "When the intellect becomes steady and established in the Self, one attains Self-realization.",
+"teaching": "A stable and undisturbed mind is essential for spiritual realization."
+},
+{
+"id": "BG_2_54",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 54,
+"category": "Wisdom & Self-Knowledge",
+"topic": "Question about the enlightened person",
+"keywords": [
+"enlightenment",
+"sage",
+"wisdom",
+"self-realization",
+"conduct"
+],
+"verse_text": "Arjuna asks how a person of steady wisdom behaves, speaks, and lives.",
+"teaching": "Spiritual seekers naturally become curious about the qualities of enlightened individuals."
+},
+{
+"id": "BG_2_55",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 55,
+"category": "Detachment & Renunciation",
+"topic": "Freedom from desires",
+"keywords": [
+"desire",
+"contentment",
+"self",
+"detachment",
+"wisdom"
+],
+"verse_text": "One who abandons all desires and finds satisfaction in the Self alone is a person of steady wisdom.",
+"teaching": "Inner fulfillment replaces dependence on external pleasures."
+},
+{
+"id": "BG_2_56",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 56,
+"category": "Mind & Senses",
+"topic": "Freedom from emotional disturbance",
+"keywords": [
+"fear",
+"anger",
+"attachment",
+"equanimity",
+"mind"
+],
+"verse_text": "The sage remains undisturbed in adversity and free from attachment, fear, and anger.",
+"teaching": "Emotional mastery is a hallmark of spiritual maturity."
+},
+{
+"id": "BG_2_57",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 57,
+"category": "Detachment & Renunciation",
+"topic": "Non-attachment to outcomes",
+"keywords": [
+"detachment",
+"equanimity",
+"success",
+"failure",
+"wisdom"
+],
+"verse_text": "The wise remain unattached to favorable and unfavorable circumstances alike.",
+"teaching": "Steady wisdom means not being carried away by either praise or criticism, gain or loss."
+},
+{
+"id": "BG_2_58",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 58,
+"category": "Mind & Senses",
+"topic": "Withdrawal of the senses",
+"keywords": ["senses", "self-control", "discipline", "wisdom", "tortoise"],
+"verse_text": "Like a tortoise withdrawing its limbs, the wise withdraw their senses from sense objects.",
+"teaching": "Mastery over the senses is a key sign of stable wisdom."
+},
+{
+"id": "BG_2_59",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 59,
+"category": "Detachment & Renunciation",
+"topic": "Higher taste replaces lower desires",
+"keywords": ["detachment", "desire", "supreme", "renunciation", "spiritual experience"],
+"verse_text": "Sense objects may be avoided externally, but desire remains until one experiences the Supreme.",
+"teaching": "Lasting freedom from temptation comes through experiencing a higher spiritual fulfillment."
+},
+{
+"id": "BG_2_60",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 60,
+"category": "Mind & Senses",
+"topic": "Power of the senses",
+"keywords": ["senses", "mind", "temptation", "control", "discipline"],
+"verse_text": "The turbulent senses can forcibly carry away even the mind of a wise person.",
+"teaching": "Spiritual growth requires constant vigilance over the senses."
+},
+{
+"id": "BG_2_61",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 61,
+"category": "Meditation & Spiritual Practice",
+"topic": "Sense control through devotion",
+"keywords": ["devotion", "self-control", "meditation", "God", "discipline"],
+"verse_text": "One should restrain the senses and remain focused on the Divine.",
+"teaching": "The most effective way to master the senses is by fixing the mind on God."
+},
+{
+"id": "BG_2_62",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 62,
+"category": "Mind & Senses",
+"topic": "Chain of attachment",
+"keywords": ["attachment", "desire", "anger", "mind", "psychology"],
+"verse_text": "Contemplation on sense objects leads to attachment; attachment gives rise to desire; desire leads to anger.",
+"teaching": "Negative emotions begin with unchecked mental fixation on worldly objects."
+},
+{
+"id": "BG_2_63",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 63,
+"category": "Mind & Senses",
+"topic": "The downfall sequence",
+"keywords": ["anger", "delusion", "memory", "intellect", "destruction"],
+"verse_text": "Anger leads to delusion, loss of memory, destruction of discrimination, and ultimately ruin.",
+"teaching": "A disturbed mind gradually destroys wisdom and leads to self-destruction."
+},
+{
+"id": "BG_2_64",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 64,
+"category": "Mind & Senses",
+"topic": "Balanced interaction with the world",
+"keywords": ["balance", "self-control", "attraction", "aversion", "peace"],
+"verse_text": "One who moves among sense objects free from attraction and aversion attains peace.",
+"teaching": "Freedom comes not from escaping the world but from engaging without attachment."
+},
+{
+"id": "BG_2_65",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 65,
+"category": "Inner Peace",
+"topic": "Peace destroys suffering",
+"keywords": ["peace", "suffering", "mind", "intellect", "tranquility"],
+"verse_text": "In peace, all sorrows are destroyed and the intellect becomes steady.",
+"teaching": "Inner tranquility is the foundation of wisdom and happiness."
+},
+{
+"id": "BG_2_66",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 66,
+"category": "Meditation & Spiritual Practice",
+"topic": "The chain to happiness",
+"keywords": ["peace", "meditation", "knowledge", "happiness", "stability"],
+"verse_text": "Without steadiness there is no meditation, without meditation no peace, and without peace no happiness.",
+"teaching": "Lasting happiness depends upon inner stillness and spiritual discipline."
+},
+{
+"id": "BG_2_67",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 67,
+"category": "Mind & Senses",
+"topic": "Mind following the senses",
+"keywords": ["mind", "senses", "wisdom", "boat", "control"],
+"verse_text": "A wandering mind carried by the senses destroys discrimination like wind carrying away a boat.",
+"teaching": "Uncontrolled senses can quickly destabilize even a thoughtful person."
+},
+{
+"id": "BG_2_68",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 68,
+"category": "Mind & Senses",
+"topic": "Complete sense mastery",
+"keywords": ["sense control", "wisdom", "discipline", "self-mastery", "stability"],
+"verse_text": "One whose senses are fully restrained possesses steady knowledge.",
+"teaching": "True wisdom is inseparable from mastery over the senses."
+},
+{
+"id": "BG_2_69",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 69,
+"category": "Wisdom & Self-Knowledge",
+"topic": "Different vision of the sage",
+"keywords": ["sage", "awakening", "wisdom", "worldly values", "consciousness"],
+"verse_text": "What is night for ordinary beings is wakefulness for the self-controlled sage.",
+"teaching": "The spiritually awakened perceive reality differently from the worldly-minded."
+},
+{
+"id": "BG_2_70",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 70,
+"category": "Detachment & Renunciation",
+"topic": "Ocean-like peace",
+"keywords": ["desire", "peace", "ocean", "contentment", "detachment"],
+"verse_text": "Like an ocean that remains full and unmoved despite rivers entering it, the wise remain peaceful despite desires approaching them.",
+"teaching": "Peace belongs to the contented, not to those constantly chasing desires."
+},
+{
+"id": "BG_2_71",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 71,
+"category": "Detachment & Renunciation",
+"topic": "Freedom from ownership and ego",
+"keywords": ["ego", "ownership", "desire", "peace", "renunciation"],
+"verse_text": "One who abandons desires, possessiveness, and ego attains peace.",
+"teaching": "True peace arises when the false sense of 'I' and 'mine' is transcended."
+},
+{
+"id": "BG_2_72",
+"source": "Bhagavad Gita",
+"chapter": 2,
+"verse": 72,
+"category": "Liberation & Moksha",
+"topic": "The Brahmic state",
+"keywords": ["brahman", "moksha", "liberation", "self-realization", "enlightenment"],
+"verse_text": "This is the eternal Brahmic state; attaining it, one is never deluded and ultimately reaches Brahman.",
+"teaching": "The culmination of wisdom, detachment, and self-mastery is liberation and union with the Supreme."
+}
+]

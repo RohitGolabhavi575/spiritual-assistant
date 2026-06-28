@@ -1,0 +1,909 @@
+[
+  {
+    "id": "BG_7_1",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 1,
+    "category": "Divine Knowledge",
+    "topic": "Knowing God completely",
+    "keywords": [
+      "God",
+      "knowledge",
+      "devotion",
+      "yoga",
+      "surrender"
+    ],
+    "verse_text": "Krishna promises to reveal how one can know Him completely through devotion, Yoga, and taking refuge in Him.",
+    "teaching": "Complete knowledge of God arises through devotion, spiritual practice, and surrender."
+  },
+  {
+    "id": "BG_7_2",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 2,
+    "category": "Divine Knowledge",
+    "topic": "Knowledge and realization",
+    "keywords": [
+      "knowledge",
+      "realization",
+      "wisdom",
+      "truth",
+      "God"
+    ],
+    "verse_text": "Krishna declares that He will reveal both theoretical knowledge and direct realization, after which nothing further remains to be known.",
+    "teaching": "Spiritual realization is the highest knowledge and fulfills all quests for truth."
+  },
+  {
+    "id": "BG_7_3",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 3,
+    "category": "Spiritual Progress",
+    "topic": "Rarity of God-realization",
+    "keywords": [
+      "perfection",
+      "God-realization",
+      "spiritual journey",
+      "wisdom",
+      "attainment"
+    ],
+    "verse_text": "Among thousands, only a few strive for perfection, and among the perfected, only a rare soul truly knows God.",
+    "teaching": "Realization of God's true nature is the highest and rarest spiritual achievement."
+  },
+  {
+    "id": "BG_7_4",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 4,
+    "category": "Material Nature",
+    "topic": "Eightfold material energy",
+    "keywords": [
+      "prakriti",
+      "matter",
+      "elements",
+      "mind",
+      "ego"
+    ],
+    "verse_text": "Earth, water, fire, air, ether, mind, intellect, and ego constitute Krishna's eightfold material energy.",
+    "teaching": "The physical universe and psychological faculties are manifestations of God's lower material nature."
+  },
+  {
+    "id": "BG_7_5",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 5,
+    "category": "Spiritual Nature",
+    "topic": "Higher divine energy",
+    "keywords": [
+      "soul",
+      "life-force",
+      "higher nature",
+      "consciousness",
+      "prakriti"
+    ],
+    "verse_text": "Beyond material nature exists Krishna's higher spiritual energy, which sustains all living beings.",
+    "teaching": "Consciousness and life originate from God's superior spiritual energy."
+  },
+  {
+    "id": "BG_7_6",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 6,
+    "category": "Divine Nature",
+    "topic": "Source of creation",
+    "keywords": [
+      "creation",
+      "universe",
+      "origin",
+      "God",
+      "dissolution"
+    ],
+    "verse_text": "Both material and spiritual energies arise from God, who is the source and dissolution of the universe.",
+    "teaching": "God is the ultimate origin, sustainer, and destination of all existence."
+  },
+  {
+    "id": "BG_7_7",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 7,
+    "category": "Supreme God",
+    "topic": "God as the ultimate reality",
+    "keywords": [
+      "supreme",
+      "God",
+      "universe",
+      "reality",
+      "existence"
+    ],
+    "verse_text": "Nothing exists higher than Krishna; all creation rests upon Him like pearls strung on a thread.",
+    "teaching": "The Supreme Lord is the unseen foundation supporting all existence."
+  },
+  {
+    "id": "BG_7_8",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 8,
+    "category": "Divine Presence",
+    "topic": "God in creation",
+    "keywords": [
+      "omnipresence",
+      "water",
+      "sun",
+      "moon",
+      "Om"
+    ],
+    "verse_text": "Krishna reveals His presence as the taste of water, the light of the sun and moon, the sacred syllable Om, and the essence of sound and strength.",
+    "teaching": "God can be perceived through the divine qualities present throughout creation."
+  },
+  {
+    "id": "BG_7_9",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 9,
+    "category": "Divine Presence",
+    "topic": "Manifestations of God",
+    "keywords": [
+      "life",
+      "fragrance",
+      "fire",
+      "austerity",
+      "presence"
+    ],
+    "verse_text": "Krishna is the fragrance of the earth, the brilliance of fire, the life in all beings, and the austerity of ascetics.",
+    "teaching": "Divine presence expresses itself through the essential qualities of nature and spiritual practice."
+  },
+  {
+    "id": "BG_7_10",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 10,
+    "category": "Divine Presence",
+    "topic": "Source of excellence",
+    "keywords": [
+      "seed",
+      "intelligence",
+      "strength",
+      "splendor",
+      "God"
+    ],
+    "verse_text": "Krishna is the eternal seed of all beings, the intelligence of the intelligent, and the brilliance of the brilliant.",
+    "teaching": "All excellence, wisdom, and creative potential ultimately originate from God."
+  },
+  {
+    "id": "BG_7_11",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 11,
+    "category": "Divine Presence",
+    "topic": "Righteous strength and desire",
+    "keywords": [
+      "strength",
+      "dharma",
+      "desire",
+      "self-control",
+      "divine qualities"
+    ],
+    "verse_text": "Krishna is the strength that is free from desire and attachment, and the righteous desire that is aligned with Dharma.",
+    "teaching": "Strength and desire become divine when they are purified of selfishness and guided by righteousness."
+  },
+  {
+    "id": "BG_7_12",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 12,
+    "category": "Divine Nature",
+    "topic": "Source of the three gunas",
+    "keywords": [
+      "gunas",
+      "sattva",
+      "rajas",
+      "tamas",
+      "creation"
+    ],
+    "verse_text": "All states and beings arising from purity, activity, and inertia originate from Krishna, though He remains beyond them.",
+    "teaching": "God is the source of all qualities in nature yet remains transcendental and unaffected by them."
+  },
+  {
+    "id": "BG_7_13",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 13,
+    "category": "Maya & Illusion",
+    "topic": "Delusion through the gunas",
+    "keywords": [
+      "maya",
+      "illusion",
+      "gunas",
+      "ignorance",
+      "delusion"
+    ],
+    "verse_text": "The world is deluded by the three qualities of nature and fails to recognize the eternal and immutable Supreme Lord.",
+    "teaching": "Attachment to material qualities prevents people from perceiving God's transcendental nature."
+  },
+  {
+    "id": "BG_7_14",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 14,
+    "category": "Maya & Illusion",
+    "topic": "Crossing divine illusion",
+    "keywords": [
+      "maya",
+      "surrender",
+      "liberation",
+      "grace",
+      "devotion"
+    ],
+    "verse_text": "Krishna's divine Maya is difficult to overcome, but those who surrender exclusively to Him can cross beyond it.",
+    "teaching": "Divine grace obtained through surrender is the only reliable means of transcending material illusion."
+  },
+  {
+    "id": "BG_7_15",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 15,
+    "category": "Spiritual Ignorance",
+    "topic": "Why some do not seek God",
+    "keywords": [
+      "ignorance",
+      "demoniac nature",
+      "illusion",
+      "ego",
+      "disbelief"
+    ],
+    "verse_text": "The deluded, sinful, and materially attached fail to seek God because their knowledge is covered by illusion.",
+    "teaching": "Ego, ignorance, and attachment to worldly desires obstruct spiritual awakening."
+  },
+  {
+    "id": "BG_7_16",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 16,
+    "category": "Devotion to God",
+    "topic": "Four types of devotees",
+    "keywords": [
+      "devotion",
+      "bhakti",
+      "distress",
+      "knowledge",
+      "wealth"
+    ],
+    "verse_text": "Four kinds of virtuous people worship God: the distressed, seekers of knowledge, seekers of prosperity, and the wise.",
+    "teaching": "People approach God for different reasons, yet devotion marks the beginning of spiritual progress."
+  },
+  {
+    "id": "BG_7_17",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 17,
+    "category": "Devotion to God",
+    "topic": "The dearest devotee",
+    "keywords": [
+      "wisdom",
+      "devotion",
+      "faith",
+      "love",
+      "steadfastness"
+    ],
+    "verse_text": "Among all devotees, the wise who worship God with exclusive devotion and unwavering steadiness are most beloved.",
+    "teaching": "The highest devotion arises from spiritual wisdom and wholehearted dedication to God."
+  },
+  {
+    "id": "BG_7_18",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 18,
+    "category": "Devotion to God",
+    "topic": "The wise as God's own self",
+    "keywords": [
+      "wise devotee",
+      "oneness",
+      "devotion",
+      "God",
+      "realization"
+    ],
+    "verse_text": "Though all devotees are noble, Krishna regards the wise devotee as His very own self because of complete absorption in Him.",
+    "teaching": "Supreme devotion culminates in total identification of one's purpose and consciousness with God."
+  },
+  {
+    "id": "BG_7_19",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 19,
+    "category": "Divine Realization",
+    "topic": "Vasudeva is all",
+    "keywords": [
+      "realization",
+      "vasudeva",
+      "mahatma",
+      "wisdom",
+      "oneness"
+    ],
+    "verse_text": "After many births of spiritual growth, the wise soul realizes that everything is Vasudeva and surrenders completely to Him.",
+    "teaching": "The culmination of spiritual evolution is recognizing God as the essence and reality behind all existence."
+  },
+  {
+    "id": "BG_7_20",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 20,
+    "category": "Desire & Worship",
+    "topic": "Worship driven by desires",
+    "keywords": [
+      "desire",
+      "demigods",
+      "material benefits",
+      "worship",
+      "attachment"
+    ],
+    "verse_text": "Those whose wisdom is carried away by material desires worship various celestial gods according to their inclinations.",
+    "teaching": "Material desires divert attention from the Supreme and lead seekers toward temporary goals instead of eternal realization."
+  },
+  {
+    "id": "BG_7_21",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 21,
+    "category": "Faith & Worship",
+    "topic": "God strengthens faith",
+    "keywords": [
+      "faith",
+      "worship",
+      "devotion",
+      "belief",
+      "divine support"
+    ],
+    "verse_text": "Whatever form a devotee chooses to worship with faith, Krishna makes that faith firm and unwavering.",
+    "teaching": "God supports sincere faith and allows individuals to progress according to their spiritual inclination."
+  },
+  {
+    "id": "BG_7_22",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 22,
+    "category": "Faith & Worship",
+    "topic": "Source of all blessings",
+    "keywords": [
+      "worship",
+      "faith",
+      "blessings",
+      "divine will",
+      "results"
+    ],
+    "verse_text": "The devotee obtains desired results through worship, but those results are ultimately granted by Krishna alone.",
+    "teaching": "All powers and blessings originate from the Supreme Lord, regardless of the form through which they are received."
+  },
+  {
+    "id": "BG_7_23",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 23,
+    "category": "Devotion to God",
+    "topic": "Temporary and eternal rewards",
+    "keywords": [
+      "devotion",
+      "demigods",
+      "eternal",
+      "temporary",
+      "destination"
+    ],
+    "verse_text": "Worshippers of celestial gods attain temporary rewards and reach those gods, while devotees of Krishna attain Him.",
+    "teaching": "Material rewards are temporary, but devotion to the Supreme leads to the highest and eternal destination."
+  },
+  {
+    "id": "BG_7_24",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 24,
+    "category": "Divine Nature",
+    "topic": "Misunderstanding God's nature",
+    "keywords": [
+      "unmanifest",
+      "divine nature",
+      "ignorance",
+      "eternal",
+      "supreme"
+    ],
+    "verse_text": "The ignorant think the Supreme was originally impersonal and later became personal, failing to understand His eternal nature.",
+    "teaching": "God's divine and eternal existence transcends material concepts of manifestation and transformation."
+  },
+  {
+    "id": "BG_7_25",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 25,
+    "category": "Maya & Illusion",
+    "topic": "Yoga-Maya conceals God",
+    "keywords": [
+      "yoga maya",
+      "illusion",
+      "divine mystery",
+      "unborn",
+      "imperishable"
+    ],
+    "verse_text": "Veiled by His divine Yoga-Maya, Krishna remains hidden from ordinary perception, and the deluded fail to know Him.",
+    "teaching": "God is not absent; rather, spiritual ignorance prevents people from perceiving His true nature."
+  },
+  {
+    "id": "BG_7_26",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 26,
+    "category": "Divine Nature",
+    "topic": "God's omniscience",
+    "keywords": [
+      "omniscience",
+      "past",
+      "present",
+      "future",
+      "knowledge"
+    ],
+    "verse_text": "Krishna knows all beings across past, present, and future, but no one fully knows Him.",
+    "teaching": "The Supreme possesses complete knowledge of all existence, while finite beings struggle to comprehend Him."
+  },
+  {
+    "id": "BG_7_27",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 27,
+    "category": "Maya & Illusion",
+    "topic": "Desire and aversion",
+    "keywords": [
+      "desire",
+      "aversion",
+      "duality",
+      "illusion",
+      "delusion"
+    ],
+    "verse_text": "All beings are born into delusion because of the dualities created by desire and aversion.",
+    "teaching": "Attachment and rejection create mental confusion that obscures spiritual truth."
+  },
+  {
+    "id": "BG_7_28",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 28,
+    "category": "Devotion to God",
+    "topic": "Steadfast devotion",
+    "keywords": [
+      "devotion",
+      "purification",
+      "virtue",
+      "faith",
+      "spiritual progress"
+    ],
+    "verse_text": "Those whose sins have been exhausted and who are freed from delusion worship Krishna with firm determination.",
+    "teaching": "Purity of character and freedom from duality naturally lead to unwavering devotion."
+  },
+  {
+    "id": "BG_7_29",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 29,
+    "category": "Liberation",
+    "topic": "Seeking freedom from death",
+    "keywords": [
+      "liberation",
+      "moksha",
+      "brahman",
+      "self-knowledge",
+      "refuge"
+    ],
+    "verse_text": "Those who seek freedom from old age and death through surrender to Krishna realize Brahman, the Self, and the nature of action.",
+    "teaching": "Liberation arises through taking refuge in God and gaining complete spiritual knowledge."
+  },
+  {
+    "id": "BG_7_30",
+    "source": "Bhagavad Gita",
+    "chapter": 7,
+    "verse": 30,
+    "category": "Divine Realization",
+    "topic": "Remembering God at death",
+    "keywords": [
+      "adhibhuta",
+      "adhidaiva",
+      "adhiyajna",
+      "death",
+      "realization"
+    ],
+    "verse_text": "Those who know Krishna as the basis of the material world, the celestial powers, and sacrifice remain conscious of Him even at death.",
+    "teaching": "Complete understanding of God's universal manifestations enables steadfast remembrance at life's final moment."
+  },
+  {
+    "id": "BG_8_1_2",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": "1-2",
+    "category": "Spiritual Knowledge",
+    "topic": "Questions about ultimate reality",
+    "keywords": [
+      "Brahman",
+      "Adhyatma",
+      "Karma",
+      "Adhibhuta",
+      "Adhidaiva",
+      "Adhiyajna",
+      "death",
+      "self-realization"
+    ],
+    "verse_text": "Arjuna asks Krishna to explain Brahman, Adhyatma, Karma, Adhibhuta, Adhidaiva, Adhiyajna, and how God can be known at the time of death.",
+    "teaching": "Spiritual progress begins with sincere inquiry into the nature of reality, the self, action, and the Supreme."
+  },
+  {
+    "id": "BG_8_3",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 3,
+    "category": "Spiritual Knowledge",
+    "topic": "Definitions of Brahman and Karma",
+    "keywords": [
+      "Brahman",
+      "imperishable",
+      "self-knowledge",
+      "karma",
+      "creation"
+    ],
+    "verse_text": "Krishna explains that Brahman is the imperishable Supreme Reality, Adhyatma is the soul's essential nature, and Karma is the creative force that sustains living beings.",
+    "teaching": "Understanding the eternal reality, the self, and the nature of action is foundational to spiritual wisdom."
+  },
+  {
+    "id": "BG_8_4",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 4,
+    "category": "Divine Nature",
+    "topic": "Adhibhuta, Adhidaiva and Adhiyajna",
+    "keywords": [
+      "elements",
+      "soul",
+      "sacrifice",
+      "divine presence",
+      "cosmic order"
+    ],
+    "verse_text": "Krishna explains that Adhibhuta refers to the perishable material elements, Adhidaiva refers to the cosmic soul, and He Himself is Adhiyajna within the body.",
+    "teaching": "The Supreme Lord is present within creation, within the cosmic order, and within every act of sacrifice."
+  },
+  {
+    "id": "BG_8_5",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 5,
+    "category": "Liberation",
+    "topic": "Remembering God at death",
+    "keywords": [
+      "death",
+      "remembrance",
+      "God",
+      "liberation",
+      "attainment"
+    ],
+    "verse_text": "Whoever remembers Krishna alone at the time of death attains His divine nature.",
+    "teaching": "The final consciousness of life determines the soul's destination, making remembrance of God essential."
+  },
+  {
+    "id": "BG_8_6",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 6,
+    "category": "Karma & Rebirth",
+    "topic": "Power of final thoughts",
+    "keywords": [
+      "death",
+      "rebirth",
+      "consciousness",
+      "thoughts",
+      "destination"
+    ],
+    "verse_text": "A person attains that state which occupies their mind at the time of death, shaped by lifelong contemplation.",
+    "teaching": "Our habitual thoughts and attachments influence our future destiny."
+  },
+  {
+    "id": "BG_8_7",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 7,
+    "category": "Devotion to God",
+    "topic": "Remember God while performing duty",
+    "keywords": [
+      "devotion",
+      "duty",
+      "remembrance",
+      "karma yoga",
+      "focus"
+    ],
+    "verse_text": "Krishna instructs Arjuna to remember Him constantly while performing his duty as a warrior.",
+    "teaching": "Spiritual life does not require abandoning responsibilities; one should combine duty with continuous remembrance of God."
+  },
+  {
+    "id": "BG_8_8",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 8,
+    "category": "Meditation",
+    "topic": "Steady meditation on God",
+    "keywords": [
+      "meditation",
+      "focus",
+      "practice",
+      "supreme person",
+      "devotion"
+    ],
+    "verse_text": "Through constant practice and an unwavering mind fixed on God, one reaches the Supreme Person.",
+    "teaching": "Regular meditation and disciplined focus gradually lead the soul toward divine realization."
+  },
+  {
+    "id": "BG_8_9_10",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": "9-10",
+    "category": "Meditation",
+    "topic": "Attaining God through final meditation",
+    "keywords": [
+      "death",
+      "meditation",
+      "supreme person",
+      "yoga",
+      "devotion",
+      "concentration"
+    ],
+    "verse_text": "One who meditates upon the omniscient, eternal, radiant Supreme Person and remembers Him with devotion and yogic concentration at death attains Him.",
+    "teaching": "A lifetime of devotion and meditation culminates in God-realization when consciousness remains fixed on the Supreme at life's final moment."
+  },
+  {
+    "id": "BG_8_11",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 11,
+    "category": "Liberation",
+    "topic": "The Imperishable Goal",
+    "keywords": [
+      "imperishable",
+      "brahman",
+      "liberation",
+      "celibacy",
+      "supreme goal"
+    ],
+    "verse_text": "Krishna describes the imperishable reality sought by Vedic sages, ascetics, and spiritual seekers who practice discipline and celibacy.",
+    "teaching": "The highest spiritual goal is the realization of the eternal, imperishable Brahman sought through purity, self-control, and dedicated spiritual practice."
+  },
+  {
+    "id": "BG_8_12",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 12,
+    "category": "Meditation",
+    "topic": "Yogic concentration at death",
+    "keywords": [
+      "meditation",
+      "concentration",
+      "mind control",
+      "life breath",
+      "yoga"
+    ],
+    "verse_text": "The practitioner withdraws the senses, fixes the mind in the heart, and directs the life-force upward while practicing concentration.",
+    "teaching": "Mastery of the mind, senses, and life-energy enables deep spiritual focus and prepares the soul for higher realization."
+  },
+  {
+    "id": "BG_8_13",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 13,
+    "category": "Devotion to God",
+    "topic": "Om and remembrance of God",
+    "keywords": [
+      "om",
+      "brahman",
+      "remembrance",
+      "death",
+      "supreme goal"
+    ],
+    "verse_text": "One who departs from the body while chanting Om and remembering Krishna attains the Supreme Goal.",
+    "teaching": "The sacred sound Om combined with remembrance of God elevates the soul toward liberation."
+  },
+  {
+    "id": "BG_8_14",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 14,
+    "category": "Devotion to God",
+    "topic": "Constant remembrance",
+    "keywords": [
+      "devotion",
+      "remembrance",
+      "single-mindedness",
+      "faith",
+      "god realization"
+    ],
+    "verse_text": "Krishna is easily attained by the devotee who constantly remembers Him with unwavering focus.",
+    "teaching": "Consistent and exclusive devotion creates the closest connection with God and leads to His realization."
+  },
+  {
+    "id": "BG_8_15",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 15,
+    "category": "Liberation",
+    "topic": "Freedom from rebirth",
+    "keywords": [
+      "moksha",
+      "liberation",
+      "rebirth",
+      "perfection",
+      "divine abode"
+    ],
+    "verse_text": "Great souls who attain Krishna do not return to the temporary world of suffering and instead attain supreme liberation.",
+    "teaching": "Union with God frees the soul permanently from the cycle of birth and death."
+  },
+  {
+    "id": "BG_8_16",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 16,
+    "category": "Liberation",
+    "topic": "Beyond all material worlds",
+    "keywords": [
+      "brahma loka",
+      "rebirth",
+      "material worlds",
+      "eternal abode",
+      "moksha"
+    ],
+    "verse_text": "Even the highest celestial realms are temporary, but one who reaches Krishna never takes birth again.",
+    "teaching": "The spiritual abode of God transcends all material realms and offers permanent liberation."
+  },
+  {
+    "id": "BG_8_17",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 17,
+    "category": "Cosmic Knowledge",
+    "topic": "Day and night of Brahma",
+    "keywords": [
+      "brahma",
+      "cosmic time",
+      "creation",
+      "yuga",
+      "universe"
+    ],
+    "verse_text": "A day and night of Brahma each extend for a thousand yugas, illustrating the vast cycles of cosmic time.",
+    "teaching": "The universe operates according to immense cosmic cycles far beyond ordinary human perception."
+  },
+  {
+    "id": "BG_8_18",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 18,
+    "category": "Creation & Dissolution",
+    "topic": "Manifestation of the universe",
+    "keywords": [
+      "creation",
+      "manifestation",
+      "unmanifest",
+      "cosmos",
+      "dissolution"
+    ],
+    "verse_text": "At the beginning of Brahma's day, beings emerge from the unmanifest state, and at night they return to it.",
+    "teaching": "All material existence periodically manifests and dissolves according to cosmic law."
+  },
+  {
+    "id": "BG_8_19",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 19,
+    "category": "Creation & Dissolution",
+    "topic": "Cycle of creation",
+    "keywords": [
+      "rebirth",
+      "creation",
+      "dissolution",
+      "unmanifest",
+      "cosmic cycle"
+    ],
+    "verse_text": "Beings repeatedly emerge and dissolve through the endless cycles of cosmic creation and destruction.",
+    "teaching": "Material existence is governed by recurring cycles that continue until liberation is attained."
+  },
+  {
+    "id": "BG_8_20",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 20,
+    "category": "Divine Nature",
+    "topic": "The Eternal Unmanifest",
+    "keywords": [
+      "eternal",
+      "unmanifest",
+      "supreme reality",
+      "brahman",
+      "transcendence"
+    ],
+    "verse_text": "Beyond the temporary unmanifest material nature exists an eternal, higher unmanifest reality that never perishes.",
+    "teaching": "The Supreme Reality exists beyond material creation and remains untouched by cosmic destruction."
+  },
+  {
+    "id": "BG_8_21",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 21,
+    "category": "Liberation",
+    "topic": "The Supreme Abode",
+    "keywords": [
+      "imperishable",
+      "unmanifest",
+      "supreme abode",
+      "moksha",
+      "eternal destination"
+    ],
+    "verse_text": "The imperishable and unmanifest reality is the highest goal. Those who attain it never return to the cycle of birth and death.",
+    "teaching": "The ultimate destination of the soul is God's eternal abode, beyond all material existence and rebirth."
+  },
+  {
+    "id": "BG_8_22",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 22,
+    "category": "Devotion to God",
+    "topic": "Attaining the Supreme through devotion",
+    "keywords": [
+      "supreme purusha",
+      "bhakti",
+      "devotion",
+      "god realization",
+      "surrender"
+    ],
+    "verse_text": "The Supreme Person, who pervades and sustains all existence, is attained through exclusive and unwavering devotion.",
+    "teaching": "Single-minded devotion is the direct path to realizing and attaining the Supreme Lord."
+  },
+  {
+    "id": "BG_8_23_26",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": "23-26",
+    "category": "Liberation",
+    "topic": "The two paths after death",
+    "keywords": [
+      "path of light",
+      "path of darkness",
+      "death",
+      "rebirth",
+      "brahman",
+      "liberation"
+    ],
+    "verse_text": "Krishna explains the eternal bright path leading to liberation and the dark path leading to return and rebirth.",
+    "teaching": "Different spiritual states and levels of realization determine whether the soul attains liberation or continues in the cycle of rebirth."
+  },
+  {
+    "id": "BG_8_27",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 27,
+    "category": "Spiritual Practice",
+    "topic": "Remain steadfast in Yoga",
+    "keywords": [
+      "yoga",
+      "steadfastness",
+      "wisdom",
+      "discipline",
+      "spiritual path"
+    ],
+    "verse_text": "A yogi who understands the paths of liberation and return is never confused and remains steadfast in Yoga.",
+    "teaching": "Spiritual knowledge removes doubt and strengthens commitment to the path of self-realization."
+  },
+  {
+    "id": "BG_8_28",
+    "source": "Bhagavad Gita",
+    "chapter": 8,
+    "verse": 28,
+    "category": "Liberation",
+    "topic": "The supreme reward of Yoga",
+    "keywords": [
+      "yoga",
+      "merit",
+      "sacrifice",
+      "austerity",
+      "charity",
+      "supreme abode"
+    ],
+    "verse_text": "The yogi transcends all merits gained through Vedic study, sacrifices, austerities, and charity, attaining the Supreme Eternal Abode.",
+    "teaching": "God-realization surpasses every other spiritual reward and leads to the highest eternal destination."
+  }
+]

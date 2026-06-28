@@ -1,0 +1,1612 @@
+[
+[
+  {
+    "id": "26_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do when you want to do something but cannot, or no vow gets fulfilled?",
+    "category": "Spiritual Discipline",
+    "topic": "Why spiritual vows often fail",
+    "keywords": [
+      "vows",
+      "discipline",
+      "lust",
+      "spiritual routine",
+      "perseverance"
+    ],
+    "teaching": "Many seekers struggle to maintain spiritual commitments because the mind remains attracted to sensory pleasures. Spiritual growth requires patience, discipline, and repeated effort rather than discouragement after failure."
+  },
+  {
+    "id": "26_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do when you want to do something but cannot, or no vow gets fulfilled?",
+    "category": "Brahmacharya",
+    "topic": "The foundation of Brahmacharya",
+    "keywords": [
+      "Brahmacharya",
+      "celibacy",
+      "energy",
+      "discipline",
+      "self-control"
+    ],
+    "teaching": "Preserving vital energy through self-restraint is presented as an important support for spiritual discipline. Even householders are encouraged to practice moderation according to scriptural principles."
+  },
+  {
+    "id": "26_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do when you want to do something but cannot, or no vow gets fulfilled?",
+    "category": "Spiritual Discipline",
+    "topic": "Never accept defeat",
+    "keywords": [
+      "determination",
+      "failure",
+      "enthusiasm",
+      "effort",
+      "mind"
+    ],
+    "teaching": "Spiritual failure should be viewed as temporary. A seeker must repeatedly stand up after setbacks and continue striving without allowing discouragement to become permanent."
+  },
+  {
+    "id": "26_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do when you want to do something but cannot, or no vow gets fulfilled?",
+    "category": "Naam Japa",
+    "topic": "The upward pull of the holy name",
+    "keywords": [
+      "Naam Jap",
+      "mind",
+      "holy name",
+      "devotion",
+      "elevation"
+    ],
+    "teaching": "The mind naturally gravitates toward worldly attractions. Continuous remembrance and chanting of God's name help redirect attention toward higher spiritual goals."
+  },
+  {
+    "id": "26_4",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do when you want to do something but cannot, or no vow gets fulfilled?",
+    "category": "Mind Control",
+    "topic": "Protecting the senses",
+    "keywords": [
+      "senses",
+      "bad company",
+      "media",
+      "thoughts",
+      "self-control"
+    ],
+    "teaching": "Spiritual discipline becomes easier when a seeker avoids harmful influences, inappropriate content, and environments that stimulate negative thoughts and desires."
+  }
+],
+[
+  {
+    "id": "27_0",
+    "source": "Premanand Maharaj",
+    "video_title": "The incredible surrender of Bharat, Hanuman, and Tulsidas towards Lord Ram, how can we attain that feeling?",
+    "category": "Bhakti",
+    "topic": "Learning from great devotees",
+    "keywords": [
+      "Bharat",
+      "Hanuman",
+      "Tulsidas",
+      "devotion",
+      "Lord Ram"
+    ],
+    "teaching": "Great devotees such as Bharat, Hanuman, and Tulsidas represent extraordinary expressions of divine love, service, and surrender. Their lives serve as inspirations for seekers walking the path of devotion."
+  },
+  {
+    "id": "27_1",
+    "source": "Premanand Maharaj",
+    "video_title": "The incredible surrender of Bharat, Hanuman, and Tulsidas towards Lord Ram, how can we attain that feeling?",
+    "category": "Saints and Exemplars",
+    "topic": "Divine embodiments of devotion",
+    "keywords": [
+      "Bharat",
+      "Hanuman",
+      "service",
+      "love",
+      "surrender"
+    ],
+    "teaching": "Bharat symbolizes pure love, Hanuman represents selfless service, and Tulsidas exemplifies complete absorption in devotion. Their lives demonstrate different dimensions of spiritual perfection."
+  },
+  {
+    "id": "27_2",
+    "source": "Premanand Maharaj",
+    "video_title": "The incredible surrender of Bharat, Hanuman, and Tulsidas towards Lord Ram, how can we attain that feeling?",
+    "category": "Grace",
+    "topic": "Begging for a drop of grace",
+    "keywords": [
+      "grace",
+      "humility",
+      "saints",
+      "blessing",
+      "devotion"
+    ],
+    "teaching": "Rather than attempting to equal the greatness of exalted saints, seekers should humbly pray for even a small portion of their devotion, surrender, and spiritual strength."
+  },
+  {
+    "id": "27_3",
+    "source": "Premanand Maharaj",
+    "video_title": "The incredible surrender of Bharat, Hanuman, and Tulsidas towards Lord Ram, how can we attain that feeling?",
+    "category": "Detachment",
+    "topic": "Cutting worldly attachments",
+    "keywords": [
+      "attachment",
+      "detachment",
+      "worldly desires",
+      "devotion",
+      "God"
+    ],
+    "teaching": "Deep longing for God develops as attachment to worldly pleasures, status, and possessions gradually decreases. Detachment creates space for devotion to grow."
+  },
+  {
+    "id": "27_4",
+    "source": "Premanand Maharaj",
+    "video_title": "The incredible surrender of Bharat, Hanuman, and Tulsidas towards Lord Ram, how can we attain that feeling?",
+    "category": "Bhakti",
+    "topic": "The power of helpless longing",
+    "keywords": [
+      "yearning",
+      "tears",
+      "love",
+      "God",
+      "surrender"
+    ],
+    "teaching": "Heartfelt longing and complete dependence upon God are presented as powerful expressions of devotion that draw the seeker's awareness closer to the divine presence."
+  }
+],
+[
+  {
+    "id": "28_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What question did a Saint ask Maharaj ji while narrating a true incident?",
+    "category": "Spiritual Discipline",
+    "topic": "The danger of premature preaching",
+    "keywords": [
+      "preaching",
+      "followers",
+      "fame",
+      "discipline",
+      "realization"
+    ],
+    "teaching": "A seeker should remain focused on personal spiritual growth and purification. Seeking recognition, influence, or followers before attaining inner maturity can distract from genuine spiritual progress."
+  },
+  {
+    "id": "28_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What question did a Saint ask Maharaj ji while narrating a true incident?",
+    "category": "Humility",
+    "topic": "Honor is poison",
+    "keywords": [
+      "honor",
+      "respect",
+      "ego",
+      "humility",
+      "praise"
+    ],
+    "teaching": "Excessive attachment to praise and recognition can strengthen the ego and weaken devotion. A seeker should value humility over social admiration."
+  },
+  {
+    "id": "28_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What question did a Saint ask Maharaj ji while narrating a true incident?",
+    "category": "Mind Control",
+    "topic": "Hidden desires remain dormant",
+    "keywords": [
+      "desires",
+      "vasanas",
+      "temptation",
+      "ego",
+      "discipline"
+    ],
+    "teaching": "Spiritual practices may temporarily quiet inner desires, but unresolved tendencies can re-emerge when exposed to temptation, pride, or comfort. Continuous vigilance is required."
+  },
+  {
+    "id": "28_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What question did a Saint ask Maharaj ji while narrating a true incident?",
+    "category": "Naam Japa",
+    "topic": "Merging breath with the holy name",
+    "keywords": [
+      "breath",
+      "Naam Jap",
+      "continuous remembrance",
+      "chanting",
+      "devotion"
+    ],
+    "teaching": "The ideal state of practice is one in which remembrance of God becomes as natural and constant as breathing, creating uninterrupted awareness of the divine."
+  }
+],
+[
+  {
+    "id": "29_0",
+    "source": "Premanand Maharaj",
+    "video_title": "If the soul is desireless, why is it reborn due to desires?",
+    "category": "Spiritual Philosophy",
+    "topic": "The soul and the illusion of desire",
+    "keywords": [
+      "soul",
+      "desire",
+      "rebirth",
+      "ignorance",
+      "identity"
+    ],
+    "teaching": "The soul is inherently pure and free from material desires. Bondage arises because it mistakenly identifies with the mind and body, adopting their desires as its own."
+  },
+  {
+    "id": "29_1",
+    "source": "Premanand Maharaj",
+    "video_title": "If the soul is desireless, why is it reborn due to desires?",
+    "category": "Spiritual Philosophy",
+    "topic": "The illusion of identity",
+    "keywords": [
+      "observer",
+      "body",
+      "mind",
+      "identity",
+      "awareness"
+    ],
+    "teaching": "Freedom begins when a person realizes they are the observer of thoughts, emotions, and bodily experiences rather than the experiences themselves."
+  },
+  {
+    "id": "29_2",
+    "source": "Premanand Maharaj",
+    "video_title": "If the soul is desireless, why is it reborn due to desires?",
+    "category": "Mind Control",
+    "topic": "The chariot analogy",
+    "keywords": [
+      "chariot",
+      "mind",
+      "senses",
+      "intellect",
+      "self-control"
+    ],
+    "teaching": "The body can be compared to a chariot, the senses to horses, the mind to reins, and the intellect to the driver. Spiritual progress depends on the intellect guiding the mind and senses wisely."
+  },
+  {
+    "id": "29_3",
+    "source": "Premanand Maharaj",
+    "video_title": "If the soul is desireless, why is it reborn due to desires?",
+    "category": "Detachment",
+    "topic": "Worldly desires are never satisfied",
+    "keywords": [
+      "desires",
+      "attachment",
+      "Maya",
+      "satisfaction",
+      "contentment"
+    ],
+    "teaching": "Material desires continually generate new wants and rarely provide lasting fulfillment. Lasting contentment arises when the mind becomes anchored in God rather than external possessions."
+  },
+  {
+    "id": "29_4",
+    "source": "Premanand Maharaj",
+    "video_title": "If the soul is desireless, why is it reborn due to desires?",
+    "category": "Dharma",
+    "topic": "Righteous living leads to detachment",
+    "keywords": [
+      "dharma",
+      "detachment",
+      "duty",
+      "discipline",
+      "spiritual growth"
+    ],
+    "teaching": "Living according to Dharma gradually weakens unhealthy attachments and prepares the mind for spiritual realization, whereas indulgence strengthens bondage."
+  }
+],
+[
+  {
+    "id": "30_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Your surrender became firm after kidney failure, should we also wait for such an event?",
+    "category": "Sharanagati",
+    "topic": "Do not wait for a crisis to surrender",
+    "keywords": [
+      "surrender",
+      "crisis",
+      "wisdom",
+      "God",
+      "devotion"
+    ],
+    "teaching": "Seekers should not wait for severe hardship or illness before developing surrender to God. Spiritual wisdom can cultivate surrender without requiring painful life events."
+  },
+  {
+    "id": "30_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Your surrender became firm after kidney failure, should we also wait for such an event?",
+    "category": "Sharanagati",
+    "topic": "Do not pray for suffering",
+    "keywords": [
+      "suffering",
+      "health",
+      "wisdom",
+      "focus",
+      "spirituality"
+    ],
+    "teaching": "Physical suffering often consumes attention and makes spiritual concentration more difficult. It is wiser to pray for understanding and surrender while healthy."
+  },
+  {
+    "id": "30_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Your surrender became firm after kidney failure, should we also wait for such an event?",
+    "category": "Sharanagati",
+    "topic": "Two paths to surrender",
+    "keywords": [
+      "surrender",
+      "crisis",
+      "wisdom",
+      "self-reliance",
+      "grace"
+    ],
+    "teaching": "Surrender may arise through life circumstances that expose human limitations or through deep spiritual understanding. The path of wisdom is generally gentler and less painful."
+  },
+  {
+    "id": "30_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Your surrender became firm after kidney failure, should we also wait for such an event?",
+    "category": "Grace",
+    "topic": "Grace and effort work together",
+    "keywords": [
+      "grace",
+      "effort",
+      "discipline",
+      "practice",
+      "spiritual growth"
+    ],
+    "teaching": "Spiritual progress requires both sincere effort and divine grace. Consistent practices such as chanting, discipline, and devotion create the conditions through which grace can be received."
+  }
+],
+[
+  {
+    "id": "31_0",
+    "source": "Premanand Maharaj",
+    "video_title": "We husband and wife fight a lot. We don't want to separate, what should we do?",
+    "category": "Grihastha Dharma",
+    "topic": "Resolving conflict in marriage",
+    "keywords": [
+      "marriage",
+      "arguments",
+      "patience",
+      "family",
+      "relationships"
+    ],
+    "teaching": "Frequent conflicts in marriage often arise from ego, expectations, and reactions to unfavorable situations. Domestic harmony develops through patience, understanding, and conscious efforts to maintain peace."
+  },
+  {
+    "id": "31_1",
+    "source": "Premanand Maharaj",
+    "video_title": "We husband and wife fight a lot. We don't want to separate, what should we do?",
+    "category": "Grihastha Dharma",
+    "topic": "Patience is the ultimate remedy",
+    "keywords": [
+      "patience",
+      "anger",
+      "silence",
+      "peace",
+      "self-control"
+    ],
+    "teaching": "Responding to anger with anger escalates conflict. Remaining calm, staying silent when necessary, or temporarily stepping away from a heated situation helps preserve peace and prevents unnecessary damage to relationships."
+  },
+  {
+    "id": "31_2",
+    "source": "Premanand Maharaj",
+    "video_title": "We husband and wife fight a lot. We don't want to separate, what should we do?",
+    "category": "Bhakti",
+    "topic": "Love conquers conflict",
+    "keywords": [
+      "love",
+      "respect",
+      "compassion",
+      "marriage",
+      "God in all"
+    ],
+    "teaching": "A devotee should strive to see the divine presence within their spouse and treat them with affection and respect. Love and kindness often resolve problems more effectively than arguments and criticism."
+  },
+  {
+    "id": "31_3",
+    "source": "Premanand Maharaj",
+    "video_title": "We husband and wife fight a lot. We don't want to separate, what should we do?",
+    "category": "Grihastha Dharma",
+    "topic": "Separation is not the first solution",
+    "keywords": [
+      "family",
+      "marriage",
+      "adjustment",
+      "responsibility",
+      "harmony"
+    ],
+    "teaching": "Before considering separation, couples should sincerely attempt reconciliation, adjustment, and mutual understanding. Harmonious living while maintaining spiritual values strengthens both family and personal growth."
+  },
+  {
+    "id": "31_4",
+    "source": "Premanand Maharaj",
+    "video_title": "We husband and wife fight a lot. We don't want to separate, what should we do?",
+    "category": "Pilgrimage",
+    "topic": "Vrindavan as the supreme pilgrimage",
+    "keywords": [
+      "Vrindavan",
+      "pilgrimage",
+      "holy places",
+      "devotion",
+      "Krishna"
+    ],
+    "teaching": "Vrindavan is described as the highest pilgrimage destination because of its intimate association with Lord Krishna's divine pastimes and devotional tradition."
+  }
+],
+[
+  {
+    "id": "32_0",
+    "source": "Premanand Maharaj",
+    "video_title": "The soul is immortal, so does the mind die here after death?",
+    "category": "Spiritual Philosophy",
+    "topic": "The mind survives physical death",
+    "keywords": [
+      "mind",
+      "death",
+      "subtle body",
+      "soul",
+      "rebirth"
+    ],
+    "teaching": "The mind, intellect, and ego are considered parts of the subtle body and continue after physical death. They accompany the soul and play a role in future experiences and rebirth."
+  },
+  {
+    "id": "32_1",
+    "source": "Premanand Maharaj",
+    "video_title": "The soul is immortal, so does the mind die here after death?",
+    "category": "Spiritual Philosophy",
+    "topic": "The dream analogy",
+    "keywords": [
+      "dream",
+      "mind",
+      "experience",
+      "karma",
+      "consciousness"
+    ],
+    "teaching": "Just as people experience happiness and suffering in dreams without physical involvement, the subtle mind continues to experience the results of karma beyond the physical body."
+  },
+  {
+    "id": "32_2",
+    "source": "Premanand Maharaj",
+    "video_title": "The soul is immortal, so does the mind die here after death?",
+    "category": "Karma",
+    "topic": "Doership creates bondage",
+    "keywords": [
+      "doership",
+      "ego",
+      "karma",
+      "actions",
+      "bondage"
+    ],
+    "teaching": "Attachment to the belief that 'I am the doer' creates karmic consequences. Personal desires and ego maintain the cycle of action and reaction."
+  },
+  {
+    "id": "32_3",
+    "source": "Premanand Maharaj",
+    "video_title": "The soul is immortal, so does the mind die here after death?",
+    "category": "Sharanagati",
+    "topic": "Surrender ends karmic bondage",
+    "keywords": [
+      "surrender",
+      "ego",
+      "karma",
+      "freedom",
+      "God"
+    ],
+    "teaching": "As surrender deepens and personal ego diminishes, the seeker gradually becomes free from the binding influence of karma and moves closer to spiritual liberation."
+  }
+],
+[
+  {
+    "id": "33_0",
+    "source": "Premanand Maharaj",
+    "video_title": "There are many difficulties in the life of a housewife, one feels like getting detached",
+    "category": "Grihastha Dharma",
+    "topic": "Escaping responsibilities is not spiritual progress",
+    "keywords": [
+      "housewife",
+      "family",
+      "renunciation",
+      "duties",
+      "spirituality"
+    ],
+    "teaching": "Difficulties in family life do not necessarily disappear through external renunciation. Spiritual growth depends more on inner transformation than on changing one's external situation."
+  },
+  {
+    "id": "33_1",
+    "source": "Premanand Maharaj",
+    "video_title": "There are many difficulties in the life of a housewife, one feels like getting detached",
+    "category": "Renunciation",
+    "topic": "The challenges of renunciation",
+    "keywords": [
+      "renunciate",
+      "saint",
+      "discipline",
+      "detachment",
+      "self-control"
+    ],
+    "teaching": "The life of a renunciate carries its own difficulties and demands intense self-discipline. Spiritual challenges exist in every path and cannot be escaped merely by changing circumstances."
+  },
+  {
+    "id": "33_2",
+    "source": "Premanand Maharaj",
+    "video_title": "There are many difficulties in the life of a housewife, one feels like getting detached",
+    "category": "Grihastha Dharma",
+    "topic": "Serving family as devotion",
+    "keywords": [
+      "service",
+      "family",
+      "devotion",
+      "God",
+      "love"
+    ],
+    "teaching": "Family responsibilities can become acts of devotion when performed with love, sincerity, and the understanding that serving others is also a form of serving God."
+  },
+  {
+    "id": "33_3",
+    "source": "Premanand Maharaj",
+    "video_title": "There are many difficulties in the life of a housewife, one feels like getting detached",
+    "category": "Detachment",
+    "topic": "The true meaning of detachment",
+    "keywords": [
+      "detachment",
+      "desirelessness",
+      "service",
+      "devotion",
+      "spirituality"
+    ],
+    "teaching": "True detachment means performing duties without selfish expectations while keeping the heart connected to God rather than worldly rewards."
+  },
+  {
+    "id": "33_4",
+    "source": "Premanand Maharaj",
+    "video_title": "There are many difficulties in the life of a housewife, one feels like getting detached",
+    "category": "Naam Japa",
+    "topic": "Keep the mind attached to God",
+    "keywords": [
+      "Naam Jap",
+      "remembrance",
+      "God",
+      "devotion",
+      "focus"
+    ],
+    "teaching": "Whether living as a householder or renunciate, the essential goal is to keep the mind connected to God's name and divine remembrance."
+  }
+],
+[
+  {
+    "id": "34_0",
+    "source": "Premanand Maharaj",
+    "video_title": "There is war at every step in life, due to which we often get frustrated, what should we do?",
+    "category": "Faith and Devotion",
+    "topic": "Life's struggles are easier with God",
+    "keywords": [
+      "struggles",
+      "life",
+      "God",
+      "faith",
+      "strength"
+    ],
+    "teaching": "Life presents constant challenges, but spiritual strength comes from remembering that God remains present as a guide, protector, and companion through every difficulty."
+  },
+  {
+    "id": "34_1",
+    "source": "Premanand Maharaj",
+    "video_title": "There is war at every step in life, due to which we often get frustrated, what should we do?",
+    "category": "Bhakti",
+    "topic": "God is your ultimate friend",
+    "keywords": [
+      "friend",
+      "God",
+      "companion",
+      "faith",
+      "support"
+    ],
+    "teaching": "The Supreme Lord is portrayed as the closest friend of every soul. Remembering this relationship helps reduce fear, loneliness, and discouragement."
+  },
+  {
+    "id": "34_2",
+    "source": "Premanand Maharaj",
+    "video_title": "There is war at every step in life, due to which we often get frustrated, what should we do?",
+    "category": "Faith and Devotion",
+    "topic": "Fearlessness through devotion",
+    "keywords": [
+      "fearlessness",
+      "devotion",
+      "faith",
+      "courage",
+      "God"
+    ],
+    "teaching": "Steady remembrance of God strengthens courage and helps a devotee face challenges with greater confidence and inner stability."
+  },
+  {
+    "id": "34_3",
+    "source": "Premanand Maharaj",
+    "video_title": "There is war at every step in life, due to which we often get frustrated, what should we do?",
+    "category": "Naam Japa",
+    "topic": "Victory through divine remembrance",
+    "keywords": [
+      "Naam Jap",
+      "victory",
+      "Krishna",
+      "devotion",
+      "strength"
+    ],
+    "teaching": "Continuous remembrance of God provides spiritual strength that helps seekers endure difficulties and progress toward inner peace and fulfillment."
+  }
+],
+[
+  {
+    "id": "35_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Tension and depression are increasing a lot, what should be improved now?",
+    "category": "Society and Values",
+    "topic": "Causes of social unrest",
+    "keywords": [
+      "depression",
+      "tension",
+      "society",
+      "values",
+      "mental health"
+    ],
+    "teaching": "The teaching attributes growing social distress to harmful habits, lack of moral discipline, excessive materialism, and neglect of spiritual values."
+  },
+  {
+    "id": "35_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Tension and depression are increasing a lot, what should be improved now?",
+    "category": "Sattvic Living",
+    "topic": "The influence of habits and lifestyle",
+    "keywords": [
+      "addictions",
+      "lifestyle",
+      "discipline",
+      "mental wellbeing",
+      "purity"
+    ],
+    "teaching": "Addictions and unhealthy habits negatively affect mental and emotional wellbeing. A disciplined and morally grounded lifestyle supports greater peace and stability."
+  },
+  {
+    "id": "35_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Tension and depression are increasing a lot, what should be improved now?",
+    "category": "Service",
+    "topic": "The true meaning of social service",
+    "keywords": [
+      "service",
+      "society",
+      "compassion",
+      "selflessness",
+      "charity"
+    ],
+    "teaching": "Genuine service involves placing the welfare of others above personal gain. Selfless action motivated by compassion contributes positively to both society and personal character."
+  },
+  {
+    "id": "35_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Tension and depression are increasing a lot, what should be improved now?",
+    "category": "Sattvic Living",
+    "topic": "The power of a pure diet",
+    "keywords": [
+      "diet",
+      "food",
+      "purity",
+      "mind",
+      "health"
+    ],
+    "teaching": "Diet is viewed as an important influence on thought patterns and behavior. Pure and disciplined eating habits are encouraged as part of a balanced spiritual life."
+  }
+],
+[
+  {
+    "id": "36_0",
+    "source": "Premanand Maharaj",
+    "video_title": "If we committed sins in our previous life, then why are we suffering for them in this life?",
+    "category": "Karma",
+    "topic": "Why past-life karma affects the present",
+    "keywords": [
+      "karma",
+      "rebirth",
+      "soul",
+      "suffering",
+      "past lives"
+    ],
+    "teaching": "The same soul continues through multiple births and carries the consequences of its actions. Although the body changes, the soul remains the experiencer of karmic results until spiritual liberation is attained."
+  },
+  {
+    "id": "36_1",
+    "source": "Premanand Maharaj",
+    "video_title": "If we committed sins in our previous life, then why are we suffering for them in this life?",
+    "category": "Spiritual Philosophy",
+    "topic": "The soul bears the consequences",
+    "keywords": [
+      "soul",
+      "body",
+      "identity",
+      "karma",
+      "rebirth"
+    ],
+    "teaching": "Changing bodies is compared to changing clothes. The body may perish, but the soul remains the same and therefore continues to experience the consequences of its past actions."
+  },
+  {
+    "id": "36_2",
+    "source": "Premanand Maharaj",
+    "video_title": "If we committed sins in our previous life, then why are we suffering for them in this life?",
+    "category": "Karma",
+    "topic": "Doership causes bondage",
+    "keywords": [
+      "doership",
+      "ego",
+      "karma",
+      "bondage",
+      "actions"
+    ],
+    "teaching": "As long as a person identifies as the doer and enjoyer of actions, karmic consequences continue. Freedom arises when attachment to doership dissolves."
+  },
+  {
+    "id": "36_3",
+    "source": "Premanand Maharaj",
+    "video_title": "If we committed sins in our previous life, then why are we suffering for them in this life?",
+    "category": "Karma",
+    "topic": "Collective karma",
+    "keywords": [
+      "collective karma",
+      "destiny",
+      "accidents",
+      "fate",
+      "rebirth"
+    ],
+    "teaching": "Events involving many individuals can be understood as the convergence of multiple karmic circumstances, bringing people together to experience the results of their actions simultaneously."
+  }
+],
+[
+  {
+    "id": "37_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Children are getting intoxicated with Thinner-Petrol-Whitener, parents must listen!",
+    "category": "Family Guidance",
+    "topic": "The danger of hidden addictions",
+    "keywords": [
+      "addiction",
+      "children",
+      "petrol",
+      "thinner",
+      "whitener"
+    ],
+    "teaching": "Young people may become addicted to unconventional substances that often escape parental attention. Awareness and active involvement in a child's life are essential for prevention."
+  },
+  {
+    "id": "37_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Children are getting intoxicated with Thinner-Petrol-Whitener, parents must listen!",
+    "category": "Family Guidance",
+    "topic": "The cycle of addiction and crime",
+    "keywords": [
+      "crime",
+      "addiction",
+      "violence",
+      "theft",
+      "youth"
+    ],
+    "teaching": "Substance addiction can create a destructive cycle in which individuals seek increasingly harmful ways to obtain money and satisfy dependency, leading to personal and social harm."
+  },
+  {
+    "id": "37_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Children are getting intoxicated with Thinner-Petrol-Whitener, parents must listen!",
+    "category": "Family Guidance",
+    "topic": "Parental responsibility and friendship",
+    "keywords": [
+      "parents",
+      "children",
+      "guidance",
+      "communication",
+      "support"
+    ],
+    "teaching": "Parents should spend meaningful time with their children, maintain open communication, and build trusting relationships that allow them to recognize and address problems early."
+  }
+],
+[
+  {
+    "id": "38_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Who Am I?",
+    "category": "Spiritual Philosophy",
+    "topic": "Understanding the true self",
+    "keywords": [
+      "soul",
+      "identity",
+      "self",
+      "God",
+      "spirituality"
+    ],
+    "teaching": "The true identity of every being is the eternal soul, not the temporary body or social roles. Spiritual wisdom begins with recognizing this deeper identity."
+  },
+  {
+    "id": "38_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Who Am I?",
+    "category": "Spiritual Philosophy",
+    "topic": "You are divine in essence",
+    "keywords": [
+      "divinity",
+      "soul",
+      "God",
+      "eternal",
+      "purity"
+    ],
+    "teaching": "The soul is described as an eternal and divine part of the Supreme Reality, untouched by physical destruction and inherently pure."
+  },
+  {
+    "id": "38_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Who Am I?",
+    "category": "Spiritual Philosophy",
+    "topic": "The trap of worldly identity",
+    "keywords": [
+      "body",
+      "identity",
+      "illusion",
+      "attachments",
+      "relationships"
+    ],
+    "teaching": "Suffering arises when people identify exclusively with temporary labels and worldly roles while forgetting their deeper spiritual nature."
+  },
+  {
+    "id": "38_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Who Am I?",
+    "category": "Naam Japa",
+    "topic": "The purpose of human life",
+    "keywords": [
+      "human life",
+      "Naam Jap",
+      "Satsang",
+      "liberation",
+      "self-realization"
+    ],
+    "teaching": "Human life is an opportunity to transcend bodily identification through spiritual practices such as chanting and association with spiritually minded people, ultimately realizing one's true nature."
+  }
+],
+[
+  {
+    "id": "39_0",
+    "source": "Premanand Maharaj",
+    "video_title": "I am 18 years old, addicted to drugs and adultery, I sold my grandmother's jewellery, please save me!",
+    "category": "Reform and Recovery",
+    "topic": "Transformation is always possible",
+    "keywords": [
+      "recovery",
+      "repentance",
+      "addiction",
+      "change",
+      "hope"
+    ],
+    "teaching": "Acknowledging mistakes and sincerely desiring reform are important first steps toward personal transformation. Genuine effort and commitment can lead to meaningful change."
+  },
+  {
+    "id": "39_1",
+    "source": "Premanand Maharaj",
+    "video_title": "I am 18 years old, addicted to drugs and adultery, I sold my grandmother's jewellery, please save me!",
+    "category": "Family Guidance",
+    "topic": "The role of family support",
+    "keywords": [
+      "parents",
+      "family",
+      "support",
+      "forgiveness",
+      "recovery"
+    ],
+    "teaching": "Family encouragement and support can play a vital role in helping a person recover from destructive habits and rebuild their life."
+  },
+  {
+    "id": "39_2",
+    "source": "Premanand Maharaj",
+    "video_title": "I am 18 years old, addicted to drugs and adultery, I sold my grandmother's jewellery, please save me!",
+    "category": "Repentance",
+    "topic": "Accepting consequences with humility",
+    "keywords": [
+      "repentance",
+      "humility",
+      "forgiveness",
+      "growth",
+      "patience"
+    ],
+    "teaching": "A person seeking reform should accept criticism, consequences, and the process of rebuilding trust with patience and humility."
+  },
+  {
+    "id": "39_3",
+    "source": "Premanand Maharaj",
+    "video_title": "I am 18 years old, addicted to drugs and adultery, I sold my grandmother's jewellery, please save me!",
+    "category": "Spiritual Discipline",
+    "topic": "Practices for self-control",
+    "keywords": [
+      "fasting",
+      "discipline",
+      "self-control",
+      "desires",
+      "reform"
+    ],
+    "teaching": "Disciplined practices such as fasting and self-restraint can help strengthen willpower and support efforts to overcome harmful habits."
+  }
+],
+[
+  {
+    "id": "40_0",
+    "source": "Premanand Maharaj",
+    "video_title": "If these symptoms are appearing, then attainment of God is near!",
+    "category": "God Realization",
+    "topic": "Signs of advanced spiritual progress",
+    "keywords": [
+      "God realization",
+      "progress",
+      "devotion",
+      "spiritual growth",
+      "symptoms"
+    ],
+    "teaching": "Spiritual advancement is reflected through inner transformation rather than external appearance. Increasing peace, humility, devotion, and detachment indicate deepening spiritual maturity."
+  },
+  {
+    "id": "40_1",
+    "source": "Premanand Maharaj",
+    "video_title": "If these symptoms are appearing, then attainment of God is near!",
+    "category": "Inner Peace",
+    "topic": "Unshakable peace",
+    "keywords": [
+      "peace",
+      "forgiveness",
+      "compassion",
+      "calmness",
+      "equanimity"
+    ],
+    "teaching": "One sign of spiritual growth is the ability to remain peaceful and maintain goodwill toward others even when faced with criticism, insult, or mistreatment."
+  },
+  {
+    "id": "40_2",
+    "source": "Premanand Maharaj",
+    "video_title": "If these symptoms are appearing, then attainment of God is near!",
+    "category": "Bhakti",
+    "topic": "No wasted time in devotion",
+    "keywords": [
+      "devotion",
+      "time",
+      "remembrance",
+      "God",
+      "dedication"
+    ],
+    "teaching": "A devoted seeker increasingly values every moment and feels a natural desire to spend time in remembrance, worship, and spiritual contemplation."
+  },
+  {
+    "id": "40_3",
+    "source": "Premanand Maharaj",
+    "video_title": "If these symptoms are appearing, then attainment of God is near!",
+    "category": "Humility",
+    "topic": "Freedom from ego",
+    "keywords": [
+      "humility",
+      "ego",
+      "respect",
+      "selflessness",
+      "virtue"
+    ],
+    "teaching": "As ego decreases, a person becomes less concerned with recognition and honor while developing greater respect and appreciation for others."
+  },
+  {
+    "id": "40_4",
+    "source": "Premanand Maharaj",
+    "video_title": "If these symptoms are appearing, then attainment of God is near!",
+    "category": "Bhakti",
+    "topic": "Firm hope and intense yearning",
+    "keywords": [
+      "hope",
+      "yearning",
+      "love",
+      "devotion",
+      "God"
+    ],
+    "teaching": "Advanced devotion is characterized by unwavering hope, deep longing for God, and a growing attraction to divine remembrance, qualities, and sacred places."
+  }
+],
+[
+  {
+    "id": "41_0",
+    "source": "Premanand Maharaj",
+    "video_title": "You say that one can attain God by taking shelter of Shriji, but how can one take shelter?",
+    "category": "Sharanagati",
+    "topic": "What it means to take shelter of God",
+    "keywords": [
+      "shelter",
+      "surrender",
+      "God",
+      "Shriji",
+      "devotion"
+    ],
+    "teaching": "True shelter of God arises when the heart becomes detached from worldly dependencies and develops complete trust in divine protection and guidance."
+  },
+  {
+    "id": "41_1",
+    "source": "Premanand Maharaj",
+    "video_title": "You say that one can attain God by taking shelter of Shriji, but how can one take shelter?",
+    "category": "Naam Japa",
+    "topic": "Purity leads to surrender",
+    "keywords": [
+      "purity",
+      "Naam Jap",
+      "mind",
+      "detachment",
+      "surrender"
+    ],
+    "teaching": "Continuous chanting purifies the mind and gradually weakens attachment to worldly desires, making genuine surrender to God possible."
+  },
+  {
+    "id": "41_2",
+    "source": "Premanand Maharaj",
+    "video_title": "You say that one can attain God by taking shelter of Shriji, but how can one take shelter?",
+    "category": "Sharanagati",
+    "topic": "Surrender through circumstances",
+    "keywords": [
+      "crisis",
+      "helplessness",
+      "faith",
+      "grace",
+      "dependence"
+    ],
+    "teaching": "Difficult life situations sometimes reveal the limits of personal control and encourage deeper reliance upon God's grace and support."
+  },
+  {
+    "id": "41_3",
+    "source": "Premanand Maharaj",
+    "video_title": "You say that one can attain God by taking shelter of Shriji, but how can one take shelter?",
+    "category": "Spiritual Wisdom",
+    "topic": "Surrender through wisdom",
+    "keywords": [
+      "wisdom",
+      "death",
+      "impermanence",
+      "detachment",
+      "reflection"
+    ],
+    "teaching": "Reflecting on the temporary nature of worldly life can inspire a seeker to consciously place their faith in God rather than transient possessions and relationships."
+  },
+  {
+    "id": "41_4",
+    "source": "Premanand Maharaj",
+    "video_title": "You say that one can attain God by taking shelter of Shriji, but how can one take shelter?",
+    "category": "Sharanagati",
+    "topic": "Offering everything to God",
+    "keywords": [
+      "offering",
+      "family",
+      "wealth",
+      "service",
+      "dedication"
+    ],
+    "teaching": "A practical expression of surrender is to mentally dedicate one's actions, possessions, and relationships to God, transforming daily life into spiritual service."
+  }
+],
+[
+  {
+    "id": "42_0",
+    "source": "Premanand Maharaj",
+    "video_title": "When I see someone's nice house and car, I wish I had something like that too!",
+    "category": "Detachment",
+    "topic": "Overcoming envy and comparison",
+    "keywords": [
+      "envy",
+      "comparison",
+      "wealth",
+      "house",
+      "car"
+    ],
+    "teaching": "Comparing oneself with others often creates dissatisfaction. Spiritual contentment develops when one focuses on eternal values rather than temporary possessions."
+  },
+  {
+    "id": "42_1",
+    "source": "Premanand Maharaj",
+    "video_title": "When I see someone's nice house and car, I wish I had something like that too!",
+    "category": "Spiritual Wisdom",
+    "topic": "Death is the ultimate reality",
+    "keywords": [
+      "death",
+      "impermanence",
+      "wealth",
+      "life",
+      "reflection"
+    ],
+    "teaching": "Material possessions remain behind at death. Remembering life's temporary nature helps reduce attachment and clarifies what truly has lasting value."
+  },
+  {
+    "id": "42_2",
+    "source": "Premanand Maharaj",
+    "video_title": "When I see someone's nice house and car, I wish I had something like that too!",
+    "category": "Detachment",
+    "topic": "Desire the eternal, not the temporary",
+    "keywords": [
+      "God",
+      "eternal",
+      "devotion",
+      "desire",
+      "spiritual goals"
+    ],
+    "teaching": "Seeking spiritual fulfillment and divine love provides lasting satisfaction, whereas material desires continually generate new cravings and expectations."
+  },
+  {
+    "id": "42_3",
+    "source": "Premanand Maharaj",
+    "video_title": "When I see someone's nice house and car, I wish I had something like that too!",
+    "category": "Dharma",
+    "topic": "Contentment and righteous living",
+    "keywords": [
+      "contentment",
+      "righteousness",
+      "honesty",
+      "peace",
+      "living"
+    ],
+    "teaching": "A peaceful life is built upon honest effort, contentment with one's circumstances, and a commitment to ethical conduct while remaining devoted to God."
+  }
+],
+[
+  {
+    "id": "43_0",
+    "source": "Premanand Maharaj",
+    "video_title": "After listening to someone's satsang and taking initiation, I came to know that I would have to surrender my body to the Guru.",
+    "category": "Guru",
+    "topic": "Recognizing false spiritual guides",
+    "keywords": [
+      "guru",
+      "fraud",
+      "exploitation",
+      "discernment",
+      "spirituality"
+    ],
+    "teaching": "A genuine spiritual teacher helps disciples develop virtue, self-control, and devotion. Any guide who promotes exploitation or immoral behavior should be regarded with caution."
+  },
+  {
+    "id": "43_1",
+    "source": "Premanand Maharaj",
+    "video_title": "After listening to someone's satsang and taking initiation, I came to know that I would have to surrender my body to the Guru.",
+    "category": "Guru",
+    "topic": "The true meaning of surrender",
+    "keywords": [
+      "surrender",
+      "discipline",
+      "mind",
+      "body",
+      "devotion"
+    ],
+    "teaching": "Spiritual surrender means dedicating one's thoughts, actions, and life toward righteous and spiritual purposes. It does not involve immoral or exploitative demands."
+  },
+  {
+    "id": "43_2",
+    "source": "Premanand Maharaj",
+    "video_title": "After listening to someone's satsang and taking initiation, I came to know that I would have to surrender my body to the Guru.",
+    "category": "Spiritual Safety",
+    "topic": "Leaving an immoral guide",
+    "keywords": [
+      "boundaries",
+      "safety",
+      "guru",
+      "ethics",
+      "protection"
+    ],
+    "teaching": "A seeker is not spiritually obligated to remain with a guide who acts unethically. Protecting one's moral and spiritual wellbeing is both appropriate and necessary."
+  }
+],
+[
+  {
+    "id": "44_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Chanting the 100 names of Lord Shiva! How to call upon Lord Shiva from the heart?",
+    "category": "Bhakti",
+    "topic": "Calling upon Lord Shiva sincerely",
+    "keywords": [
+      "Lord Shiva",
+      "chanting",
+      "devotion",
+      "prayer",
+      "heartfelt worship"
+    ],
+    "teaching": "The effectiveness of prayer depends more on sincerity and devotion than on complexity. A simple and heartfelt remembrance of Lord Shiva can be deeply meaningful."
+  },
+  {
+    "id": "44_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Chanting the 100 names of Lord Shiva! How to call upon Lord Shiva from the heart?",
+    "category": "Spiritual Conduct",
+    "topic": "The importance of atonement",
+    "keywords": [
+      "atonement",
+      "forgiveness",
+      "respect",
+      "deities",
+      "saints"
+    ],
+    "teaching": "When mistakes or offenses are committed, sincere repentance and efforts to seek forgiveness help restore spiritual harmony and humility."
+  },
+  {
+    "id": "44_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Chanting the 100 names of Lord Shiva! How to call upon Lord Shiva from the heart?",
+    "category": "Naam Japa",
+    "topic": "The simplicity of chanting",
+    "keywords": [
+      "mantra",
+      "chanting",
+      "Shiva",
+      "remembrance",
+      "devotion"
+    ],
+    "teaching": "A simple divine name repeated with faith and consistency can be as spiritually beneficial as more elaborate forms of worship."
+  },
+  {
+    "id": "44_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Chanting the 100 names of Lord Shiva! How to call upon Lord Shiva from the heart?",
+    "category": "Bhakti",
+    "topic": "Yearning arises naturally",
+    "keywords": [
+      "yearning",
+      "love",
+      "purity",
+      "devotion",
+      "God"
+    ],
+    "teaching": "Deep longing for God cannot be artificially manufactured. It develops naturally as the heart becomes purified through consistent spiritual practice."
+  }
+],
+[
+  {
+    "id": "45_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Maharaj Ji, how did you face the adversities and difficulties in life?",
+    "category": "Spiritual Endurance",
+    "topic": "Facing hardships with a higher purpose",
+    "keywords": [
+      "adversity",
+      "hardship",
+      "purpose",
+      "God",
+      "perseverance"
+    ],
+    "teaching": "Difficulties become easier to endure when they are viewed in the context of a higher spiritual goal. A strong sense of purpose can transform suffering into an opportunity for growth."
+  },
+  {
+    "id": "45_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Maharaj Ji, how did you face the adversities and difficulties in life?",
+    "category": "Tapasya",
+    "topic": "Adversity as spiritual discipline",
+    "keywords": [
+      "Tapasya",
+      "discipline",
+      "hardship",
+      "endurance",
+      "spiritual growth"
+    ],
+    "teaching": "Challenges and deprivation can strengthen determination and deepen reliance on spiritual principles when approached with the right mindset."
+  },
+  {
+    "id": "45_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Maharaj Ji, how did you face the adversities and difficulties in life?",
+    "category": "Bhakti",
+    "topic": "The power of desperate prayer",
+    "keywords": [
+      "prayer",
+      "dependence",
+      "faith",
+      "God",
+      "surrender"
+    ],
+    "teaching": "Periods of difficulty often intensify a seeker's dependence on God and can lead to deeper, more heartfelt prayer and devotion."
+  },
+  {
+    "id": "45_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Maharaj Ji, how did you face the adversities and difficulties in life?",
+    "category": "Detachment",
+    "topic": "Remaining balanced in all circumstances",
+    "keywords": [
+      "detachment",
+      "equanimity",
+      "success",
+      "hardship",
+      "balance"
+    ],
+    "teaching": "Spiritual maturity is reflected in maintaining inner balance during both hardship and success, recognizing both as temporary experiences within life's larger journey."
+  }
+],
+[
+  {
+    "id": "46_0",
+    "source": "Premanand Maharaj",
+    "video_title": "If birth/death is predetermined then why is suicide considered a sin?",
+    "category": "Karma",
+    "topic": "Understanding suicide and destiny",
+    "keywords": [
+      "suicide",
+      "destiny",
+      "karma",
+      "death",
+      "free will"
+    ],
+    "teaching": "The teaching explains that self-destruction is not viewed as part of a natural spiritual journey but as an action arising from a mind overwhelmed by suffering, confusion, or negative influences."
+  },
+  {
+    "id": "46_1",
+    "source": "Premanand Maharaj",
+    "video_title": "If birth/death is predetermined then why is suicide considered a sin?",
+    "category": "Spiritual Philosophy",
+    "topic": "The body as a sacred trust",
+    "keywords": [
+      "body",
+      "life",
+      "human birth",
+      "responsibility",
+      "spiritual opportunity"
+    ],
+    "teaching": "Human life is presented as a precious opportunity for growth and self-realization. The body should be cared for and used constructively rather than harmed or neglected."
+  },
+  {
+    "id": "46_2",
+    "source": "Premanand Maharaj",
+    "video_title": "If birth/death is predetermined then why is suicide considered a sin?",
+    "category": "Karma",
+    "topic": "Karma is inescapable",
+    "keywords": [
+      "karma",
+      "justice",
+      "consequences",
+      "actions",
+      "rebirth"
+    ],
+    "teaching": "Life experiences are explained through the law of karma, where actions produce consequences that may unfold over long periods of time and across different circumstances."
+  },
+  {
+    "id": "46_3",
+    "source": "Premanand Maharaj",
+    "video_title": "If birth/death is predetermined then why is suicide considered a sin?",
+    "category": "Spiritual Endurance",
+    "topic": "Enduring difficulties with patience",
+    "keywords": [
+      "patience",
+      "suffering",
+      "endurance",
+      "faith",
+      "growth"
+    ],
+    "teaching": "Rather than escaping difficulties through harmful actions, seekers are encouraged to face challenges with patience, faith, and perseverance, viewing them as opportunities for spiritual growth."
+  }
+],
+[
+  {
+    "id": "47_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Lost in the Paralympic Semi-Finals, still can't sleep at night!",
+    "category": "Mental Resilience",
+    "topic": "Coping with defeat",
+    "keywords": [
+      "defeat",
+      "sports",
+      "failure",
+      "resilience",
+      "acceptance"
+    ],
+    "teaching": "Worldly victories and losses are temporary. Personal worth should not be defined entirely by the outcome of a competition or achievement."
+  },
+  {
+    "id": "47_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Lost in the Paralympic Semi-Finals, still can't sleep at night!",
+    "category": "Inner Peace",
+    "topic": "Equanimity in victory and defeat",
+    "keywords": [
+      "equanimity",
+      "victory",
+      "defeat",
+      "balance",
+      "mind"
+    ],
+    "teaching": "A balanced mind remains steady during both success and failure, recognizing that external outcomes do not determine lasting happiness."
+  },
+  {
+    "id": "47_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Lost in the Paralympic Semi-Finals, still can't sleep at night!",
+    "category": "Bhakti",
+    "topic": "The ultimate victory in life",
+    "keywords": [
+      "victory",
+      "devotion",
+      "God",
+      "spiritual success",
+      "purpose"
+    ],
+    "teaching": "The highest achievement is not worldly recognition but spiritual growth, self-purification, and closeness to God."
+  },
+  {
+    "id": "47_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Lost in the Paralympic Semi-Finals, still can't sleep at night!",
+    "category": "Detachment",
+    "topic": "Worldly glory is temporary",
+    "keywords": [
+      "medals",
+      "fame",
+      "glory",
+      "impermanence",
+      "achievement"
+    ],
+    "teaching": "Awards, fame, and public praise eventually fade. Lasting fulfillment comes from cultivating inner peace rather than external recognition."
+  }
+],
+[
+  {
+    "id": "48_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Different temples have different forms of God, it's confusing who to meditate on?",
+    "category": "Bhakti",
+    "topic": "Choosing a focus for meditation",
+    "keywords": [
+      "meditation",
+      "deity",
+      "focus",
+      "worship",
+      "devotion"
+    ],
+    "teaching": "A seeker may respectfully honor all forms of the Divine while maintaining a consistent focus on their chosen form of worship for meditation and spiritual practice."
+  },
+  {
+    "id": "48_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Different temples have different forms of God, it's confusing who to meditate on?",
+    "category": "Guru",
+    "topic": "Following one's spiritual tradition",
+    "keywords": [
+      "Guru",
+      "tradition",
+      "lineage",
+      "meditation",
+      "discipline"
+    ],
+    "teaching": "Spiritual progress is supported by consistency and faithfulness to the guidance and devotional practices received through one's spiritual tradition."
+  },
+  {
+    "id": "48_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Different temples have different forms of God, it's confusing who to meditate on?",
+    "category": "Spiritual Philosophy",
+    "topic": "All divine forms are one",
+    "keywords": [
+      "unity",
+      "God",
+      "deities",
+      "divine forms",
+      "oneness"
+    ],
+    "teaching": "Different forms of worship are viewed as expressions of the same Supreme Reality. Diversity in devotional forms does not negate underlying spiritual unity."
+  }
+],
+[
+  {
+    "id": "49_0",
+    "source": "Premanand Maharaj",
+    "video_title": "You answer every question with 'Naam Jap', is there any simple or external remedy?",
+    "category": "Naam Japa",
+    "topic": "Why inner transformation matters",
+    "keywords": [
+      "Naam Jap",
+      "transformation",
+      "mind",
+      "devotion",
+      "spiritual practice"
+    ],
+    "teaching": "Lasting change requires inner transformation rather than merely external actions. Spiritual practices are valuable when they help purify the mind and heart."
+  },
+  {
+    "id": "49_1",
+    "source": "Premanand Maharaj",
+    "video_title": "You answer every question with 'Naam Jap', is there any simple or external remedy?",
+    "category": "Naam Japa",
+    "topic": "The snake in the hole analogy",
+    "keywords": [
+      "sin",
+      "mind",
+      "analogy",
+      "holy name",
+      "purification"
+    ],
+    "teaching": "Deep-rooted tendencies must be addressed at their source within the mind. Surface-level solutions are often insufficient for lasting spiritual reform."
+  },
+  {
+    "id": "49_2",
+    "source": "Premanand Maharaj",
+    "video_title": "You answer every question with 'Naam Jap', is there any simple or external remedy?",
+    "category": "Spiritual Practice",
+    "topic": "External rituals alone are insufficient",
+    "keywords": [
+      "rituals",
+      "effort",
+      "practice",
+      "discipline",
+      "personal responsibility"
+    ],
+    "teaching": "External religious practices can be helpful, but they do not replace personal effort, ethical living, and sincere inner spiritual work."
+  },
+  {
+    "id": "49_3",
+    "source": "Premanand Maharaj",
+    "video_title": "You answer every question with 'Naam Jap', is there any simple or external remedy?",
+    "category": "Spiritual Wisdom",
+    "topic": "Awakening from illusion",
+    "keywords": [
+      "illusion",
+      "awakening",
+      "knowledge",
+      "chanting",
+      "freedom"
+    ],
+    "teaching": "Spiritual knowledge and remembrance of God help a person awaken from misconceptions and develop a clearer understanding of reality."
+  }
+],
+[
+  {
+    "id": "50_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Life is found with great difficulty, so Enjoy it fully!",
+    "category": "Spiritual Wisdom",
+    "topic": "Redefining enjoyment",
+    "keywords": [
+      "enjoyment",
+      "happiness",
+      "life",
+      "pleasure",
+      "wisdom"
+    ],
+    "teaching": "Human life is precious, but true enjoyment is not limited to sensory pleasure. Lasting fulfillment comes from living meaningfully and cultivating inner peace."
+  },
+  {
+    "id": "50_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Life is found with great difficulty, so Enjoy it fully!",
+    "category": "Detachment",
+    "topic": "The limits of worldly pleasure",
+    "keywords": [
+      "pleasure",
+      "luxury",
+      "desires",
+      "temporary",
+      "restlessness"
+    ],
+    "teaching": "Material pleasures provide temporary satisfaction but often leave a person seeking more. Lasting contentment requires a deeper source than external enjoyment."
+  },
+  {
+    "id": "50_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Life is found with great difficulty, so Enjoy it fully!",
+    "category": "Bhakti",
+    "topic": "The ultimate ecstasy of devotion",
+    "keywords": [
+      "devotion",
+      "bliss",
+      "God",
+      "spiritual joy",
+      "love"
+    ],
+    "teaching": "Spiritual devotion is described as a source of enduring joy that transcends temporary pleasures and remains meaningful regardless of external circumstances."
+  },
+  {
+    "id": "50_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Life is found with great difficulty, so Enjoy it fully!",
+    "category": "God Realization",
+    "topic": "Using human life wisely",
+    "keywords": [
+      "human life",
+      "purpose",
+      "realization",
+      "wisdom",
+      "spiritual growth"
+    ],
+    "teaching": "Because human life is rare and valuable, it should be used for self-improvement, spiritual growth, and the pursuit of lasting truth rather than being spent solely on temporary pleasures."
+  }
+]
+]

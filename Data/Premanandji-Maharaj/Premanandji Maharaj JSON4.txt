@@ -1,0 +1,1492 @@
+[
+[
+  {
+    "id": "76_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Naam Jap kaise karen?",
+    "category": "Naam Japa",
+    "topic": "The progression of chanting",
+    "keywords": [
+      "Naam Jap",
+      "chanting",
+      "mala",
+      "devotion",
+      "practice"
+    ],
+    "teaching": "The practice of chanting often begins with structured methods and gradually develops into a natural, continuous remembrance of the Divine."
+  },
+  {
+    "id": "76_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Naam Jap kaise karen?",
+    "category": "Naam Japa",
+    "topic": "From mala to breath awareness",
+    "keywords": [
+      "mala",
+      "breath",
+      "concentration",
+      "discipline",
+      "meditation"
+    ],
+    "teaching": "Physical tools such as prayer beads can help develop focus initially, while advanced practice aims for uninterrupted inner remembrance."
+  },
+  {
+    "id": "76_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Naam Jap kaise karen?",
+    "category": "Meditation",
+    "topic": "Internal visualization",
+    "keywords": [
+      "visualization",
+      "Ajna Chakra",
+      "meditation",
+      "focus",
+      "awareness"
+    ],
+    "teaching": "Visualization techniques can help deepen concentration and strengthen mental engagement during spiritual practice."
+  },
+  {
+    "id": "76_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Naam Jap kaise karen?",
+    "category": "Mental Discipline",
+    "topic": "Maintaining focus amid distractions",
+    "keywords": [
+      "focus",
+      "distractions",
+      "practice",
+      "concentration",
+      "discipline"
+    ],
+    "teaching": "Training the mind to remain steady despite external distractions helps cultivate stronger concentration and inner stability."
+  },
+  {
+    "id": "76_4",
+    "source": "Premanand Maharaj",
+    "video_title": "Naam Jap kaise karen?",
+    "category": "Meditative States",
+    "topic": "The state of Tandra",
+    "keywords": [
+      "Tandra",
+      "absorption",
+      "meditation",
+      "bliss",
+      "awareness"
+    ],
+    "teaching": "Advanced spiritual practice may lead to deeply absorbed states characterized by heightened awareness, peace, and effortless remembrance."
+  }
+],
+[
+  {
+    "id": "77_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What are the rules of purity? And why is it so important to remain pure?",
+    "category": "Purity",
+    "topic": "The meaning of purity",
+    "keywords": [
+      "purity",
+      "cleanliness",
+      "mind",
+      "speech",
+      "conduct"
+    ],
+    "teaching": "Purity is presented as a holistic discipline involving one's actions, speech, thoughts, and daily habits."
+  },
+  {
+    "id": "77_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What are the rules of purity? And why is it so important to remain pure?",
+    "category": "Purity",
+    "topic": "Three dimensions of purity",
+    "keywords": [
+      "body",
+      "speech",
+      "mind",
+      "cleanliness",
+      "discipline"
+    ],
+    "teaching": "Physical cleanliness, respectful speech, and positive thinking are described as interconnected aspects of a pure lifestyle."
+  },
+  {
+    "id": "77_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What are the rules of purity? And why is it so important to remain pure?",
+    "category": "Brahmacharya",
+    "topic": "The role of self-discipline",
+    "keywords": [
+      "Brahmacharya",
+      "discipline",
+      "energy",
+      "focus",
+      "character"
+    ],
+    "teaching": "Self-discipline is viewed as a means of preserving physical, mental, and emotional strength while supporting spiritual growth."
+  },
+  {
+    "id": "77_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What are the rules of purity? And why is it so important to remain pure?",
+    "category": "Devotion",
+    "topic": "Purity and spiritual practice",
+    "keywords": [
+      "devotion",
+      "meditation",
+      "focus",
+      "God",
+      "spirituality"
+    ],
+    "teaching": "A disciplined and balanced lifestyle can help the mind remain calm and focused during spiritual practices."
+  },
+  {
+    "id": "77_4",
+    "source": "Premanand Maharaj",
+    "video_title": "What are the rules of purity? And why is it so important to remain pure?",
+    "category": "Inner Strength",
+    "topic": "Joy beyond physical discomfort",
+    "keywords": [
+      "strength",
+      "joy",
+      "mindset",
+      "resilience",
+      "faith"
+    ],
+    "teaching": "A positive and spiritually grounded mindset can help people face physical and emotional difficulties with greater resilience."
+  }
+],
+[
+  {
+    "id": "78_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What conversation did Pujya Maharaj Ji have with the Chief Justice of Madhya Pradesh?",
+    "category": "Duty and Dharma",
+    "topic": "Duty as worship",
+    "keywords": [
+      "duty",
+      "worship",
+      "justice",
+      "service",
+      "Dharma"
+    ],
+    "teaching": "Performing one's responsibilities with integrity, sincerity, and selflessness can itself become a form of spiritual practice."
+  },
+  {
+    "id": "78_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What conversation did Pujya Maharaj Ji have with the Chief Justice of Madhya Pradesh?",
+    "category": "Justice",
+    "topic": "Fearless and impartial judgment",
+    "keywords": [
+      "justice",
+      "fairness",
+      "law",
+      "impartiality",
+      "integrity"
+    ],
+    "teaching": "Those entrusted with authority should make decisions based on evidence, fairness, and ethical principles rather than personal interests."
+  },
+  {
+    "id": "78_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What conversation did Pujya Maharaj Ji have with the Chief Justice of Madhya Pradesh?",
+    "category": "Faith",
+    "topic": "Seeking higher guidance",
+    "keywords": [
+      "God",
+      "guidance",
+      "wisdom",
+      "responsibility",
+      "humility"
+    ],
+    "teaching": "Recognizing the limits of human judgment can encourage humility and a sincere desire for wisdom and guidance."
+  },
+  {
+    "id": "78_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What conversation did Pujya Maharaj Ji have with the Chief Justice of Madhya Pradesh?",
+    "category": "Spiritual Wisdom",
+    "topic": "The temporary nature of power",
+    "keywords": [
+      "power",
+      "position",
+      "wealth",
+      "impermanence",
+      "wisdom"
+    ],
+    "teaching": "Worldly status and authority are temporary, making it important to focus on lasting values and ethical conduct."
+  }
+],
+[
+  {
+    "id": "79_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What question did Duryodhan of Mahabharata Arpit Ranka ask Maharaj Ji?",
+    "category": "Faith",
+    "topic": "Trusting in divine provision",
+    "keywords": [
+      "trust",
+      "future",
+      "family",
+      "faith",
+      "God"
+    ],
+    "teaching": "Faith can help reduce anxiety about the future and encourage confidence while fulfilling one's responsibilities."
+  },
+  {
+    "id": "79_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What question did Duryodhan of Mahabharata Arpit Ranka ask Maharaj Ji?",
+    "category": "Discipline",
+    "topic": "Preparation through self-discipline",
+    "keywords": [
+      "discipline",
+      "acting",
+      "fitness",
+      "focus",
+      "commitment"
+    ],
+    "teaching": "Excellence in any profession often requires disciplined habits, physical preparation, and consistent effort."
+  },
+  {
+    "id": "79_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What question did Duryodhan of Mahabharata Arpit Ranka ask Maharaj Ji?",
+    "category": "Professional Excellence",
+    "topic": "Immersion in one's role",
+    "keywords": [
+      "acting",
+      "performance",
+      "focus",
+      "creativity",
+      "profession"
+    ],
+    "teaching": "Professionals often perform best when they fully engage with their responsibilities while maintaining healthy boundaries between their work and personal identity."
+  },
+  {
+    "id": "79_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What question did Duryodhan of Mahabharata Arpit Ranka ask Maharaj Ji?",
+    "category": "Balance",
+    "topic": "Returning to one's true self",
+    "keywords": [
+      "balance",
+      "identity",
+      "mindfulness",
+      "character",
+      "stability"
+    ],
+    "teaching": "Maintaining a stable personal identity outside professional roles supports emotional balance and long-term wellbeing."
+  }
+],
+[
+  {
+    "id": "80_0",
+    "source": "Premanand Maharaj",
+    "video_title": "I go to red light areas and save girls, but I face many challenges.",
+    "category": "Social Service",
+    "topic": "Serving vulnerable people",
+    "keywords": [
+      "service",
+      "rescue",
+      "compassion",
+      "humanity",
+      "support"
+    ],
+    "teaching": "Helping vulnerable individuals rebuild their lives is a noble form of service that can create meaningful positive change in society."
+  },
+  {
+    "id": "80_1",
+    "source": "Premanand Maharaj",
+    "video_title": "I go to red light areas and save girls, but I face many challenges.",
+    "category": "Inner Strength",
+    "topic": "Maintaining confidence in difficult work",
+    "keywords": [
+      "confidence",
+      "challenges",
+      "strength",
+      "service",
+      "perseverance"
+    ],
+    "teaching": "Those engaged in difficult humanitarian work often need strong inner conviction, resilience, and emotional support to continue their mission."
+  },
+  {
+    "id": "80_2",
+    "source": "Premanand Maharaj",
+    "video_title": "I go to red light areas and save girls, but I face many challenges.",
+    "category": "Naam Japa",
+    "topic": "Spiritual practices as support",
+    "keywords": [
+      "chanting",
+      "faith",
+      "strength",
+      "devotion",
+      "resilience"
+    ],
+    "teaching": "Spiritual practices can provide emotional stability, hope, and motivation during demanding life circumstances."
+  },
+  {
+    "id": "80_3",
+    "source": "Premanand Maharaj",
+    "video_title": "I go to red light areas and save girls, but I face many challenges.",
+    "category": "Bhakti",
+    "topic": "Transcending the ego",
+    "keywords": [
+      "ego",
+      "humility",
+      "Bhakti",
+      "service",
+      "love"
+    ],
+    "teaching": "Many devotional traditions emphasize reducing ego-centered thinking and cultivating humility, love, and service toward others."
+  }
+],
+[
+  {
+    "id": "81_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Virat Kohli and Anushka Sharma's conversation with Revered Maharaj Ji!",
+    "category": "Duty and Devotion",
+    "topic": "Work as worship",
+    "keywords": [
+      "work",
+      "worship",
+      "service",
+      "profession",
+      "devotion"
+    ],
+    "teaching": "Every profession can become a spiritual practice when performed with sincerity, humility, and a spirit of service."
+  },
+  {
+    "id": "81_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Virat Kohli and Anushka Sharma's conversation with Revered Maharaj Ji!",
+    "category": "Faith",
+    "topic": "The principle of Yogakshema",
+    "keywords": [
+      "Yogakshema",
+      "faith",
+      "trust",
+      "protection",
+      "God"
+    ],
+    "teaching": "Deep trust in God encourages the belief that life's genuine needs will be taken care of while one focuses on righteous living and devotion."
+  },
+  {
+    "id": "81_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Virat Kohli and Anushka Sharma's conversation with Revered Maharaj Ji!",
+    "category": "Sharanagati",
+    "topic": "Beyond transactional devotion",
+    "keywords": [
+      "surrender",
+      "devotion",
+      "relationship",
+      "faith",
+      "love"
+    ],
+    "teaching": "Spiritual growth deepens when devotion becomes a relationship based on love and trust rather than merely seeking favors or rewards."
+  }
+],
+[
+  {
+    "id": "82_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Can the Guru be changed?",
+    "category": "Guru",
+    "topic": "The ultimate Guru",
+    "keywords": [
+      "Guru",
+      "God",
+      "guidance",
+      "spirituality",
+      "faith"
+    ],
+    "teaching": "Many spiritual traditions teach that the Divine is the ultimate source of guidance and can work through different teachers and circumstances."
+  },
+  {
+    "id": "82_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Can the Guru be changed?",
+    "category": "Spiritual Growth",
+    "topic": "Moving forward on the path",
+    "keywords": [
+      "growth",
+      "progress",
+      "guidance",
+      "learning",
+      "development"
+    ],
+    "teaching": "If a path no longer supports genuine spiritual growth, seekers may need to continue their journey toward deeper understanding and wisdom."
+  },
+  {
+    "id": "82_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Can the Guru be changed?",
+    "category": "Guru",
+    "topic": "Recognizing a true guide",
+    "keywords": [
+      "Guru",
+      "peace",
+      "wisdom",
+      "guidance",
+      "devotion"
+    ],
+    "teaching": "A genuine spiritual guide inspires inner peace, ethical living, and a deeper connection with higher values."
+  }
+],
+[
+  {
+    "id": "83_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What penance or fast should I do to get God to fulfill my wishes?",
+    "category": "Devotion",
+    "topic": "Different approaches to worship",
+    "keywords": [
+      "devotion",
+      "fasting",
+      "worship",
+      "prayer",
+      "faith"
+    ],
+    "teaching": "People often approach spiritual practice with different motivations, ranging from seeking blessings to cultivating selfless devotion."
+  },
+  {
+    "id": "83_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What penance or fast should I do to get God to fulfill my wishes?",
+    "category": "Sharanagati",
+    "topic": "Trusting divine care",
+    "keywords": [
+      "surrender",
+      "trust",
+      "God",
+      "faith",
+      "care"
+    ],
+    "teaching": "A deeper form of devotion involves trusting that life will unfold appropriately without constant attachment to specific outcomes."
+  },
+  {
+    "id": "83_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What penance or fast should I do to get God to fulfill my wishes?",
+    "category": "Detachment",
+    "topic": "The endless nature of desires",
+    "keywords": [
+      "desires",
+      "attachment",
+      "contentment",
+      "mind",
+      "wisdom"
+    ],
+    "teaching": "Worldly desires often multiply as they are fulfilled, making inner contentment an important aspect of spiritual maturity."
+  },
+  {
+    "id": "83_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What penance or fast should I do to get God to fulfill my wishes?",
+    "category": "Spiritual Goal",
+    "topic": "The highest reward of devotion",
+    "keywords": [
+      "bliss",
+      "peace",
+      "liberation",
+      "God",
+      "devotion"
+    ],
+    "teaching": "The deepest purpose of spiritual practice is often described as lasting peace, wisdom, and union with the Divine rather than temporary worldly gains."
+  }
+],
+[
+  {
+    "id": "84_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Can changing a name's spelling or numbers change destiny?",
+    "category": "Karma",
+    "topic": "Destiny and personal effort",
+    "keywords": [
+      "destiny",
+      "karma",
+      "effort",
+      "future",
+      "actions"
+    ],
+    "teaching": "Meaningful change in life is generally linked to actions, character, discipline, and choices rather than superficial modifications."
+  },
+  {
+    "id": "84_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Can changing a name's spelling or numbers change destiny?",
+    "category": "Critical Thinking",
+    "topic": "Avoiding shortcuts",
+    "keywords": [
+      "shortcuts",
+      "superstition",
+      "reason",
+      "wisdom",
+      "judgment"
+    ],
+    "teaching": "Seekers are encouraged to rely on effort, integrity, and practical wisdom instead of expecting instant solutions through symbolic changes alone."
+  },
+  {
+    "id": "84_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Can changing a name's spelling or numbers change destiny?",
+    "category": "Character Development",
+    "topic": "Building a better future",
+    "keywords": [
+      "character",
+      "service",
+      "discipline",
+      "growth",
+      "future"
+    ],
+    "teaching": "A better future is built through positive habits, ethical conduct, service, and continuous self-improvement."
+  }
+],
+[
+  {
+    "id": "85_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Will one Radha name bring salvation?",
+    "category": "Naam Japa",
+    "topic": "Faith in the Holy Name",
+    "keywords": [
+      "Radha",
+      "chanting",
+      "Holy Name",
+      "faith",
+      "devotion"
+    ],
+    "teaching": "Many devotional traditions emphasize profound faith in sacred names as a means of spiritual growth and inner transformation."
+  },
+  {
+    "id": "85_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Will one Radha name bring salvation?",
+    "category": "Faith",
+    "topic": "Overcoming doubt",
+    "keywords": [
+      "doubt",
+      "belief",
+      "confidence",
+      "practice",
+      "trust"
+    ],
+    "teaching": "Persistent spiritual practice often requires patience and trust, especially when results are not immediately visible."
+  },
+  {
+    "id": "85_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Will one Radha name bring salvation?",
+    "category": "Spiritual Purification",
+    "topic": "Removing inner obstacles",
+    "keywords": [
+      "purification",
+      "mind",
+      "attachments",
+      "growth",
+      "awareness"
+    ],
+    "teaching": "Spiritual traditions commonly teach that inner attachments and distractions can obscure deeper experiences of peace and devotion."
+  },
+  {
+    "id": "85_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Will one Radha name bring salvation?",
+    "category": "Naam Japa",
+    "topic": "The transformative power of repetition",
+    "keywords": [
+      "chanting",
+      "practice",
+      "devotion",
+      "transformation",
+      "spirituality"
+    ],
+    "teaching": "Consistent repetition of sacred practices is often viewed as a means of cultivating concentration, devotion, and inner change."
+  }
+],
+[
+  {
+    "id": "86_0",
+    "source": "Premanand Maharaj",
+    "video_title": "I have achieved everything in life but my mind is still restless, what should I do?",
+    "category": "Inner Peace",
+    "topic": "Why success does not guarantee happiness",
+    "keywords": [
+      "restlessness",
+      "success",
+      "wealth",
+      "happiness",
+      "peace"
+    ],
+    "teaching": "External achievements may provide temporary satisfaction, but lasting peace often requires deeper meaning, purpose, and inner fulfillment."
+  },
+  {
+    "id": "86_1",
+    "source": "Premanand Maharaj",
+    "video_title": "I have achieved everything in life but my mind is still restless, what should I do?",
+    "category": "Detachment",
+    "topic": "The illusion of endless desires",
+    "keywords": [
+      "desires",
+      "attachment",
+      "worldly pleasures",
+      "illusion",
+      "contentment"
+    ],
+    "teaching": "The pursuit of one desire often leads to many more, making contentment difficult to achieve through external possessions alone."
+  },
+  {
+    "id": "86_2",
+    "source": "Premanand Maharaj",
+    "video_title": "I have achieved everything in life but my mind is still restless, what should I do?",
+    "category": "Spiritual Wisdom",
+    "topic": "Seeking the eternal",
+    "keywords": [
+      "eternal",
+      "devotion",
+      "God",
+      "purpose",
+      "spirituality"
+    ],
+    "teaching": "Many spiritual traditions teach that enduring fulfillment comes from connecting with timeless values rather than temporary worldly achievements."
+  }
+],
+[
+  {
+    "id": "87_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Being in the Army, I always feel that I should not lag behind in my duties as a husband and father?",
+    "category": "Duty and Dharma",
+    "topic": "Balancing family and national service",
+    "keywords": [
+      "army",
+      "duty",
+      "family",
+      "service",
+      "responsibility"
+    ],
+    "teaching": "Serving a larger cause often requires personal sacrifice, and individuals may need to balance competing responsibilities with sincerity and dedication."
+  },
+  {
+    "id": "87_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Being in the Army, I always feel that I should not lag behind in my duties as a husband and father?",
+    "category": "Faith",
+    "topic": "Trust while fulfilling duty",
+    "keywords": [
+      "faith",
+      "trust",
+      "family",
+      "protection",
+      "God"
+    ],
+    "teaching": "Trust and faith can help people cope with the emotional burden of being separated from loved ones while fulfilling important responsibilities."
+  },
+  {
+    "id": "87_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Being in the Army, I always feel that I should not lag behind in my duties as a husband and father?",
+    "category": "Patriotism",
+    "topic": "Respect for sacrifice",
+    "keywords": [
+      "soldier",
+      "sacrifice",
+      "nation",
+      "service",
+      "honor"
+    ],
+    "teaching": "Those who willingly place themselves in harm's way for the protection of others deserve respect and gratitude for their service."
+  }
+],
+[
+  {
+    "id": "88_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Because of this one mistake, surrender is never complete",
+    "category": "Sharanagati",
+    "topic": "The essence of surrender",
+    "keywords": [
+      "surrender",
+      "faith",
+      "trust",
+      "God",
+      "devotion"
+    ],
+    "teaching": "Complete surrender is often described as trusting the Divine even during difficult or confusing circumstances."
+  },
+  {
+    "id": "88_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Because of this one mistake, surrender is never complete",
+    "category": "Faith",
+    "topic": "Accepting life's challenges",
+    "keywords": [
+      "acceptance",
+      "hardship",
+      "faith",
+      "trust",
+      "patience"
+    ],
+    "teaching": "Maintaining faith during adversity can help individuals face challenges with greater resilience and emotional stability."
+  },
+  {
+    "id": "88_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Because of this one mistake, surrender is never complete",
+    "category": "Devotion",
+    "topic": "The spirit of dependence on God",
+    "keywords": [
+      "dependence",
+      "devotion",
+      "love",
+      "trust",
+      "relationship"
+    ],
+    "teaching": "Many devotional traditions emphasize cultivating a heartfelt reliance on God characterized by love, trust, and humility."
+  },
+  {
+    "id": "88_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Because of this one mistake, surrender is never complete",
+    "category": "Grace",
+    "topic": "Grace beyond effort",
+    "keywords": [
+      "grace",
+      "effort",
+      "devotion",
+      "humility",
+      "faith"
+    ],
+    "teaching": "Spiritual teachings often highlight that transformation involves not only personal effort but also openness to grace and guidance."
+  }
+],
+[
+  {
+    "id": "89_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Please tell me some mantra which will calm my mind.",
+    "category": "Naam Japa",
+    "topic": "Using mantra for inner peace",
+    "keywords": [
+      "mantra",
+      "Radha",
+      "peace",
+      "chanting",
+      "mind"
+    ],
+    "teaching": "Repetition of a sacred mantra is commonly used as a practice to calm the mind, improve concentration, and cultivate inner peace."
+  },
+  {
+    "id": "89_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Please tell me some mantra which will calm my mind.",
+    "category": "Spiritual Practice",
+    "topic": "Transformation may feel uncomfortable",
+    "keywords": [
+      "growth",
+      "change",
+      "discipline",
+      "healing",
+      "practice"
+    ],
+    "teaching": "Personal transformation often involves periods of discomfort as old habits, fears, and patterns gradually lose their influence."
+  },
+  {
+    "id": "89_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Please tell me some mantra which will calm my mind.",
+    "category": "Perseverance",
+    "topic": "Trusting the process",
+    "keywords": [
+      "patience",
+      "trust",
+      "practice",
+      "consistency",
+      "growth"
+    ],
+    "teaching": "Consistent practice and patience are important because meaningful inner change usually develops gradually over time."
+  }
+],
+[
+  {
+    "id": "90_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee wish to buy a new car or house or not?",
+    "category": "Householder Life",
+    "topic": "Balancing spirituality and material needs",
+    "keywords": [
+      "householder",
+      "family",
+      "house",
+      "car",
+      "responsibility"
+    ],
+    "teaching": "Spirituality does not necessarily require rejecting material comforts; it encourages using them responsibly and ethically."
+  },
+  {
+    "id": "90_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee wish to buy a new car or house or not?",
+    "category": "Dharma",
+    "topic": "Righteous earnings",
+    "keywords": [
+      "honesty",
+      "wealth",
+      "ethics",
+      "Dharma",
+      "integrity"
+    ],
+    "teaching": "Material prosperity is best pursued through honest effort, ethical conduct, and responsible financial choices."
+  },
+  {
+    "id": "90_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee wish to buy a new car or house or not?",
+    "category": "Family",
+    "topic": "Serving loved ones with care",
+    "keywords": [
+      "family",
+      "service",
+      "love",
+      "care",
+      "responsibility"
+    ],
+    "teaching": "Providing comfort, security, and support to family members can be viewed as an important and meaningful responsibility."
+  },
+  {
+    "id": "90_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee wish to buy a new car or house or not?",
+    "category": "Detachment",
+    "topic": "Avoiding excess indulgence",
+    "keywords": [
+      "detachment",
+      "simplicity",
+      "moderation",
+      "wealth",
+      "discipline"
+    ],
+    "teaching": "Maintaining moderation and avoiding harmful indulgences can help preserve both inner peace and financial stability."
+  },
+  {
+    "id": "90_4",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee wish to buy a new car or house or not?",
+    "category": "Relationships",
+    "topic": "Transparency and harmony",
+    "keywords": [
+      "communication",
+      "transparency",
+      "trust",
+      "family",
+      "harmony"
+    ],
+    "teaching": "Open communication and financial transparency often strengthen trust and reduce unnecessary conflict within families."
+  }
+],
+[
+  {
+    "id": "91_0",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "Self-Realization",
+    "topic": "The nature of the soul",
+    "keywords": [
+      "soul",
+      "God",
+      "self",
+      "spirituality",
+      "identity"
+    ],
+    "teaching": "Many spiritual traditions teach that the true self is deeper than temporary social roles and is connected to a higher spiritual reality."
+  },
+  {
+    "id": "91_1",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "Spiritual Wisdom",
+    "topic": "Life as a temporary role",
+    "keywords": [
+      "student",
+      "role",
+      "identity",
+      "life",
+      "perspective"
+    ],
+    "teaching": "Worldly roles and identities are temporary, and maintaining perspective about them can help reduce attachment and confusion."
+  },
+  {
+    "id": "91_2",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "Duty and Dharma",
+    "topic": "Performing responsibilities wisely",
+    "keywords": [
+      "duty",
+      "Dharma",
+      "responsibility",
+      "growth",
+      "character"
+    ],
+    "teaching": "Performing one's duties with integrity while cultivating spiritual awareness can contribute to personal growth and wisdom."
+  },
+  {
+    "id": "91_3",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "Vedanta",
+    "topic": "Who am I?",
+    "keywords": [
+      "Vedanta",
+      "self-inquiry",
+      "awareness",
+      "soul",
+      "consciousness"
+    ],
+    "teaching": "Self-inquiry encourages seekers to distinguish between their deeper identity and temporary thoughts, labels, and experiences."
+  }
+],
+[
+  {
+    "id": "92_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Why does a person have more ego the bigger they become?",
+    "category": "Ego",
+    "topic": "The roots of pride",
+    "keywords": [
+      "ego",
+      "wealth",
+      "power",
+      "pride",
+      "ignorance"
+    ],
+    "teaching": "Pride can arise when people become overly attached to temporary achievements, possessions, or social status."
+  },
+  {
+    "id": "92_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Why does a person have more ego the bigger they become?",
+    "category": "Humility",
+    "topic": "True greatness",
+    "keywords": [
+      "humility",
+      "service",
+      "greatness",
+      "character",
+      "leadership"
+    ],
+    "teaching": "Authentic greatness is often reflected through humility, service, and concern for the welfare of others."
+  },
+  {
+    "id": "92_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Why does a person have more ego the bigger they become?",
+    "category": "Faith",
+    "topic": "Protection through trust",
+    "keywords": [
+      "faith",
+      "trust",
+      "protection",
+      "guidance",
+      "devotion"
+    ],
+    "teaching": "Devotional traditions often emphasize that sincere trust in God provides strength, comfort, and guidance during life's challenges."
+  },
+  {
+    "id": "92_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Why does a person have more ego the bigger they become?",
+    "category": "Wealth",
+    "topic": "Responsible use of resources",
+    "keywords": [
+      "wealth",
+      "charity",
+      "service",
+      "responsibility",
+      "ethics"
+    ],
+    "teaching": "Resources and success can become beneficial when used responsibly to support others and contribute positively to society."
+  }
+],
+[
+  {
+    "id": "93_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Is charity, serving parents, or chanting the Holy Name considered Dharma?",
+    "category": "Dharma",
+    "topic": "Understanding different levels of Dharma",
+    "keywords": [
+      "Dharma",
+      "duty",
+      "charity",
+      "service",
+      "devotion"
+    ],
+    "teaching": "Dharma can include personal responsibilities, ethical conduct, service to others, and spiritual practice, each contributing to human development."
+  },
+  {
+    "id": "93_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Is charity, serving parents, or chanting the Holy Name considered Dharma?",
+    "category": "Service",
+    "topic": "The value of good deeds",
+    "keywords": [
+      "charity",
+      "parents",
+      "service",
+      "kindness",
+      "compassion"
+    ],
+    "teaching": "Acts of service, generosity, and care for family members play an important role in ethical and spiritual living."
+  },
+  {
+    "id": "93_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Is charity, serving parents, or chanting the Holy Name considered Dharma?",
+    "category": "Devotion",
+    "topic": "Transforming actions through intention",
+    "keywords": [
+      "intention",
+      "devotion",
+      "spirituality",
+      "service",
+      "purpose"
+    ],
+    "teaching": "The intention behind actions can significantly influence their spiritual value and impact on personal growth."
+  },
+  {
+    "id": "93_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Is charity, serving parents, or chanting the Holy Name considered Dharma?",
+    "category": "Naam Japa",
+    "topic": "The path of remembrance",
+    "keywords": [
+      "chanting",
+      "Holy Name",
+      "remembrance",
+      "devotion",
+      "faith"
+    ],
+    "teaching": "Regular spiritual remembrance can help cultivate inner focus, gratitude, and a deeper connection to one's values."
+  }
+],
+[
+  {
+    "id": "94_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the state of Supreme Rest? Have you experienced it?",
+    "category": "Inner Peace",
+    "topic": "Understanding supreme rest",
+    "keywords": [
+      "peace",
+      "rest",
+      "bliss",
+      "mind",
+      "stillness"
+    ],
+    "teaching": "Many spiritual traditions describe an elevated state of inner peace characterized by freedom from mental agitation and excessive desire."
+  },
+  {
+    "id": "94_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the state of Supreme Rest? Have you experienced it?",
+    "category": "Meditation",
+    "topic": "The clock analogy",
+    "keywords": [
+      "mind",
+      "ego",
+      "stillness",
+      "awareness",
+      "meditation"
+    ],
+    "teaching": "Deep spiritual calm is often compared to the cessation of unnecessary mental activity and constant inner restlessness."
+  },
+  {
+    "id": "94_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the state of Supreme Rest? Have you experienced it?",
+    "category": "Grace",
+    "topic": "Beyond personal effort",
+    "keywords": [
+      "grace",
+      "effort",
+      "humility",
+      "spirituality",
+      "faith"
+    ],
+    "teaching": "Spiritual growth is frequently described as involving both sincere effort and openness to grace beyond one's personal control."
+  },
+  {
+    "id": "94_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the state of Supreme Rest? Have you experienced it?",
+    "category": "Naam Japa",
+    "topic": "Continuous remembrance",
+    "keywords": [
+      "chanting",
+      "remembrance",
+      "devotion",
+      "peace",
+      "practice"
+    ],
+    "teaching": "Continuous remembrance of sacred ideals is often presented as a means of cultivating stability, peace, and resilience."
+  }
+],
+[
+  {
+    "id": "95_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Practicing rules and chanting for 20 years but feeling no experience, why?",
+    "category": "Spiritual Practice",
+    "topic": "When progress feels invisible",
+    "keywords": [
+      "practice",
+      "chanting",
+      "patience",
+      "growth",
+      "perseverance"
+    ],
+    "teaching": "Spiritual progress is not always immediately visible, and meaningful inner change can occur gradually over long periods of consistent effort."
+  },
+  {
+    "id": "95_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Practicing rules and chanting for 20 years but feeling no experience, why?",
+    "category": "Sharanagati",
+    "topic": "The role of surrender",
+    "keywords": [
+      "surrender",
+      "faith",
+      "trust",
+      "God",
+      "devotion"
+    ],
+    "teaching": "Many devotional paths emphasize balancing personal effort with trust, humility, and reliance on divine guidance."
+  },
+  {
+    "id": "95_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Practicing rules and chanting for 20 years but feeling no experience, why?",
+    "category": "Spiritual Growth",
+    "topic": "Strengthening the connection",
+    "keywords": [
+      "connection",
+      "focus",
+      "devotion",
+      "priorities",
+      "awareness"
+    ],
+    "teaching": "Inner growth often requires examining subtle attachments and ensuring that one's values align with one's daily actions."
+  },
+  {
+    "id": "95_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Practicing rules and chanting for 20 years but feeling no experience, why?",
+    "category": "Householder Spirituality",
+    "topic": "Integrating devotion into daily life",
+    "keywords": [
+      "family",
+      "householder",
+      "devotion",
+      "balance",
+      "spirituality"
+    ],
+    "teaching": "Spiritual practice can be integrated into ordinary responsibilities by bringing mindfulness, gratitude, and higher purpose into daily activities."
+  },
+  {
+    "id": "95_4",
+    "source": "Premanand Maharaj",
+    "video_title": "Practicing rules and chanting for 20 years but feeling no experience, why?",
+    "category": "Naam Japa",
+    "topic": "Making remembrance continuous",
+    "keywords": [
+      "chanting",
+      "consistency",
+      "remembrance",
+      "discipline",
+      "practice"
+    ],
+    "teaching": "Consistency and regular remembrance are often emphasized as key elements of a mature spiritual practice."
+  }
+],
+[
+  {
+    "id": "96_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Whom to consider an Idol? Those we consider Idols are advertising wrong things?",
+    "category": "Role Models",
+    "topic": "Choosing worthy ideals",
+    "keywords": [
+      "role model",
+      "idol",
+      "character",
+      "values",
+      "integrity"
+    ],
+    "teaching": "Role models should be chosen primarily for their character, wisdom, and values rather than fame, popularity, or wealth."
+  },
+  {
+    "id": "96_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Whom to consider an Idol? Those we consider Idols are advertising wrong things?",
+    "category": "Discernment",
+    "topic": "Fame versus virtue",
+    "keywords": [
+      "fame",
+      "wealth",
+      "virtue",
+      "judgment",
+      "success"
+    ],
+    "teaching": "Public success does not automatically make a person worthy of imitation; ethical conduct matters as much as achievement."
+  },
+  {
+    "id": "96_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Whom to consider an Idol? Those we consider Idols are advertising wrong things?",
+    "category": "Youth Development",
+    "topic": "The dangers of harmful habits",
+    "keywords": [
+      "addiction",
+      "youth",
+      "choices",
+      "discipline",
+      "health"
+    ],
+    "teaching": "Addictive behaviors can undermine personal growth, decision-making, and long-term well-being."
+  },
+  {
+    "id": "96_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Whom to consider an Idol? Those we consider Idols are advertising wrong things?",
+    "category": "Satsang",
+    "topic": "The influence of good company",
+    "keywords": [
+      "satsang",
+      "association",
+      "community",
+      "guidance",
+      "growth"
+    ],
+    "teaching": "The company we keep strongly influences our values, habits, and direction in life."
+  }
+],
+[
+  {
+    "id": "97_0",
+    "source": "Premanand Maharaj",
+    "video_title": "We, husband and wife, fight a lot. We don't even want to separate, so what should we do?",
+    "category": "Relationships",
+    "topic": "Managing conflict in marriage",
+    "keywords": [
+      "marriage",
+      "conflict",
+      "communication",
+      "patience",
+      "family"
+    ],
+    "teaching": "Healthy relationships often require patience, emotional regulation, and avoiding reactive behavior during conflicts."
+  },
+  {
+    "id": "97_1",
+    "source": "Premanand Maharaj",
+    "video_title": "We, husband and wife, fight a lot. We don't even want to separate, so what should we do?",
+    "category": "Emotional Intelligence",
+    "topic": "Responding instead of reacting",
+    "keywords": [
+      "anger",
+      "self-control",
+      "reaction",
+      "peace",
+      "understanding"
+    ],
+    "teaching": "Taking time to cool down before responding can prevent minor disagreements from becoming major conflicts."
+  },
+  {
+    "id": "97_2",
+    "source": "Premanand Maharaj",
+    "video_title": "We, husband and wife, fight a lot. We don't even want to separate, so what should we do?",
+    "category": "Love",
+    "topic": "Building harmony through respect",
+    "keywords": [
+      "respect",
+      "love",
+      "partnership",
+      "care",
+      "family"
+    ],
+    "teaching": "Mutual respect, affection, and empathy form the foundation of long-lasting relationships."
+  }
+],
+[
+  {
+    "id": "98_0",
+    "source": "Premanand Maharaj",
+    "video_title": "We are lowly, mean, sinful, and have flaws, yet we will find God, but how?",
+    "category": "Compassion",
+    "topic": "Hope despite imperfections",
+    "keywords": [
+      "hope",
+      "flaws",
+      "forgiveness",
+      "growth",
+      "faith"
+    ],
+    "teaching": "Personal imperfections do not prevent growth; humility and sincere effort can become powerful catalysts for transformation."
+  },
+  {
+    "id": "98_1",
+    "source": "Premanand Maharaj",
+    "video_title": "We are lowly, mean, sinful, and have flaws, yet we will find God, but how?",
+    "category": "Humility",
+    "topic": "Acknowledging limitations",
+    "keywords": [
+      "humility",
+      "self-awareness",
+      "limitations",
+      "learning",
+      "growth"
+    ],
+    "teaching": "Recognizing one's limitations honestly can open the door to deeper wisdom and personal development."
+  },
+  {
+    "id": "98_2",
+    "source": "Premanand Maharaj",
+    "video_title": "We are lowly, mean, sinful, and have flaws, yet we will find God, but how?",
+    "category": "Surrender",
+    "topic": "Trusting a higher ideal",
+    "keywords": [
+      "surrender",
+      "faith",
+      "trust",
+      "devotion",
+      "guidance"
+    ],
+    "teaching": "Many spiritual paths emphasize that sincere trust and openness can be more important than personal perfection."
+  }
+],
+[
+  {
+    "id": "99_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Is it wrong to be too nice?",
+    "category": "Character",
+    "topic": "The meaning of true goodness",
+    "keywords": [
+      "goodness",
+      "character",
+      "ego",
+      "kindness",
+      "peace"
+    ],
+    "teaching": "Genuine goodness is often measured by inner stability, humility, and consistent kindness rather than self-image."
+  },
+  {
+    "id": "99_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Is it wrong to be too nice?",
+    "category": "Boundaries",
+    "topic": "Balancing kindness and strength",
+    "keywords": [
+      "boundaries",
+      "respect",
+      "assertiveness",
+      "strength",
+      "wisdom"
+    ],
+    "teaching": "Being kind does not require tolerating unlimited mistreatment; healthy boundaries can coexist with compassion."
+  },
+  {
+    "id": "99_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Is it wrong to be too nice?",
+    "category": "Forgiveness",
+    "topic": "Responding to offense",
+    "keywords": [
+      "forgiveness",
+      "offense",
+      "patience",
+      "understanding",
+      "peace"
+    ],
+    "teaching": "Responding to hurt with patience and understanding can sometimes transform conflicts and reduce suffering."
+  },
+  {
+    "id": "99_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Is it wrong to be too nice?",
+    "category": "Perspective",
+    "topic": "Reframing adversity",
+    "keywords": [
+      "perspective",
+      "resilience",
+      "growth",
+      "adversity",
+      "acceptance"
+    ],
+    "teaching": "Reframing challenges through a broader perspective can help reduce resentment and increase resilience."
+  }
+],
+[
+  {
+    "id": "100_0",
+    "source": "Premanand Maharaj",
+    "video_title": "You say the world is false, but how can it be false?",
+    "category": "Philosophy",
+    "topic": "The nature of reality",
+    "keywords": [
+      "reality",
+      "illusion",
+      "Vedanta",
+      "awareness",
+      "truth"
+    ],
+    "teaching": "Many philosophical traditions use the idea of illusion to encourage people to question assumptions and seek deeper truths about existence."
+  },
+  {
+    "id": "100_1",
+    "source": "Premanand Maharaj",
+    "video_title": "You say the world is false, but how can it be false?",
+    "category": "Self-Awareness",
+    "topic": "Waking from ignorance",
+    "keywords": [
+      "awareness",
+      "ignorance",
+      "wisdom",
+      "self-knowledge",
+      "growth"
+    ],
+    "teaching": "Personal growth often begins when individuals examine their attachments, habits, and assumptions more deeply."
+  },
+  {
+    "id": "100_2",
+    "source": "Premanand Maharaj",
+    "video_title": "You say the world is false, but how can it be false?",
+    "category": "Spiritual Practice",
+    "topic": "Life as an opportunity",
+    "keywords": [
+      "life",
+      "purpose",
+      "opportunity",
+      "growth",
+      "spirituality"
+    ],
+    "teaching": "Human life can be viewed as a valuable opportunity for learning, self-development, and the pursuit of higher meaning."
+  },
+  {
+    "id": "100_3",
+    "source": "Premanand Maharaj",
+    "video_title": "You say the world is false, but how can it be false?",
+    "category": "Non-Duality",
+    "topic": "Seeing unity",
+    "keywords": [
+      "non-duality",
+      "unity",
+      "Brahman",
+      "oneness",
+      "consciousness"
+    ],
+    "teaching": "Non-dual philosophies teach that apparent divisions may conceal a deeper underlying unity within existence."
+  }
+]
+]

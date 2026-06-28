@@ -1,0 +1,988 @@
+[
+  {
+    "id": "BG_5_1",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 1,
+    "category": "Spiritual Inquiry",
+    "topic": "Renunciation vs Karma Yoga",
+    "keywords": ["renunciation", "karma yoga", "Arjuna", "spiritual path"],
+    "verse_text": "Arjuna asks Krishna whether renunciation of action or the Yoga of action is superior.",
+    "teaching": "Seekers must understand the most effective path to spiritual progress."
+  },
+  {
+    "id": "BG_5_2",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 2,
+    "category": "Karma Yoga",
+    "topic": "Superiority of selfless action",
+    "keywords": ["karma yoga", "renunciation", "action", "liberation"],
+    "verse_text": "Both renunciation and Karma Yoga lead to liberation, but Karma Yoga is superior.",
+    "teaching": "Selfless action is generally a more practical and effective spiritual path than external renunciation."
+  },
+  {
+    "id": "BG_5_3",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 3,
+    "category": "Detachment",
+    "topic": "True renunciation",
+    "keywords": ["detachment", "renunciation", "duality", "freedom"],
+    "verse_text": "One who neither hates nor desires is the true renunciate.",
+    "teaching": "Freedom from attraction and aversion is genuine renunciation."
+  },
+  {
+    "id": "BG_5_4",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 4,
+    "category": "Spiritual Knowledge",
+    "topic": "Unity of knowledge and action",
+    "keywords": ["knowledge", "karma yoga", "unity", "wisdom"],
+    "verse_text": "Only the ignorant see knowledge and Karma Yoga as separate paths.",
+    "teaching": "True wisdom recognizes that knowledge and selfless action complement each other."
+  },
+  {
+    "id": "BG_5_5",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 5,
+    "category": "Spiritual Knowledge",
+    "topic": "Common destination",
+    "keywords": ["knowledge", "karma yoga", "liberation", "Brahman"],
+    "verse_text": "The destination attained through knowledge is also attained through Karma Yoga.",
+    "teaching": "Different authentic spiritual paths ultimately lead to the same realization."
+  },
+  {
+    "id": "BG_5_6",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 6,
+    "category": "Karma Yoga",
+    "topic": "Difficulty of renunciation",
+    "keywords": ["renunciation", "yoga", "Brahman", "discipline"],
+    "verse_text": "Renunciation without Yoga is difficult, while one established in Yoga quickly reaches Brahman.",
+    "teaching": "Inner discipline is necessary before true renunciation becomes possible."
+  },
+  {
+    "id": "BG_5_7",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 7,
+    "category": "Self Realization",
+    "topic": "Purity through action",
+    "keywords": ["self-control", "purity", "unity", "action"],
+    "verse_text": "A purified Karma Yogi sees the same Self in all beings and remains untouched by action.",
+    "teaching": "Purity and universal vision free one from karmic contamination."
+  },
+  {
+    "id": "BG_5_8_9",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": "8-9",
+    "category": "Non Doership",
+    "topic": "Witness consciousness",
+    "keywords": ["non-doership", "senses", "awareness", "self"],
+    "verse_text": "The enlightened know that the senses interact with objects while the Self remains the witness.",
+    "teaching": "Realization of non-doership removes ego and attachment."
+  },
+  {
+    "id": "BG_5_10",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 10,
+    "category": "Karma Yoga",
+    "topic": "Offering actions to God",
+    "keywords": ["Brahman", "offering", "detachment", "sin"],
+    "verse_text": "One who offers actions to Brahman remains untouched by sin like a lotus leaf untouched by water.",
+    "teaching": "Dedication of actions to the Divine protects one from karmic bondage."
+  },
+  {
+    "id": "BG_5_11",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 11,
+    "category": "Self Purification",
+    "topic": "Action as purification",
+    "keywords": ["purification", "body", "mind", "senses"],
+    "verse_text": "Yogis perform actions through body, mind, intellect, and senses for self-purification.",
+    "teaching": "The purpose of disciplined action is purification of consciousness."
+  },
+  {
+    "id": "BG_5_12",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 12,
+    "category": "Detachment",
+    "topic": "Peace through renouncing fruits",
+    "keywords": ["peace", "desire", "attachment", "results"],
+    "verse_text": "The detached person attains peace, while attachment to results creates bondage.",
+    "teaching": "Freedom from craving leads to lasting peace."
+  },
+  {
+    "id": "BG_5_13",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 13,
+    "category": "Soul & Body",
+    "topic": "Nine-gated city",
+    "keywords": ["body", "soul", "nine gates", "detachment"],
+    "verse_text": "The embodied soul resides peacefully in the city of nine gates without attachment to action.",
+    "teaching": "The body is merely a temporary dwelling place for the soul."
+  },
+  {
+    "id": "BG_5_14",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 14,
+    "category": "Nature of God",
+    "topic": "Nature performs actions",
+    "keywords": ["nature", "karma", "agency", "God"],
+    "verse_text": "The Lord does not create actions or agency; Nature carries out all activity.",
+    "teaching": "Material nature functions according to its laws while God remains transcendental."
+  },
+  {
+    "id": "BG_5_15",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 15,
+    "category": "Ignorance & Knowledge",
+    "topic": "Cause of delusion",
+    "keywords": ["ignorance", "knowledge", "karma", "delusion"],
+    "verse_text": "Ignorance covers knowledge, causing beings to become deluded.",
+    "teaching": "Spiritual ignorance is the root cause of human suffering."
+  },
+  {
+    "id": "BG_5_16",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 16,
+    "category": "Spiritual Knowledge",
+    "topic": "Knowledge reveals Brahman",
+    "keywords": ["knowledge", "Brahman", "light", "ignorance"],
+    "verse_text": "Knowledge destroys ignorance and reveals the Supreme like the sun dispels darkness.",
+    "teaching": "True knowledge illuminates spiritual reality."
+  },
+  {
+    "id": "BG_5_17",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 17,
+    "category": "Liberation",
+    "topic": "Absorption in Brahman",
+    "keywords": ["Brahman", "liberation", "knowledge", "goal"],
+    "verse_text": "Those absorbed in Brahman attain liberation and freedom from rebirth.",
+    "teaching": "Single-pointed focus on the Divine leads to ultimate liberation."
+  },
+  {
+    "id": "BG_5_18",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 18,
+    "category": "Equality & Compassion",
+    "topic": "Equal vision",
+    "keywords": ["equality", "compassion", "wisdom", "all beings"],
+    "verse_text": "The wise see a learned Brahmin, cow, elephant, dog, and outcaste with equal vision.",
+    "teaching": "Spiritual wisdom recognizes the same divine essence in all beings."
+  },
+  {
+    "id": "BG_5_19",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 19,
+    "category": "Liberation",
+    "topic": "Conquering birth",
+    "keywords": ["birth", "Brahman", "freedom", "equanimity"],
+    "verse_text": "Those established in equality overcome worldly bondage and abide in Brahman.",
+    "teaching": "Equal vision is a sign of liberation while living."
+  },
+  {
+    "id": "BG_5_20",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 20,
+    "category": "Equanimity",
+    "topic": "Steadiness amid dualities",
+    "keywords": ["equanimity", "pleasant", "unpleasant", "Brahman"],
+    "verse_text": "The knower of Brahman neither rejoices in gain nor grieves in loss.",
+    "teaching": "Inner steadiness transcends life's changing circumstances."
+  },
+  {
+    "id": "BG_5_21",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 21,
+    "category": "Inner Happiness",
+    "topic": "Joy within",
+    "keywords": ["inner bliss", "meditation", "Brahman", "happiness"],
+    "verse_text": "The unattached seeker finds happiness within and attains endless joy.",
+    "teaching": "True happiness comes from within, not from external objects."
+  },
+  {
+    "id": "BG_5_22",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 22,
+    "category": "Detachment",
+    "topic": "Temporary nature of pleasures",
+    "keywords": ["sense pleasures", "pain", "impermanence"],
+    "verse_text": "Pleasures born from sense contact are temporary and ultimately sources of suffering.",
+    "teaching": "Wise people do not become attached to fleeting sensory enjoyments."
+  },
+  {
+    "id": "BG_5_23",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 23,
+    "category": "Self Discipline",
+    "topic": "Conquering desire and anger",
+    "keywords": ["desire", "anger", "control", "yoga"],
+    "verse_text": "One who controls desire and anger before death is a true Yogi and a happy person.",
+    "teaching": "Mastery over impulses is essential for spiritual success."
+  },
+  {
+    "id": "BG_5_24",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 24,
+    "category": "Liberation",
+    "topic": "Inner illumination",
+    "keywords": ["moksha", "inner joy", "Brahman", "liberation"],
+    "verse_text": "One who rejoices within and is illuminated within attains Brahman and liberation.",
+    "teaching": "Spiritual fulfillment arises from discovering the Divine within oneself."
+  },
+  {
+    "id": "BG_5_25",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 25,
+    "category": "Liberation",
+    "topic": "Qualities of liberated sages",
+    "keywords": ["moksha", "self-control", "compassion", "purity"],
+    "verse_text": "Self-controlled sages whose sins and dualities are destroyed attain liberation and work for the welfare of all beings.",
+    "teaching": "Purity, compassion, and self-mastery characterize those who attain liberation."
+  },
+  {
+    "id": "BG_5_26",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 26,
+    "category": "Liberation",
+    "topic": "Freedom through self-mastery",
+    "keywords": ["moksha", "self-control", "desire", "anger", "self-realization"],
+    "verse_text": "Absolute freedom exists for self-controlled ascetics who are free from desire and anger, have mastered their thoughts, and realized the Self.",
+    "teaching": "Liberation is attained through self-realization and mastery over desires, anger, and the mind."
+  },
+  {
+    "id": "BG_5_27_28",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": "27-28",
+    "category": "Meditation & Yoga",
+    "topic": "Discipline of meditation",
+    "keywords": ["meditation", "breath control", "sense control", "liberation", "concentration"],
+    "verse_text": "The sage withdraws from external distractions, regulates the breath, controls the senses, mind, and intellect, and remains free from desire, fear, and anger.",
+    "teaching": "Meditative discipline and mastery of the inner faculties lead to lasting liberation."
+  },
+  {
+    "id": "BG_5_29",
+    "source": "Bhagavad Gita",
+    "chapter": 5,
+    "verse": 29,
+    "category": "Devotion to God",
+    "topic": "Knowing God as the supreme friend",
+    "keywords": ["God", "devotion", "peace", "sacrifice", "friend of all beings"],
+    "verse_text": "One who knows Krishna as the enjoyer of sacrifices and austerities, the Lord of all worlds, and the friend of all beings attains peace.",
+    "teaching": "True peace arises from understanding God's supreme position and His benevolent relationship with all beings."
+  },
+  {
+    "id": "BG_6_1",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 1,
+    "category": "Karma Yoga",
+    "topic": "True renunciation",
+    "keywords": ["karma yoga", "renunciation", "duty", "selfless action"],
+    "verse_text": "One who performs their prescribed duty without attachment to the fruits of action is both a true renunciate and a yogi.",
+    "teaching": "True renunciation is freedom from attachment to results, not mere withdrawal from action."
+  },
+  {
+    "id": "BG_6_2",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 2,
+    "category": "Renunciation",
+    "topic": "Yoga and renunciation",
+    "keywords": ["yoga", "renunciation", "desire", "thoughts"],
+    "verse_text": "Yoga is the same as true renunciation, and one cannot become a yogi without giving up selfish desires and mental attachments.",
+    "teaching": "Spiritual progress requires renouncing selfish motives and mental cravings."
+  },
+  {
+    "id": "BG_6_3",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 3,
+    "category": "Spiritual Practice",
+    "topic": "Stages of Yoga",
+    "keywords": ["action", "yoga", "meditation", "progress"],
+    "verse_text": "Action is the means for one aspiring to Yoga, while inner stillness becomes the means for one who has attained Yoga.",
+    "teaching": "Different stages of spiritual growth require different disciplines."
+  },
+  {
+    "id": "BG_6_4",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 4,
+    "category": "Detachment",
+    "topic": "Attainment of Yoga",
+    "keywords": ["detachment", "sense objects", "action", "yoga"],
+    "verse_text": "A person attains Yoga when they become free from attachment to sense objects and actions.",
+    "teaching": "Detachment from worldly attractions is a hallmark of spiritual maturity."
+  },
+  {
+    "id": "BG_6_5",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 5,
+    "category": "Mind Control",
+    "topic": "Self-elevation",
+    "keywords": ["self-effort", "mind", "discipline", "growth"],
+    "verse_text": "One should elevate oneself through one's own effort and never degrade oneself.",
+    "teaching": "Personal responsibility and self-discipline are essential for spiritual advancement."
+  },
+  {
+    "id": "BG_6_6",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 6,
+    "category": "Mind Control",
+    "topic": "Friend and enemy",
+    "keywords": ["mind", "friend", "enemy", "self-mastery"],
+    "verse_text": "The controlled mind acts as a friend, while the uncontrolled mind behaves like an enemy.",
+    "teaching": "Mastery of the mind determines success or failure on the spiritual path."
+  },
+  {
+    "id": "BG_6_7",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 7,
+    "category": "Equanimity",
+    "topic": "Balance in dualities",
+    "keywords": ["equanimity", "pleasure", "pain", "honor", "dishonor"],
+    "verse_text": "The self-controlled person remains balanced amid pleasure and pain, honor and dishonor.",
+    "teaching": "Inner peace comes from remaining unaffected by life's changing circumstances."
+  },
+  {
+    "id": "BG_6_8",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 8,
+    "category": "Self Realization",
+    "topic": "Contentment in wisdom",
+    "keywords": ["wisdom", "self-knowledge", "samadhi", "contentment"],
+    "verse_text": "The realized yogi sees earth, stone, and gold with equal vision and remains content in Self-knowledge.",
+    "teaching": "True wisdom removes attachment to material distinctions."
+  },
+  {
+    "id": "BG_6_9",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 9,
+    "category": "Equality & Compassion",
+    "topic": "Equal vision toward all",
+    "keywords": ["equality", "friend", "enemy", "compassion", "impartiality"],
+    "verse_text": "The superior yogi treats friends, enemies, relatives, saints, and sinners with equal vision.",
+    "teaching": "Spiritual maturity expresses itself through impartiality and universal goodwill."
+  },
+  {
+    "id": "BG_6_10",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 10,
+    "category": "Meditation & Yoga",
+    "topic": "Preparation for meditation",
+    "keywords": ["solitude", "meditation", "self-control", "focus"],
+    "verse_text": "A yogi should meditate in solitude with a controlled mind and body, free from greed and expectation.",
+    "teaching": "A disciplined environment supports successful meditation."
+  },
+  {
+    "id": "BG_6_11",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 11,
+    "category": "Meditation & Yoga",
+    "topic": "Preparing the meditation seat",
+    "keywords": [
+      "meditation",
+      "seat",
+      "solitude",
+      "purity",
+      "discipline"
+    ],
+    "verse_text": "In a clean place, the yogi should establish a firm seat that is neither too high nor too low, prepared with appropriate materials.",
+    "teaching": "A pure and stable environment supports successful meditation and mental concentration."
+  },
+  {
+    "id": "BG_6_12_13",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": "12-13",
+    "category": "Meditation & Yoga",
+    "topic": "Meditation posture and concentration",
+    "keywords": [
+      "one-pointedness",
+      "posture",
+      "concentration",
+      "mind control",
+      "self-purification"
+    ],
+    "verse_text": "The yogi should sit with body, neck, and head aligned, control the senses and mind, and maintain focused attention while practicing meditation.",
+    "teaching": "Proper posture, sensory discipline, and one-pointed concentration are essential for inner purification and meditation."
+  },
+  {
+    "id": "BG_6_14",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 14,
+    "category": "Devotion to God",
+    "topic": "Meditation centered on God",
+    "keywords": [
+      "brahmacharya",
+      "fearlessness",
+      "devotion",
+      "God",
+      "meditation"
+    ],
+    "verse_text": "The yogi should remain serene, fearless, self-controlled, devoted to God, and focused upon Him as the supreme goal.",
+    "teaching": "Meditation reaches its highest form when the mind is disciplined and centered on God."
+  },
+  {
+    "id": "BG_6_15",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 15,
+    "category": "Liberation",
+    "topic": "Peace through meditation",
+    "keywords": [
+      "peace",
+      "liberation",
+      "mind control",
+      "God",
+      "yoga"
+    ],
+    "verse_text": "The yogi who continuously maintains a controlled and balanced mind attains divine peace and ultimate liberation.",
+    "teaching": "Steady meditation and mental discipline culminate in liberation and union with the Divine."
+  },
+  {
+    "id": "BG_6_16",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 16,
+    "category": "Moderation",
+    "topic": "Avoiding extremes",
+    "keywords": [
+      "balance",
+      "food",
+      "sleep",
+      "discipline",
+      "moderation"
+    ],
+    "verse_text": "Yoga cannot be successfully practiced by one who indulges excessively or deprives themselves excessively.",
+    "teaching": "Spiritual progress requires balance rather than extreme indulgence or extreme austerity."
+  },
+  {
+    "id": "BG_6_17",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 17,
+    "category": "Moderation",
+    "topic": "Balanced lifestyle",
+    "keywords": [
+      "moderation",
+      "food",
+      "sleep",
+      "work",
+      "recreation"
+    ],
+    "verse_text": "One who maintains moderation in eating, recreation, work, sleep, and wakefulness finds Yoga to be a destroyer of suffering.",
+    "teaching": "A balanced lifestyle creates the foundation for physical, mental, and spiritual well-being."
+  },
+  {
+    "id": "BG_6_18",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 18,
+    "category": "Meditation & Yoga",
+    "topic": "State of Yoga",
+    "keywords": [
+      "self-control",
+      "desirelessness",
+      "union",
+      "mind",
+      "self"
+    ],
+    "verse_text": "When the controlled mind rests in the Self alone and becomes free from desires, the seeker is established in Yoga.",
+    "teaching": "True Yoga begins when the mind becomes free from external cravings and rests in the Self."
+  },
+  {
+    "id": "BG_6_19",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 19,
+    "category": "Meditation & Yoga",
+    "topic": "Steadiness of mind",
+    "keywords": [
+      "concentration",
+      "lamp",
+      "mind",
+      "focus",
+      "meditation"
+    ],
+    "verse_text": "The focused mind of a yogi is compared to a lamp in a windless place that does not flicker.",
+    "teaching": "Meditation aims to develop unwavering concentration and mental steadiness."
+  },
+  {
+    "id": "BG_6_20",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 20,
+    "category": "Self Realization",
+    "topic": "Experiencing the Self",
+    "keywords": [
+      "self-realization",
+      "inner peace",
+      "meditation",
+      "self-awareness",
+      "contentment"
+    ],
+    "verse_text": "When the mind becomes completely quiet through meditation, the seeker realizes the Self and becomes fully satisfied within.",
+    "teaching": "The ultimate purpose of meditation is direct Self-realization and inner fulfillment."
+  },
+  {
+    "id": "BG_6_21",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 21,
+    "category": "Spiritual Experience",
+    "topic": "Transcendental bliss",
+    "keywords": [
+      "bliss",
+      "transcendence",
+      "intellect",
+      "meditation",
+      "self-realization"
+    ],
+    "verse_text": "The yogi experiences infinite bliss that transcends the senses and is grasped only by the purified intellect.",
+    "teaching": "True spiritual happiness lies beyond sensory pleasures and is realized through inner spiritual awakening."
+  },
+  {
+    "id": "BG_6_22",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 22,
+    "category": "Spiritual Experience",
+    "topic": "Unshakable fulfillment",
+    "keywords": [
+      "contentment",
+      "bliss",
+      "equanimity",
+      "stability",
+      "realization"
+    ],
+    "verse_text": "Having attained spiritual realization, the yogi considers no other gain superior and remains unmoved even by great sorrow.",
+    "teaching": "Divine realization provides complete fulfillment and freedom from disturbance caused by worldly suffering."
+  },
+  {
+    "id": "BG_6_23",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 23,
+    "category": "Meditation & Yoga",
+    "topic": "Definition of Yoga",
+    "keywords": [
+      "yoga",
+      "suffering",
+      "determination",
+      "practice",
+      "discipline"
+    ],
+    "verse_text": "Yoga is the state of freedom from union with suffering and must be practiced with determination and perseverance.",
+    "teaching": "Consistent effort and unwavering commitment are essential for attaining liberation from suffering."
+  },
+  {
+    "id": "BG_6_24_25",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": "24-25",
+    "category": "Mind Control",
+    "topic": "Gradual mastery of the mind",
+    "keywords": [
+      "desire",
+      "mind control",
+      "detachment",
+      "concentration",
+      "self-discipline"
+    ],
+    "verse_text": "A seeker should abandon desires, restrain the senses, and gradually establish the mind in the Self through steady determination.",
+    "teaching": "Spiritual progress occurs gradually through disciplined control of desires and persistent concentration on the Self."
+  },
+  {
+    "id": "BG_6_26",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 26,
+    "category": "Mind Control",
+    "topic": "Handling a wandering mind",
+    "keywords": [
+      "mind",
+      "focus",
+      "meditation",
+      "discipline",
+      "awareness"
+    ],
+    "verse_text": "Whenever the restless mind wanders, it should be gently brought back under the control of the Self.",
+    "teaching": "Meditation is strengthened through repeatedly redirecting the wandering mind toward spiritual focus."
+  },
+  {
+    "id": "BG_6_27",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 27,
+    "category": "Spiritual Experience",
+    "topic": "Supreme peace",
+    "keywords": [
+      "peace",
+      "purity",
+      "brahman",
+      "inner calm",
+      "bliss"
+    ],
+    "verse_text": "The yogi whose mind is peaceful, free from passion and sin, attains supreme bliss.",
+    "teaching": "Purity and inner tranquility open the door to the highest spiritual happiness."
+  },
+  {
+    "id": "BG_6_28",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 28,
+    "category": "Liberation",
+    "topic": "Union with Brahman",
+    "keywords": [
+      "brahman",
+      "liberation",
+      "bliss",
+      "meditation",
+      "purification"
+    ],
+    "verse_text": "The yogi who constantly practices meditation becomes free from sin and experiences boundless spiritual bliss through union with Brahman.",
+    "teaching": "Regular spiritual practice purifies the soul and leads to direct experience of divine bliss."
+  },
+  {
+    "id": "BG_6_29",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 29,
+    "category": "Vision of Equality",
+    "topic": "Seeing the Self everywhere",
+    "keywords": [
+      "equality",
+      "self",
+      "unity",
+      "compassion",
+      "oneness"
+    ],
+    "verse_text": "The yogi sees the Self present in all beings and all beings existing within the Self.",
+    "teaching": "Spiritual realization reveals the essential unity underlying all forms of life."
+  },
+  {
+    "id": "BG_6_30",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 30,
+    "category": "Devotion to God",
+    "topic": "Seeing God everywhere",
+    "keywords": [
+      "God",
+      "devotion",
+      "divine vision",
+      "unity",
+      "bhakti"
+    ],
+    "verse_text": "One who sees God everywhere and everything existing in God remains eternally united with Him.",
+    "teaching": "The highest devotion is to perceive God's presence in all existence and maintain constant divine awareness."
+  },
+  {
+    "id": "BG_6_31",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 31,
+    "category": "Devotion to God",
+    "topic": "Unity with God",
+    "keywords": [
+      "devotion",
+      "unity",
+      "God",
+      "bhakti",
+      "spiritual realization"
+    ],
+    "verse_text": "The yogi who worships God present in all beings while established in unity remains constantly united with Him regardless of external circumstances.",
+    "teaching": "True devotion means recognizing God's presence in every being and remaining connected to Him in all aspects of life."
+  },
+  {
+    "id": "BG_6_32",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 32,
+    "category": "Vision of Equality",
+    "topic": "Empathy and universal vision",
+    "keywords": [
+      "equality",
+      "compassion",
+      "empathy",
+      "self",
+      "oneness"
+    ],
+    "verse_text": "The highest yogi sees all beings as similar to oneself and regards their happiness and suffering as one's own.",
+    "teaching": "Spiritual maturity is expressed through deep empathy and equal regard for the experiences of all beings."
+  },
+  {
+    "id": "BG_6_33",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 33,
+    "category": "Spiritual Doubt",
+    "topic": "Difficulty of maintaining equanimity",
+    "keywords": [
+      "doubt",
+      "equanimity",
+      "mind",
+      "yoga",
+      "challenge"
+    ],
+    "verse_text": "Arjuna questions how the state of mental balance and equanimity taught by Krishna can be maintained because of the restless nature of the mind.",
+    "teaching": "Recognizing the challenges of spiritual practice is a natural step in the journey toward self-mastery."
+  },
+  {
+    "id": "BG_6_34",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 34,
+    "category": "Mind Control",
+    "topic": "Nature of the restless mind",
+    "keywords": [
+      "mind",
+      "restlessness",
+      "discipline",
+      "control",
+      "meditation"
+    ],
+    "verse_text": "Arjuna describes the mind as restless, turbulent, powerful, and difficult to restrain, comparing it to the wind.",
+    "teaching": "The uncontrolled mind is one of the greatest obstacles on the spiritual path."
+  },
+  {
+    "id": "BG_6_35",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 35,
+    "category": "Mind Control",
+    "topic": "Practice and detachment",
+    "keywords": [
+      "practice",
+      "detachment",
+      "discipline",
+      "mind",
+      "self-control"
+    ],
+    "verse_text": "Krishna agrees that the mind is difficult to control but explains that it can be mastered through constant practice and detachment.",
+    "teaching": "Persistent effort combined with freedom from attachment is the key to controlling the mind."
+  },
+  {
+    "id": "BG_6_36",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 36,
+    "category": "Meditation & Yoga",
+    "topic": "Requirement for success in Yoga",
+    "keywords": [
+      "yoga",
+      "self-control",
+      "discipline",
+      "effort",
+      "attainment"
+    ],
+    "verse_text": "Yoga is difficult for one whose mind is uncontrolled, but it can be attained by a disciplined and sincere seeker through proper means.",
+    "teaching": "Spiritual success depends upon self-mastery, determination, and disciplined effort."
+  },
+  {
+    "id": "BG_6_37",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 37,
+    "category": "Spiritual Doubt",
+    "topic": "Fate of the unsuccessful yogi",
+    "keywords": [
+      "faith",
+      "yoga",
+      "failure",
+      "spiritual progress",
+      "doubt"
+    ],
+    "verse_text": "Arjuna asks what happens to a sincere seeker who has faith but fails to attain perfection because of an unsteady mind.",
+    "teaching": "The question highlights the concern about whether spiritual efforts can ever be lost."
+  },
+  {
+    "id": "BG_6_38",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 38,
+    "category": "Spiritual Doubt",
+    "topic": "Fear of spiritual loss",
+    "keywords": [
+      "failure",
+      "uncertainty",
+      "spiritual journey",
+      "doubt",
+      "seeker"
+    ],
+    "verse_text": "Arjuna wonders whether a seeker who falls from the path of Yoga becomes lost like a fragmented cloud, deprived of both worldly and spiritual success.",
+    "teaching": "Many seekers fear that incomplete spiritual effort may lead to total loss, prompting the need for divine clarification."
+  },
+  {
+    "id": "BG_6_39",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 39,
+    "category": "Seeking Divine Guidance",
+    "topic": "Removal of doubt",
+    "keywords": [
+      "guidance",
+      "guru",
+      "faith",
+      "clarity",
+      "wisdom"
+    ],
+    "verse_text": "Arjuna requests Krishna to completely remove his doubt, acknowledging that only the Lord can resolve it fully.",
+    "teaching": "Spiritual doubts are best resolved through surrender to divine wisdom and authentic guidance."
+  },
+  {
+    "id": "BG_6_40",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 40,
+    "category": "Divine Assurance",
+    "topic": "No effort is lost",
+    "keywords": [
+      "hope",
+      "spiritual progress",
+      "karma",
+      "assurance",
+      "divine grace"
+    ],
+    "verse_text": "Krishna assures Arjuna that one who performs sincere spiritual effort never meets destruction, either in this world or the next.",
+    "teaching": "Every genuine spiritual endeavor is preserved and contributes to future progress; no sincere effort is ever wasted."
+  },
+  {
+    "id": "BG_6_41_42",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": "41-42",
+    "category": "Spiritual Progress Across Lifetimes",
+    "topic": "Future birth of an unsuccessful yogi",
+    "keywords": [
+      "rebirth",
+      "karma",
+      "spiritual progress",
+      "yogi",
+      "past lives"
+    ],
+    "verse_text": "A yogi who falls short of perfection first enjoys the realms of the righteous and is later reborn in a pure, prosperous, or spiritually advanced family.",
+    "teaching": "No sincere spiritual effort is ever lost; accumulated merits provide favorable conditions for continued spiritual growth in future lives."
+  },
+  {
+    "id": "BG_6_43",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 43,
+    "category": "Spiritual Progress Across Lifetimes",
+    "topic": "Revival of past spiritual knowledge",
+    "keywords": [
+      "past lives",
+      "knowledge",
+      "samskara",
+      "growth",
+      "spiritual journey"
+    ],
+    "verse_text": "The reborn seeker reconnects with the spiritual wisdom acquired in previous lives and resumes the journey with renewed determination.",
+    "teaching": "Spiritual impressions remain with the soul and naturally reawaken when favorable circumstances arise."
+  },
+  {
+    "id": "BG_6_44",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 44,
+    "category": "Spiritual Progress Across Lifetimes",
+    "topic": "Power of previous practice",
+    "keywords": [
+      "practice",
+      "samskara",
+      "yoga",
+      "spiritual momentum",
+      "destiny"
+    ],
+    "verse_text": "The force of past spiritual practice naturally draws the seeker toward Yoga, even without conscious effort.",
+    "teaching": "Spiritual disciplines create lasting momentum that continues to guide the soul toward higher realization."
+  },
+  {
+    "id": "BG_6_45",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 45,
+    "category": "Liberation",
+    "topic": "Gradual attainment of perfection",
+    "keywords": [
+      "liberation",
+      "perfection",
+      "effort",
+      "purification",
+      "spiritual evolution"
+    ],
+    "verse_text": "Through persistent effort over many births, the yogi becomes purified and ultimately reaches the highest spiritual goal.",
+    "teaching": "God-realization is achieved through continuous sincere effort and gradual purification of the soul."
+  },
+  {
+    "id": "BG_6_46",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 46,
+    "category": "Meditation & Yoga",
+    "topic": "Superiority of the yogi",
+    "keywords": [
+      "yogi",
+      "meditation",
+      "ascetic",
+      "knowledge",
+      "action"
+    ],
+    "verse_text": "The yogi is superior to ascetics, scriptural scholars, and ritualistic workers; therefore Arjuna is advised to become a yogi.",
+    "teaching": "Direct spiritual realization through Yoga surpasses mere austerity, intellectual knowledge, or ritualistic action."
+  },
+  {
+    "id": "BG_6_47",
+    "source": "Bhagavad Gita",
+    "chapter": 6,
+    "verse": 47,
+    "category": "Devotion to God",
+    "topic": "The highest yogi",
+    "keywords": [
+      "bhakti",
+      "faith",
+      "devotion",
+      "God",
+      "supreme yogi"
+    ],
+    "verse_text": "Among all yogis, the one who worships God with faith and whose mind is absorbed in Him is considered the highest.",
+    "teaching": "Loving devotion to God is the supreme expression of Yoga and the highest spiritual path."
+  }
+]
+  

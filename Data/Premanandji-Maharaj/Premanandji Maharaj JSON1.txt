@@ -1,0 +1,1703 @@
+[
+[
+  {
+    "id": "1_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Do not consider this a defeat, it is a sign of your victory",
+    "category": "Spiritual Practice",
+    "topic": "Spiritual exhaustion is not failure",
+    "keywords": [
+      "spiritual seeker",
+      "disappointment",
+      "restlessness",
+      "divine bliss",
+      "old habits",
+      "spiritual progress"
+    ],
+    "teaching": "A seeker may feel disappointed, restless, and deprived of divine bliss despite sincerely following spiritual disciplines, reading scriptures, and avoiding negative actions. Such exhaustion should not be seen as failure. It indicates that the seeker is actively overcoming deep-rooted tendencies and is approaching spiritual success and divine grace."
+  },
+  {
+    "id": "1_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Do not consider this a defeat, it is a sign of your victory",
+    "category": "Spiritual Practice",
+    "topic": "Despair is a sign of nearing success",
+    "keywords": [
+      "despair",
+      "exhaustion",
+      "victory",
+      "divine attainment",
+      "spiritual struggle"
+    ],
+    "teaching": "Feeling tired, defeated, and discouraged during spiritual practice is natural. Deep exhaustion from fighting inner weaknesses is often a sign that the seeker is very close to attaining divine realization and spiritual victory."
+  },
+  {
+    "id": "1_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Do not consider this a defeat, it is a sign of your victory",
+    "category": "Spiritual Practice",
+    "topic": "The darkest hour before dawn",
+    "keywords": [
+      "Amavasya",
+      "darkness",
+      "divine grace",
+      "hope",
+      "transformation"
+    ],
+    "teaching": "Periods of intense frustration resemble the final hours of a dark new moon night. Although the darkness appears endless, it actually signals that the light of divine grace is about to arise and remove the accumulated effects of past actions."
+  },
+  {
+    "id": "1_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Do not consider this a defeat, it is a sign of your victory",
+    "category": "Surrender to God",
+    "topic": "The Arjuna analogy",
+    "keywords": [
+      "Arjuna",
+      "Krishna",
+      "surrender",
+      "Mahabharata",
+      "guaranteed victory"
+    ],
+    "teaching": "Arjuna's victory became certain the moment he surrendered to Lord Krishna, even though he still had to endure a difficult eighteen-day war. Similarly, when a seeker truly surrenders to God, ultimate spiritual victory becomes assured despite ongoing struggles and hardships."
+  },
+  {
+    "id": "1_4",
+    "source": "Premanand Maharaj",
+    "video_title": "Do not consider this a defeat, it is a sign of your victory",
+    "category": "Mind and Intellect",
+    "topic": "The power of heightened discernment",
+    "keywords": [
+      "vivek",
+      "discernment",
+      "worldly pleasures",
+      "intellect",
+      "detachment"
+    ],
+    "teaching": "A seeker's growing lack of attraction toward worldly pleasures is often the result of sharpened discernment. The intellect begins recognizing the temporary and limited nature of worldly experiences, preventing deep attachment to them."
+  },
+  {
+    "id": "1_5",
+    "source": "Premanand Maharaj",
+    "video_title": "Do not consider this a defeat, it is a sign of your victory",
+    "category": "Spiritual Practice",
+    "topic": "Stay the course and do not deviate",
+    "keywords": [
+      "patience",
+      "discipline",
+      "spiritual routine",
+      "perseverance",
+      "transformation"
+    ],
+    "teaching": "Seekers should not abandon their spiritual disciplines in search of temporary worldly comfort. By remaining patient and steadfast, they eventually experience a profound transformation that brings extraordinary bliss and higher spiritual realization."
+  },
+  {
+    "id": "1_6",
+    "source": "Premanand Maharaj",
+    "video_title": "Do not consider this a defeat, it is a sign of your victory",
+    "category": "Surrender to God",
+    "topic": "God's unfailing support",
+    "keywords": [
+      "God",
+      "refuge",
+      "faith",
+      "divine protection",
+      "support"
+    ],
+    "teaching": "God never abandons a person who sincerely takes refuge in Him. Regardless of inner turmoil or difficult circumstances, divine support remains constant, and spiritual disappointment has no place in the life of one who truly relies on God."
+  }
+],
+[
+  {
+    "id": "2_0",
+    "source": "Premanand Maharaj",
+    "video_title": "How to chant holy name?",
+    "category": "Naam Japa",
+    "topic": "Proper method and progression of Naam Jap",
+    "keywords": [
+      "Naam Jap",
+      "holy name",
+      "mala",
+      "mental chanting",
+      "continuous devotion"
+    ],
+    "teaching": "The proper practice of Naam Jap begins with external chanting using a mala to steady the mind, but the ultimate goal is to internalize the mantra so deeply that it continues effortlessly within one's breath and consciousness. True devotion matures into an uninterrupted flow that remains unaffected by external circumstances."
+  },
+  {
+    "id": "2_1",
+    "source": "Premanand Maharaj",
+    "video_title": "How to chant holy name?",
+    "category": "Naam Japa",
+    "topic": "Purpose and limitations of a mala",
+    "keywords": [
+      "mala",
+      "rosary",
+      "beginners",
+      "mind control",
+      "chanting discipline"
+    ],
+    "teaching": "A mala helps beginners prevent the mind from wandering into worldly thoughts and provides structure for spiritual practice. However, seekers should not become dependent on it. If chanting is limited to the use of beads or a fixed number of rounds, devotion may become mechanical and stop whenever the mala is unavailable."
+  },
+  {
+    "id": "2_2",
+    "source": "Premanand Maharaj",
+    "video_title": "How to chant holy name?",
+    "category": "Naam Japa",
+    "topic": "Transitioning to mental chanting",
+    "keywords": [
+      "mental chanting",
+      "Agna Chakra",
+      "visualization",
+      "concentration",
+      "inner practice"
+    ],
+    "teaching": "Seekers should regularly practice chanting without a mala by mentally repeating and visualizing the holy name. One technique is to imagine the mantra being continuously written on the Agna Chakra at the center of the forehead. Even a few minutes of complete absorption in the mantra can produce a lasting spiritual effect."
+  },
+  {
+    "id": "2_3",
+    "source": "Premanand Maharaj",
+    "video_title": "How to chant holy name?",
+    "category": "Mind Control",
+    "topic": "Training the mind against distractions",
+    "keywords": [
+      "distractions",
+      "focus",
+      "mental discipline",
+      "training",
+      "concentration"
+    ],
+    "teaching": "A seeker must train the mind to maintain chanting under all circumstances. Just as soldiers prepare for difficult conditions, spiritual practitioners should develop the ability to continue internal chanting amidst noise, crowds, entertainment, and other distractions without losing focus."
+  },
+  {
+    "id": "2_4",
+    "source": "Premanand Maharaj",
+    "video_title": "How to chant holy name?",
+    "category": "Naam Japa",
+    "topic": "Maintaining chanting during conversations",
+    "keywords": [
+      "conversation",
+      "awareness",
+      "internal chanting",
+      "visualization",
+      "continuous remembrance"
+    ],
+    "teaching": "Spiritual remembrance does not need to stop during social interactions. A practitioner can maintain internal chanting while listening to others by visualizing the holy name on the face of the person speaking, allowing devotion and daily activities to continue together."
+  },
+  {
+    "id": "2_5",
+    "source": "Premanand Maharaj",
+    "video_title": "How to chant holy name?",
+    "category": "Advanced Spiritual States",
+    "topic": "The sleepless devotion of saints",
+    "keywords": [
+      "Tandra",
+      "saints",
+      "trance",
+      "continuous devotion",
+      "spiritual consciousness"
+    ],
+    "teaching": "Advanced practitioners may enter a state known as Tandra, where they are neither fully awake nor fully asleep. In this condition, chanting continues naturally and effortlessly. Although saints may appear to be resting, their consciousness remains continuously engaged in devotion."
+  },
+  {
+    "id": "2_6",
+    "source": "Premanand Maharaj",
+    "video_title": "How to chant holy name?",
+    "category": "Bhakti",
+    "topic": "Inner devotion is the ultimate goal",
+    "keywords": [
+      "Bhajan",
+      "inner devotion",
+      "continuous remembrance",
+      "spiritual practice",
+      "devotion"
+    ],
+    "teaching": "The ultimate purpose of spiritual practice is not merely counting repetitions with a mala but cultivating uninterrupted inner devotion. True Bhajan occurs when remembrance of the divine continues naturally throughout every moment of life."
+  }
+],
+[
+  {
+    "id": "3_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Will chanting Radha bring salvation?",
+    "category": "Naam Japa",
+    "topic": "The transformative power of chanting Radha's name",
+    "keywords": [
+      "Radha",
+      "chanting",
+      "salvation",
+      "divine bliss",
+      "spiritual progress"
+    ],
+    "teaching": "A devotee questioned why endless chanting had not produced overwhelming divine bliss. The teaching explains that impressions and impurities accumulated over countless lifetimes cloud the mind and prevent immediate realization. The name of Radha remains fully effective, and any delay in experiencing its bliss is due to insufficient longing for the divine rather than any deficiency in the practice."
+  },
+  {
+    "id": "3_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Will chanting Radha bring salvation?",
+    "category": "Naam Japa",
+    "topic": "Guaranteed spiritual welfare through Radha's name",
+    "keywords": [
+      "Radha",
+      "salvation",
+      "spiritual welfare",
+      "Yamaraj",
+      "holy name"
+    ],
+    "teaching": "Chanting the name Radha guarantees spiritual welfare and liberation. Even a single sincere utterance is described as carrying immeasurable spiritual merit that transcends the power of karmic judgment."
+  },
+  {
+    "id": "3_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Will chanting Radha bring salvation?",
+    "category": "Faith and Devotion",
+    "topic": "Doubt is an illusion",
+    "keywords": [
+      "doubt",
+      "faith",
+      "grace",
+      "owl analogy",
+      "spiritual perception"
+    ],
+    "teaching": "The absence of immediate spiritual experiences does not mean that chanting is ineffective. Just as an owl cannot perceive the sun and mistakenly believes it has not risen, a conditioned mind may fail to recognize the divine grace already working within."
+  },
+  {
+    "id": "3_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Will chanting Radha bring salvation?",
+    "category": "Radha Krishna",
+    "topic": "The supreme power of Radha's name",
+    "keywords": [
+      "Radha",
+      "Krishna",
+      "holy name",
+      "ultimate truth",
+      "devotion"
+    ],
+    "teaching": "The name Radha is presented as the highest spiritual reality and supreme truth. The teaching states that Lord Krishna Himself continuously glorifies and chants the name of Radha."
+  },
+  {
+    "id": "3_4",
+    "source": "Premanand Maharaj",
+    "video_title": "Will chanting Radha bring salvation?",
+    "category": "Bhakti",
+    "topic": "The importance of intense longing for God",
+    "keywords": [
+      "longing",
+      "yearning",
+      "devotion",
+      "God realization",
+      "divine love"
+    ],
+    "teaching": "God appears difficult to attain because seekers often lack deep yearning and urgency for divine union. When sincere and intense longing awakens in the heart, divine realization follows naturally and swiftly."
+  }
+],
+[
+  {
+    "id": "4_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Guru be changed?",
+    "category": "Guru",
+    "topic": "Understanding the purpose of the Guru-disciple relationship",
+    "keywords": [
+      "Guru",
+      "disciple",
+      "spiritual progress",
+      "God realization",
+      "guidance"
+    ],
+    "teaching": "The sole purpose of the Guru-disciple relationship is to help the seeker attain God. If a seeker experiences prolonged stagnation and lack of spiritual growth, seeking higher guidance should not be viewed as betrayal but as a continuation of the journey toward divine realization."
+  },
+  {
+    "id": "4_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Guru be changed?",
+    "category": "Guru",
+    "topic": "God is the ultimate Guru",
+    "keywords": [
+      "God",
+      "Krishna",
+      "Guru",
+      "divine guidance",
+      "surrender"
+    ],
+    "teaching": "Seekers should regard God as their ultimate Guru. Through prayer and surrender, the Supreme Lord guides the seeker's heart internally and arranges suitable spiritual guidance externally."
+  },
+  {
+    "id": "4_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Guru be changed?",
+    "category": "Guru",
+    "topic": "The Guru is a principle, not merely a body",
+    "keywords": [
+      "Guru Tattva",
+      "Parabrahma",
+      "spiritual principle",
+      "divine teacher",
+      "truth"
+    ],
+    "teaching": "The true Guru is not limited to a particular physical body. Guru represents the divine principle of enlightenment and guidance, which can manifest through different individuals according to the seeker's spiritual needs."
+  },
+  {
+    "id": "4_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Guru be changed?",
+    "category": "Guru",
+    "topic": "Moving to the next stage of spiritual learning",
+    "keywords": [
+      "spiritual growth",
+      "higher guidance",
+      "next class",
+      "learning",
+      "progress"
+    ],
+    "teaching": "If a guide has helped a seeker reach a certain level but cannot take them further, respectfully moving toward a more advanced teacher is comparable to progressing from one grade to the next in school. It is growth, not disloyalty."
+  },
+  {
+    "id": "4_4",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Guru be changed?",
+    "category": "Spiritual Practice",
+    "topic": "Recognizing the signs of the right path",
+    "keywords": [
+      "peace",
+      "joy",
+      "spiritual direction",
+      "inner guidance",
+      "God"
+    ],
+    "teaching": "A genuine spiritual path generates deep peace, joy, clarity, and a strong attraction toward God. Persistent inner turmoil, fear, confusion, and stagnation may indicate the need for reassessment and further guidance."
+  },
+  {
+    "id": "4_5",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Guru be changed?",
+    "category": "Spiritual Conduct",
+    "topic": "Avoid fault-finding and criticism",
+    "keywords": [
+      "fault finding",
+      "criticism",
+      "respect",
+      "humility",
+      "spiritual downfall"
+    ],
+    "teaching": "If a seeker chooses to leave a spiritual environment, it should be done respectfully and quietly. Criticizing, condemning, or dwelling on the faults of teachers and fellow seekers damages one's own spiritual development and obstructs future progress."
+  }
+],
+[
+  {
+    "id": "5_0",
+    "source": "Premanand Maharaj",
+    "video_title": "No entry of words between Guru and Disciple",
+    "category": "Guru",
+    "topic": "The silent bond between Guru and disciple",
+    "keywords": [
+      "Guru",
+      "disciple",
+      "faith",
+      "surrender",
+      "spiritual connection"
+    ],
+    "teaching": "The deepest relationship between a Guru and disciple transcends language and intellectual expression. A disciple does not need eloquent words or constant outward displays of devotion to receive the Guru's grace. True spiritual transmission occurs through inner faith, surrender, and silent connection."
+  },
+  {
+    "id": "5_1",
+    "source": "Premanand Maharaj",
+    "video_title": "No entry of words between Guru and Disciple",
+    "category": "Guru",
+    "topic": "Grace is beyond words",
+    "keywords": [
+      "Guru's grace",
+      "silence",
+      "devotion",
+      "communication",
+      "spiritual transmission"
+    ],
+    "teaching": "A quiet or reserved disciple is not deprived of spiritual grace. The highest connection between Guru and disciple exists beyond spoken language, making verbal expression secondary to inner sincerity."
+  },
+  {
+    "id": "5_2",
+    "source": "Premanand Maharaj",
+    "video_title": "No entry of words between Guru and Disciple",
+    "category": "Guru",
+    "topic": "Inner faith attracts spiritual knowledge",
+    "keywords": [
+      "Guru Nishta",
+      "faith",
+      "knowledge",
+      "heart",
+      "devotion"
+    ],
+    "teaching": "Unwavering faith in the Guru works silently within the disciple. The Guru perceives this devotion and internally awakens wisdom, clarity, and spiritual understanding in the seeker's heart."
+  }
+],
+[
+  {
+    "id": "6_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Is charity, serving parents, or chanting the true Dharma?",
+    "category": "Dharma",
+    "topic": "Understanding the progressive levels of Dharma",
+    "keywords": [
+      "Dharma",
+      "Lok Dharma",
+      "Ved Dharma",
+      "Bhagavat Dharma",
+      "spiritual growth"
+    ],
+    "teaching": "Dharma unfolds in progressive stages. A person first fulfills worldly responsibilities through Lok Dharma, follows scriptural guidance through Ved Dharma, and ultimately enters Bhagavat Dharma, where devotion to God becomes the central purpose of life."
+  },
+  {
+    "id": "6_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Is charity, serving parents, or chanting the true Dharma?",
+    "category": "Dharma",
+    "topic": "The stages of Dharma",
+    "keywords": [
+      "worldly duties",
+      "scriptures",
+      "devotion",
+      "responsibility",
+      "Bhagavat Dharma"
+    ],
+    "teaching": "Serving as a parent, child, spouse, or citizen is part of Lok Dharma. Performing these duties according to scriptural principles constitutes Ved Dharma. These practices prepare the seeker for Bhagavat Dharma, where devotion to God becomes the highest priority."
+  },
+  {
+    "id": "6_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Is charity, serving parents, or chanting the true Dharma?",
+    "category": "Karma",
+    "topic": "Charity as a golden chain",
+    "keywords": [
+      "charity",
+      "karma",
+      "merit",
+      "bondage",
+      "dedication to God"
+    ],
+    "teaching": "Ordinary charity performed without devotion creates positive karma but still binds the soul to the cycle of action and reaction. Such merit is compared to a golden chain, which is more pleasant than an iron chain but remains a form of bondage. Charity becomes spiritually liberating when offered to God with devotion."
+  },
+  {
+    "id": "6_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Is charity, serving parents, or chanting the true Dharma?",
+    "category": "Naam Japa",
+    "topic": "Chanting fulfills all duties",
+    "keywords": [
+      "Naam Jap",
+      "holy name",
+      "devotion",
+      "duties",
+      "God realization"
+    ],
+    "teaching": "Performing daily responsibilities while continuously chanting God's name is considered the highest spiritual practice. Attaining divine bliss through remembrance of God fulfills the deeper purpose behind all worldly, moral, and religious duties."
+  }
+],
+[
+  {
+    "id": "7_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Do we go to a specific world after attaining God?",
+    "category": "God Realization",
+    "topic": "The true meaning of attaining God",
+    "keywords": [
+      "God realization",
+      "liberation",
+      "soul",
+      "divine union",
+      "spiritual awakening"
+    ],
+    "teaching": "Attaining God does not mean physically traveling to another planet or dimension. It is a profound inner realization in which the soul reconnects with its eternal source and transcends the illusion of material existence."
+  },
+  {
+    "id": "7_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Do we go to a specific world after attaining God?",
+    "category": "Spiritual Philosophy",
+    "topic": "All material worlds are temporary",
+    "keywords": [
+      "Maya",
+      "material worlds",
+      "Brahmaloka",
+      "impermanence",
+      "illusion"
+    ],
+    "teaching": "Every material realm, including the highest heavenly worlds, exists within Maya and is subject to change and destruction. Eternal reality exists only in God, His divine name, form, qualities, and abode."
+  },
+  {
+    "id": "7_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Do we go to a specific world after attaining God?",
+    "category": "God Realization",
+    "topic": "The ultimate homecoming",
+    "keywords": [
+      "homecoming",
+      "union",
+      "peace",
+      "soul",
+      "God"
+    ],
+    "teaching": "Realization of God feels like a lost child finally reuniting with loving parents after a long separation. It brings complete rest, fulfillment, and freedom from the endless wandering of countless lifetimes."
+  },
+  {
+    "id": "7_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Do we go to a specific world after attaining God?",
+    "category": "Divine Experience",
+    "topic": "The indescribable nature of divine bliss",
+    "keywords": [
+      "divine bliss",
+      "experience",
+      "love",
+      "realization",
+      "ineffable"
+    ],
+    "teaching": "The experience of divine love and God realization cannot be fully described through words. It can only be directly experienced, much like a mute person tasting sweetness yet being unable to explain it."
+  },
+  {
+    "id": "7_4",
+    "source": "Premanand Maharaj",
+    "video_title": "Do we go to a specific world after attaining God?",
+    "category": "Bhakti",
+    "topic": "God manifests within the heart",
+    "keywords": [
+      "chanting",
+      "pure living",
+      "seeing God in all",
+      "heart",
+      "divine presence"
+    ],
+    "teaching": "A seeker does not need to physically travel anywhere to meet God. Through chanting the divine name, living a pure life, and cultivating equal vision toward all beings, God becomes pleased and reveals His presence within the seeker's own heart."
+  }
+],
+[
+  {
+    "id": "8_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Words of great saints, listen carefully",
+    "category": "Sharanagati",
+    "topic": "The true meaning of surrender",
+    "keywords": [
+      "Sharanagati",
+      "surrender",
+      "God",
+      "faith",
+      "devotion"
+    ],
+    "teaching": "True surrender means completely handing over one's mind, body, and life to God. A surrendered devotee no longer lives under the burden of self-management but trusts God as the caretaker and purifier of their entire existence."
+  },
+  {
+    "id": "8_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Words of great saints, listen carefully",
+    "category": "Sharanagati",
+    "topic": "God takes the burden of the surrendered soul",
+    "keywords": [
+      "God's protection",
+      "burden",
+      "fearlessness",
+      "trust",
+      "grace"
+    ],
+    "teaching": "When a devotee genuinely surrenders, God assumes responsibility for their welfare. Such a person gradually becomes free from anxiety, fear, grief, doubt, and the constant pressure of trying to control every aspect of life."
+  },
+  {
+    "id": "8_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Words of great saints, listen carefully",
+    "category": "Sharanagati",
+    "topic": "Stop identifying with flaws",
+    "keywords": [
+      "impure thoughts",
+      "bad habits",
+      "ego",
+      "mind",
+      "surrender"
+    ],
+    "teaching": "Constantly worrying about personal weaknesses implies continued ownership of the mind and body. A surrendered devotee understands that the mind belongs to God, and therefore its purification ultimately rests in His hands."
+  },
+  {
+    "id": "8_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Words of great saints, listen carefully",
+    "category": "Bhakti",
+    "topic": "Rely on the relationship with God",
+    "keywords": [
+      "relationship with God",
+      "faith",
+      "devotion",
+      "trust",
+      "divine connection"
+    ],
+    "teaching": "Rather than relying solely on personal efforts and spiritual achievements, a devotee should cultivate unwavering faith in the relationship with God, firmly believing that they belong to Him and He belongs to them."
+  },
+  {
+    "id": "8_4",
+    "source": "Premanand Maharaj",
+    "video_title": "Words of great saints, listen carefully",
+    "category": "Mind Control",
+    "topic": "How to handle negative thoughts",
+    "keywords": [
+      "negative thoughts",
+      "mind",
+      "prayer",
+      "awareness",
+      "surrender"
+    ],
+    "teaching": "When disturbing thoughts arise, a devotee should avoid identifying with them. Instead, they should turn toward God with dependence and prayer, seeking divine protection for the mind rather than engaging in self-condemnation."
+  }
+],
+[
+  {
+    "id": "9_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Because of this one mistake, surrender is never complete",
+    "category": "Sharanagati",
+    "topic": "The greatest obstacle to surrender",
+    "keywords": [
+      "surrender",
+      "doubt",
+      "God's will",
+      "faith",
+      "acceptance"
+    ],
+    "teaching": "The biggest barrier to complete surrender is doubting, questioning, or finding fault with God's arrangements. True surrender requires trusting divine wisdom even when circumstances appear unfavorable."
+  },
+  {
+    "id": "9_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Because of this one mistake, surrender is never complete",
+    "category": "Sharanagati",
+    "topic": "No fault-finding in God's will",
+    "keywords": [
+      "God's will",
+      "acceptance",
+      "faith",
+      "trust",
+      "devotion"
+    ],
+    "teaching": "A surrendered devotee does not develop a negative attitude toward situations arranged by God. Whether faced with comfort or hardship, they maintain faith that divine wisdom is operating for their ultimate benefit."
+  },
+  {
+    "id": "9_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Because of this one mistake, surrender is never complete",
+    "category": "Sharanagati",
+    "topic": "The wingless bird analogy",
+    "keywords": [
+      "helplessness",
+      "dependence",
+      "bird analogy",
+      "trust",
+      "surrender"
+    ],
+    "teaching": "Perfect surrender resembles a wingless baby bird that cannot care for itself and relies entirely on its mother. Similarly, the devotee depends completely upon God's protection and provision."
+  },
+  {
+    "id": "9_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Because of this one mistake, surrender is never complete",
+    "category": "Bhakti",
+    "topic": "Grace cannot be purchased",
+    "keywords": [
+      "grace",
+      "love",
+      "charity",
+      "penance",
+      "devotion"
+    ],
+    "teaching": "Spiritual practices, charity, austerities, and good deeds do not compel God to reveal Himself. Divine grace flows naturally toward the devotee whose heart is filled with love, humility, and helpless dependence on God."
+  }
+],
+[
+  {
+    "id": "10_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee desire a new car or house?",
+    "category": "Grihastha Dharma",
+    "topic": "Material comforts and spiritual life",
+    "keywords": [
+      "householder",
+      "wealth",
+      "car",
+      "house",
+      "spirituality"
+    ],
+    "teaching": "A householder can acquire material comforts such as a home or vehicle without harming spiritual progress, provided these are obtained responsibly and used in accordance with righteous living and family duties."
+  },
+  {
+    "id": "10_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee desire a new car or house?",
+    "category": "Grihastha Dharma",
+    "topic": "Family comfort as service to God",
+    "keywords": [
+      "family",
+      "service",
+      "devotion",
+      "comfort",
+      "God"
+    ],
+    "teaching": "Providing safety, comfort, and happiness for one's family can become an act of devotion when family members are viewed as manifestations of God's presence and served with a spirit of love and responsibility."
+  },
+  {
+    "id": "10_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee desire a new car or house?",
+    "category": "Dharma",
+    "topic": "The importance of righteous wealth",
+    "keywords": [
+      "honest earnings",
+      "wealth",
+      "integrity",
+      "dharma",
+      "peace"
+    ],
+    "teaching": "Material comforts should be acquired only through honest and ethical means. Wealth earned through deception, corruption, or unnecessary debt often disturbs inner peace and creates future suffering."
+  },
+  {
+    "id": "10_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Should a householder devotee desire a new car or house?",
+    "category": "Detachment",
+    "topic": "Avoid personal extravagance",
+    "keywords": [
+      "simplicity",
+      "detachment",
+      "luxury",
+      "self-control",
+      "discipline"
+    ],
+    "teaching": "A devotee may spend generously on the genuine needs of parents, spouse, and children, yet maintain simplicity in personal living. Spiritual maturity involves avoiding unnecessary luxury, vanity, and indulgence while fulfilling family responsibilities."
+  }
+],
+[
+  {
+    "id": "11_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the state of Ultimate Rest? Have you experienced it?",
+    "category": "God Realization",
+    "topic": "Understanding Param Vishram",
+    "keywords": [
+      "Param Vishram",
+      "ultimate peace",
+      "rest",
+      "mind",
+      "divine bliss"
+    ],
+    "teaching": "Param Vishram is the state of ultimate inner rest where the mind, intellect, and ego completely cease chasing worldly desires. The seeker becomes immersed in divine bliss and remains free from anxiety, grief, and inner conflict."
+  },
+  {
+    "id": "11_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the state of Ultimate Rest? Have you experienced it?",
+    "category": "God Realization",
+    "topic": "Complete stillness of the mind",
+    "keywords": [
+      "stillness",
+      "mind",
+      "desires",
+      "peace",
+      "bliss"
+    ],
+    "teaching": "Ultimate peace is attained when all worldly desires and mental disturbances come to an end. In that state, the mind no longer fluctuates between attraction and aversion but remains continuously absorbed in divine joy."
+  },
+  {
+    "id": "11_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the state of Ultimate Rest? Have you experienced it?",
+    "category": "Grace",
+    "topic": "Grace over personal effort",
+    "keywords": [
+      "grace",
+      "effort",
+      "God",
+      "spiritual attainment",
+      "blessing"
+    ],
+    "teaching": "Param Vishram cannot be achieved solely through personal effort or intense spiritual practices. It manifests through even the slightest touch of God's grace, which brings profound inner transformation."
+  },
+  {
+    "id": "11_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the state of Ultimate Rest? Have you experienced it?",
+    "category": "Naam Japa",
+    "topic": "The holy name as the path to peace",
+    "keywords": [
+      "holy name",
+      "Naam Jap",
+      "peace",
+      "Chintamani",
+      "devotion"
+    ],
+    "teaching": "The divine name is described as a spiritual treasure that destroys worldly suffering and grants eternal peace. Constant remembrance and chanting of God's name lead the seeker toward the state of Param Vishram."
+  }
+],
+[
+  {
+    "id": "12_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What does Maharaj ji say when seekers judge each other based on sect and attire?",
+    "category": "Spiritual Conduct",
+    "topic": "Avoid judging other devotees",
+    "keywords": [
+      "judgment",
+      "sects",
+      "attire",
+      "devotees",
+      "criticism"
+    ],
+    "teaching": "Judging devotees based on their sect, appearance, or spiritual practices is a form of ignorance. A genuine seeker remains focused on personal devotion rather than evaluating the worthiness of others."
+  },
+  {
+    "id": "12_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What does Maharaj ji say when seekers judge each other based on sect and attire?",
+    "category": "Bhakti",
+    "topic": "See God in everyone",
+    "keywords": [
+      "God in all",
+      "unity",
+      "compassion",
+      "devotion",
+      "divine presence"
+    ],
+    "teaching": "A true devotee recognizes the presence of the same Supreme Lord within all beings. This vision naturally generates respect, humility, and kindness toward people regardless of their beliefs or conduct."
+  },
+  {
+    "id": "12_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What does Maharaj ji say when seekers judge each other based on sect and attire?",
+    "category": "Guru",
+    "topic": "Respect all paths while following your own",
+    "keywords": [
+      "Guru",
+      "path",
+      "faith",
+      "respect",
+      "devotion"
+    ],
+    "teaching": "A seeker should remain fully committed to the path given by their Guru while simultaneously respecting other genuine spiritual paths. Confidence in one's own path should never become contempt for another's."
+  },
+  {
+    "id": "12_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What does Maharaj ji say when seekers judge each other based on sect and attire?",
+    "category": "Mind Control",
+    "topic": "Purifying the intellect",
+    "keywords": [
+      "Naam Jap",
+      "Satsang",
+      "purification",
+      "intellect",
+      "mind"
+    ],
+    "teaching": "The tendency to judge others arises from impurities within the mind. Regular chanting of God's name and association with genuine saints gradually purify the intellect and remove these tendencies."
+  }
+],
+[
+  {
+    "id": "13_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Maharaj ji explains that stubbornness will achieve nothing",
+    "category": "Sharanagati",
+    "topic": "Why spiritual stubbornness fails",
+    "keywords": [
+      "stubbornness",
+      "ego",
+      "penance",
+      "God",
+      "devotion"
+    ],
+    "teaching": "Attempting to force God through extreme vows or self-imposed hardships reflects ego rather than devotion. Spiritual realization cannot be obtained through coercion or emotional bargaining with God."
+  },
+  {
+    "id": "13_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Maharaj ji explains that stubbornness will achieve nothing",
+    "category": "Sharanagati",
+    "topic": "Helplessness is the real key",
+    "keywords": [
+      "helplessness",
+      "dependence",
+      "grace",
+      "surrender",
+      "faith"
+    ],
+    "teaching": "The devotee progresses spiritually by acknowledging personal helplessness and depending entirely upon God's grace. Genuine surrender opens the heart to divine assistance."
+  },
+  {
+    "id": "13_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Maharaj ji explains that stubbornness will achieve nothing",
+    "category": "Sharanagati",
+    "topic": "Let God handle your flaws",
+    "keywords": [
+      "lust",
+      "anger",
+      "greed",
+      "purification",
+      "God's grace"
+    ],
+    "teaching": "Instead of becoming overwhelmed by personal shortcomings, seekers should offer their weaknesses to God and continue remembering Him. Divine grace gradually removes inner impurities."
+  },
+  {
+    "id": "13_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Maharaj ji explains that stubbornness will achieve nothing",
+    "category": "Naam Japa",
+    "topic": "The privilege of Kaliyuga",
+    "keywords": [
+      "Kaliyuga",
+      "holy name",
+      "chanting",
+      "spiritual practice",
+      "devotion"
+    ],
+    "teaching": "In the present age, sincere chanting of the holy name provides spiritual benefits that previously required severe austerities and prolonged meditation. The path of devotion has been made simple and accessible."
+  }
+],
+[
+  {
+    "id": "14_0",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "Spiritual Philosophy",
+    "topic": "Understanding our true identity",
+    "keywords": [
+      "soul",
+      "identity",
+      "God",
+      "self",
+      "spiritual knowledge"
+    ],
+    "teaching": "Every soul is an eternal and inseparable part of the Supreme Lord. Suffering and confusion arise when a person identifies exclusively with the body and mind instead of recognizing their spiritual nature."
+  },
+  {
+    "id": "14_1",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "Spiritual Philosophy",
+    "topic": "The soul as God's perfect fragment",
+    "keywords": [
+      "soul",
+      "God",
+      "divinity",
+      "fragment",
+      "spiritual nature"
+    ],
+    "teaching": "Just as a spoonful of Ganges water remains Ganges water, every soul remains divine in essence because it originates from the Supreme Lord. Separation is experienced only because of ignorance and bodily identification."
+  },
+  {
+    "id": "14_2",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "Detachment",
+    "topic": "Play your worldly role like an actor",
+    "keywords": [
+      "actor",
+      "duties",
+      "detachment",
+      "student",
+      "worldly roles"
+    ],
+    "teaching": "A person should perform worldly responsibilities sincerely while remembering that these roles are temporary. Like an actor who performs a character without forgetting their true identity, a seeker fulfills duties without becoming attached to them."
+  },
+  {
+    "id": "14_3",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "Dharma",
+    "topic": "Duty leads to spiritual knowledge",
+    "keywords": [
+      "duty",
+      "karma",
+      "knowledge",
+      "ego",
+      "God remembrance"
+    ],
+    "teaching": "Performing righteous duties while maintaining remembrance of God gradually destroys ego and prepares the mind for genuine spiritual wisdom and realization."
+  },
+  {
+    "id": "14_4",
+    "source": "Premanand Maharaj",
+    "video_title": "When a college student asked Maharaj ji question after question",
+    "category": "God Realization",
+    "topic": "The ultimate destination",
+    "keywords": [
+      "God realization",
+      "awakening",
+      "liberation",
+      "destination",
+      "self-realization"
+    ],
+    "teaching": "The final goal of spiritual life is not traveling to another physical realm but awakening from the illusion of material identity and realizing one's eternal relationship with God."
+  }
+],
+[
+  {
+    "id": "15_0",
+    "source": "Premanand Maharaj",
+    "video_title": "I feel scared alone at night, it feels like someone is standing behind me, what should I do?",
+    "category": "Faith and Devotion",
+    "topic": "Overcoming fear through faith",
+    "keywords": [
+      "fear",
+      "darkness",
+      "anxiety",
+      "faith",
+      "God's protection"
+    ],
+    "teaching": "A devotee is never truly alone because God is present everywhere. Feelings of fear, unseen presences, or supernatural threats are often projections of the mind. Strengthening faith and remembrance of God helps dissolve these fears."
+  },
+  {
+    "id": "15_1",
+    "source": "Premanand Maharaj",
+    "video_title": "I feel scared alone at night, it feels like someone is standing behind me, what should I do?",
+    "category": "Bhakti",
+    "topic": "The power of Narasimha Stotram",
+    "keywords": [
+      "Narasimha Stotram",
+      "fearlessness",
+      "prayer",
+      "protection",
+      "courage"
+    ],
+    "teaching": "Reciting the Narasimha Stotram with faith is presented as a powerful spiritual remedy for fear and anxiety. It strengthens courage and deepens the seeker's sense of divine protection."
+  },
+  {
+    "id": "15_2",
+    "source": "Premanand Maharaj",
+    "video_title": "I feel scared alone at night, it feels like someone is standing behind me, what should I do?",
+    "category": "Naam Japa",
+    "topic": "God's form is hidden within His name",
+    "keywords": [
+      "holy name",
+      "Naam Jap",
+      "God's form",
+      "chanting",
+      "divine realization"
+    ],
+    "teaching": "The divine name contains the full presence of God. Continuous chanting gradually purifies the heart and mind, eventually allowing the seeker to experience deeper awareness of God's presence."
+  },
+  {
+    "id": "15_3",
+    "source": "Premanand Maharaj",
+    "video_title": "I feel scared alone at night, it feels like someone is standing behind me, what should I do?",
+    "category": "Bhakti",
+    "topic": "The value of desperate yearning",
+    "keywords": [
+      "yearning",
+      "longing",
+      "divine vision",
+      "devotion",
+      "God"
+    ],
+    "teaching": "Intense longing and heartfelt yearning for God are regarded as signs of advanced devotion. When a seeker's desire for divine realization becomes overwhelming, they move closer to experiencing God's presence."
+  }
+],
+[
+  {
+    "id": "16_0",
+    "source": "Premanand Maharaj",
+    "video_title": "I try everything but still make mistakes, I have crores of debt, what should I do?",
+    "category": "Karma",
+    "topic": "No magical shortcuts for consequences",
+    "keywords": [
+      "karma",
+      "debt",
+      "responsibility",
+      "actions",
+      "consequences"
+    ],
+    "teaching": "Financial difficulties arise from past decisions and circumstances that must be addressed realistically. Spirituality is not intended as a magical solution to erase worldly consequences but as a source of wisdom and strength to face them."
+  },
+  {
+    "id": "16_1",
+    "source": "Premanand Maharaj",
+    "video_title": "I try everything but still make mistakes, I have crores of debt, what should I do?",
+    "category": "Practical Wisdom",
+    "topic": "Practical financial discipline",
+    "keywords": [
+      "debt",
+      "expenses",
+      "budgeting",
+      "discipline",
+      "financial recovery"
+    ],
+    "teaching": "Escaping debt requires practical measures such as reducing expenses, avoiding unnecessary borrowing, living within one's means, and steadily repaying obligations through honest effort."
+  },
+  {
+    "id": "16_2",
+    "source": "Premanand Maharaj",
+    "video_title": "I try everything but still make mistakes, I have crores of debt, what should I do?",
+    "category": "Naam Japa",
+    "topic": "The ultimate debt relief",
+    "keywords": [
+      "spiritual debt",
+      "holy name",
+      "liberation",
+      "devotion",
+      "God"
+    ],
+    "teaching": "While chanting may not instantly remove financial obligations, devotion to God is said to free the soul from deeper spiritual debts accumulated across many lifetimes."
+  },
+  {
+    "id": "16_3",
+    "source": "Premanand Maharaj",
+    "video_title": "I try everything but still make mistakes, I have crores of debt, what should I do?",
+    "category": "Faith and Devotion",
+    "topic": "Inner strength during adversity",
+    "keywords": [
+      "adversity",
+      "strength",
+      "hope",
+      "God's grace",
+      "resilience"
+    ],
+    "teaching": "Faith in God provides emotional stability and resilience during difficult times. Divine remembrance helps a person avoid despair and discover practical pathways toward improvement."
+  }
+],
+[
+  {
+    "id": "17_0",
+    "source": "Premanand Maharaj",
+    "video_title": "You made me a Superstar from Zero, people come from far away",
+    "category": "Humility",
+    "topic": "Beware of spiritual pride",
+    "keywords": [
+      "ego",
+      "pride",
+      "humility",
+      "spiritual progress",
+      "devotion"
+    ],
+    "teaching": "Success in overcoming addictions or developing virtues should not become a source of pride. Spiritual arrogance can quickly undermine genuine progress and distance a person from humility."
+  },
+  {
+    "id": "17_1",
+    "source": "Premanand Maharaj",
+    "video_title": "You made me a Superstar from Zero, people come from far away",
+    "category": "Guru",
+    "topic": "You are only the instrument",
+    "keywords": [
+      "instrument",
+      "Guru",
+      "God",
+      "grace",
+      "service"
+    ],
+    "teaching": "Any positive transformation should be attributed to God's grace and guidance. The devotee should see themselves as an instrument through which divine power operates rather than the source of success."
+  },
+  {
+    "id": "17_2",
+    "source": "Premanand Maharaj",
+    "video_title": "You made me a Superstar from Zero, people come from far away",
+    "category": "Grihastha Dharma",
+    "topic": "See God in everyone",
+    "keywords": [
+      "family",
+      "service",
+      "God in all",
+      "respect",
+      "devotion"
+    ],
+    "teaching": "True devotion extends beyond temple worship. A devotee should recognize God's presence in family members and express devotion through love, respect, and responsible conduct toward them."
+  },
+  {
+    "id": "17_3",
+    "source": "Premanand Maharaj",
+    "video_title": "You made me a Superstar from Zero, people come from far away",
+    "category": "Sattvic Living",
+    "topic": "Purity of diet and actions",
+    "keywords": [
+      "sattvic diet",
+      "purity",
+      "non-violence",
+      "intoxicants",
+      "discipline"
+    ],
+    "teaching": "A pure lifestyle, including a sattvic diet and avoidance of intoxicants, supports spiritual growth. Such habits strengthen the mind, improve clarity, and reinforce devotional practices."
+  }
+],
+[
+  {
+    "id": "18_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Why is everything going wrong since I started chanting the Holy Name?",
+    "category": "Karma",
+    "topic": "Understanding the karma analogy",
+    "keywords": [
+      "karma",
+      "hardships",
+      "chanting",
+      "cause and effect",
+      "patience"
+    ],
+    "teaching": "Current hardships are often the results of actions performed in the past, while spiritual practices create new positive influences that bear fruit later. Temporary difficulties should not be mistaken as evidence that devotion is ineffective."
+  },
+  {
+    "id": "18_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Why is everything going wrong since I started chanting the Holy Name?",
+    "category": "Faith and Devotion",
+    "topic": "Do not abandon spiritual practice",
+    "keywords": [
+      "perseverance",
+      "faith",
+      "chanting",
+      "devotion",
+      "consistency"
+    ],
+    "teaching": "A seeker should continue devotional practices despite setbacks. Abandoning spiritual discipline during difficult periods can interrupt the long-term benefits that are gradually being cultivated."
+  },
+  {
+    "id": "18_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Why is everything going wrong since I started chanting the Holy Name?",
+    "category": "Spiritual Philosophy",
+    "topic": "Even divine incarnations faced challenges",
+    "keywords": [
+      "Lord Rama",
+      "Lord Krishna",
+      "struggles",
+      "adversity",
+      "life lessons"
+    ],
+    "teaching": "Difficulty and adversity are natural parts of life. Even revered divine incarnations experienced challenges, demonstrating that spiritual life does not guarantee freedom from worldly obstacles."
+  },
+  {
+    "id": "18_3",
+    "source": "Premanand Maharaj",
+    "video_title": "Why is everything going wrong since I started chanting the Holy Name?",
+    "category": "Bhakti",
+    "topic": "Endure present difficulties for future bliss",
+    "keywords": [
+      "patience",
+      "endurance",
+      "bliss",
+      "spiritual rewards",
+      "devotion"
+    ],
+    "teaching": "A devotee should patiently endure temporary suffering while remaining focused on spiritual goals. Consistent devotion eventually produces deeper peace, wisdom, and lasting fulfillment."
+  }
+],
+[
+  {
+    "id": "19_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do if defeated in the fight against oppression, untruth, and corruption?",
+    "category": "Dharma",
+    "topic": "Remaining steadfast on the path of truth",
+    "keywords": [
+      "truth",
+      "dharma",
+      "corruption",
+      "justice",
+      "perseverance"
+    ],
+    "teaching": "A person walking the path of truth and righteousness may experience temporary setbacks, opposition, or apparent defeat. However, these difficulties do not signify failure, as Dharma ultimately prevails over unrighteousness."
+  },
+  {
+    "id": "19_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do if defeated in the fight against oppression, untruth, and corruption?",
+    "category": "Dharma",
+    "topic": "Truth ultimately triumphs",
+    "keywords": [
+      "Pandavas",
+      "Kauravas",
+      "victory",
+      "truth",
+      "righteousness"
+    ],
+    "teaching": "The lives of the Pandavas demonstrate that even prolonged hardship and apparent defeat cannot destroy those aligned with Dharma. Final victory belongs to righteousness, even when the path is difficult."
+  },
+  {
+    "id": "19_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do if defeated in the fight against oppression, untruth, and corruption?",
+    "category": "Karma",
+    "topic": "The illusion of corrupt success",
+    "keywords": [
+      "corruption",
+      "wealth",
+      "illusion",
+      "karma",
+      "downfall"
+    ],
+    "teaching": "The temporary rise of dishonest or corrupt individuals should not be envied. Material success obtained through unrighteous means is unstable and often becomes the cause of future suffering and downfall."
+  },
+  {
+    "id": "19_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What to do if defeated in the fight against oppression, untruth, and corruption?",
+    "category": "Inner Peace",
+    "topic": "Peace is greater than wealth",
+    "keywords": [
+      "peace",
+      "fearlessness",
+      "contentment",
+      "wealth",
+      "conscience"
+    ],
+    "teaching": "A righteous person may possess fewer material comforts, yet enjoys peace of mind and freedom from fear. Wealth acquired through wrongdoing often brings anxiety, guilt, and inner unrest."
+  }
+],
+[
+  {
+    "id": "20_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What was the state of the great King Janaka, and how can we attain it?",
+    "category": "Spiritual Philosophy",
+    "topic": "Understanding the state of King Janaka",
+    "keywords": [
+      "King Janaka",
+      "detachment",
+      "wisdom",
+      "enlightenment",
+      "liberation"
+    ],
+    "teaching": "King Janaka is presented as an extraordinary embodiment of spiritual wisdom whose state cannot be easily compared to that of ordinary karma-bound individuals. His life serves as an inspiration rather than a directly replicable standard."
+  },
+  {
+    "id": "20_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What was the state of the great King Janaka, and how can we attain it?",
+    "category": "Saints and Exemplars",
+    "topic": "Janaka as an ideal rather than an ordinary person",
+    "keywords": [
+      "Janaka",
+      "Mira Bai",
+      "Prahlad",
+      "saints",
+      "siddha"
+    ],
+    "teaching": "Highly realized figures such as King Janaka, Prahlad, and Mira Bai are regarded as spiritually perfected beings. Rather than attempting to imitate their exact state, seekers should seek inspiration and grace from their examples."
+  },
+  {
+    "id": "20_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What was the state of the great King Janaka, and how can we attain it?",
+    "category": "Detachment",
+    "topic": "Praying for inner detachment",
+    "keywords": [
+      "detachment",
+      "worldly relations",
+      "devotion",
+      "grace",
+      "nirlipt"
+    ],
+    "teaching": "A seeker should strive to remain internally detached while fulfilling worldly responsibilities. Genuine detachment means serving and loving others without becoming spiritually bound by attachment."
+  },
+  {
+    "id": "20_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What was the state of the great King Janaka, and how can we attain it?",
+    "category": "Spiritual Philosophy",
+    "topic": "The veil of Maya",
+    "keywords": [
+      "Maya",
+      "saints",
+      "recognition",
+      "illusion",
+      "wisdom"
+    ],
+    "teaching": "People often fail to recognize the greatness of elevated saints during their lifetime because Maya obscures spiritual perception. Their significance is frequently appreciated only after they leave the world."
+  }
+],
+[
+  {
+    "id": "21_0",
+    "source": "Premanand Maharaj",
+    "video_title": "If a prisoner knows their time of death, can they attain God through chanting?",
+    "category": "Naam Japa",
+    "topic": "Preparing for the final moment",
+    "keywords": [
+      "death",
+      "chanting",
+      "remembrance",
+      "God",
+      "spiritual preparation"
+    ],
+    "teaching": "Because no one knows when death will arrive, the safest spiritual approach is to cultivate constant remembrance of God. Continuous chanting ensures that devotion naturally arises at the final moment."
+  },
+  {
+    "id": "21_1",
+    "source": "Premanand Maharaj",
+    "video_title": "If a prisoner knows their time of death, can they attain God through chanting?",
+    "category": "Karma",
+    "topic": "Fear obstructs spiritual focus",
+    "keywords": [
+      "fear",
+      "death",
+      "karma",
+      "mind",
+      "concentration"
+    ],
+    "teaching": "A mind overwhelmed by fear, guilt, and anxiety struggles to remain focused on God. Spiritual concentration becomes difficult when unresolved consequences of past actions dominate awareness."
+  },
+  {
+    "id": "21_2",
+    "source": "Premanand Maharaj",
+    "video_title": "If a prisoner knows their time of death, can they attain God through chanting?",
+    "category": "Naam Japa",
+    "topic": "Chant always rather than waiting",
+    "keywords": [
+      "holy name",
+      "practice",
+      "death",
+      "devotion",
+      "consistency"
+    ],
+    "teaching": "Seeking God only at the final moment is uncertain because death can arrive unexpectedly. A life of regular chanting prepares the mind to remain connected with God regardless of when death occurs."
+  },
+  {
+    "id": "21_3",
+    "source": "Premanand Maharaj",
+    "video_title": "If a prisoner knows their time of death, can they attain God through chanting?",
+    "category": "Repentance",
+    "topic": "Acknowledging responsibility for actions",
+    "keywords": [
+      "sin",
+      "responsibility",
+      "repentance",
+      "forgiveness",
+      "self-awareness"
+    ],
+    "teaching": "Spiritual growth requires honest acknowledgment of one's actions rather than excusing wrongdoing. Genuine repentance, reform, and surrender to God create the foundation for inner transformation."
+  }
+],
+[
+  {
+    "id": "22_0",
+    "source": "Premanand Maharaj",
+    "video_title": "When children are scolded, they say, 'Meet me outside, we'll see.'",
+    "category": "Practical Wisdom",
+    "topic": "Navigating challenges as a teacher",
+    "keywords": [
+      "teacher",
+      "discipline",
+      "students",
+      "education",
+      "Kaliyuga"
+    ],
+    "teaching": "Teachers should continue guiding students with a balanced combination of care and discipline. However, when faced with excessive hostility or threats, personal safety and wisdom should take precedence over confrontation."
+  },
+  {
+    "id": "22_1",
+    "source": "Premanand Maharaj",
+    "video_title": "When children are scolded, they say, 'Meet me outside, we'll see.'",
+    "category": "Practical Wisdom",
+    "topic": "Balancing love and discipline",
+    "keywords": [
+      "discipline",
+      "love",
+      "education",
+      "guidance",
+      "responsibility"
+    ],
+    "teaching": "Effective teaching requires both kindness and firmness. Excessive harshness can be harmful, while complete absence of discipline prevents meaningful learning and character development."
+  },
+  {
+    "id": "22_2",
+    "source": "Premanand Maharaj",
+    "video_title": "When children are scolded, they say, 'Meet me outside, we'll see.'",
+    "category": "Spiritual Conduct",
+    "topic": "Avoid spiritual hypocrisy",
+    "keywords": [
+      "hypocrisy",
+      "conduct",
+      "devotion",
+      "purity",
+      "integrity"
+    ],
+    "teaching": "Spiritual advancement requires alignment between beliefs and actions. Claiming devotion while knowingly engaging in harmful or unethical behavior weakens sincerity and slows spiritual growth."
+  },
+  {
+    "id": "22_3",
+    "source": "Premanand Maharaj",
+    "video_title": "When children are scolded, they say, 'Meet me outside, we'll see.'",
+    "category": "Bhakti",
+    "topic": "Steady progress like the turtle",
+    "keywords": [
+      "turtle",
+      "consistency",
+      "devotion",
+      "discipline",
+      "progress"
+    ],
+    "teaching": "Spiritual growth is best achieved through steady and consistent effort. A devotee should avoid cycles of intense enthusiasm followed by long periods of neglect, choosing instead a stable path of continuous progress."
+  }
+],
+[
+  {
+    "id": "23_0",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Kanthi Mala be put on someone at the time of death?",
+    "category": "Death and Liberation",
+    "topic": "Spiritual support at the final moment",
+    "keywords": [
+      "death",
+      "Kanthi Mala",
+      "Tulsi",
+      "liberation",
+      "final moments"
+    ],
+    "teaching": "A dying person can be spiritually supported through sacred practices such as placing a Tulsi Kanthi around their neck, giving holy water, applying sacred dust, and helping them hear or remember God's name. These acts are regarded as highly auspicious at the time of death."
+  },
+  {
+    "id": "23_1",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Kanthi Mala be put on someone at the time of death?",
+    "category": "Death and Liberation",
+    "topic": "Grace at the final moment",
+    "keywords": [
+      "grace",
+      "holy name",
+      "charanamrit",
+      "Tulsi",
+      "salvation"
+    ],
+    "teaching": "Receiving sacred symbols and divine remembrance at the final moment is described as a rare spiritual blessing. Such opportunities are believed to greatly assist the soul's spiritual welfare regardless of past circumstances."
+  },
+  {
+    "id": "23_2",
+    "source": "Premanand Maharaj",
+    "video_title": "Can a Kanthi Mala be put on someone at the time of death?",
+    "category": "Spiritual Traditions",
+    "topic": "Respectful handling of sacred items",
+    "keywords": [
+      "mala",
+      "altar",
+      "deities",
+      "sacred objects",
+      "tradition"
+    ],
+    "teaching": "Sacred items used in devotional worship should be treated with respect after a devotee's passing. If there is no one available to continue the worship, traditional methods of respectful disposal may be followed."
+  }
+],
+[
+  {
+    "id": "24_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the difference between experiencing God in meditation/dreams and true God-realization?",
+    "category": "God Realization",
+    "topic": "Temporary experiences versus realization",
+    "keywords": [
+      "meditation",
+      "dreams",
+      "God",
+      "realization",
+      "spiritual experiences"
+    ],
+    "teaching": "Experiences of God during meditation or dreams can inspire and encourage a seeker, but they are temporary and dependent on the current state of the mind. True God-realization is a deeper and more permanent transformation."
+  },
+  {
+    "id": "24_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the difference between experiencing God in meditation/dreams and true God-realization?",
+    "category": "God Realization",
+    "topic": "Meditation and dreams as spiritual encouragement",
+    "keywords": [
+      "dreams",
+      "meditation",
+      "grace",
+      "encouragement",
+      "devotion"
+    ],
+    "teaching": "Spiritual visions experienced in dreams or meditation are presented as acts of divine encouragement. They strengthen faith and motivate seekers to continue their spiritual journey."
+  },
+  {
+    "id": "24_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the difference between experiencing God in meditation/dreams and true God-realization?",
+    "category": "God Realization",
+    "topic": "Realization dissolves ego and duality",
+    "keywords": [
+      "ego",
+      "duality",
+      "realization",
+      "awakening",
+      "oneness"
+    ],
+    "teaching": "True God-realization transforms a person's entire perception. The sense of separate ego diminishes, and the realized soul experiences an unbroken awareness of the divine presence everywhere."
+  },
+  {
+    "id": "24_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the difference between experiencing God in meditation/dreams and true God-realization?",
+    "category": "Bhakti",
+    "topic": "The supreme attraction of God's form",
+    "keywords": [
+      "God's form",
+      "beauty",
+      "devotion",
+      "love",
+      "divine attraction"
+    ],
+    "teaching": "The personal form of God is described as possessing unparalleled beauty and attraction. The experience of divine love is presented as so powerful that it captivates even highly advanced spiritual seekers."
+  }
+],
+[
+  {
+    "id": "25_0",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the agony of true love for God? What happened when a saint brought a prostitute to his hut?",
+    "category": "Bhakti",
+    "topic": "The agony of divine longing",
+    "keywords": [
+      "Virah",
+      "longing",
+      "love for God",
+      "devotion",
+      "yearning"
+    ],
+    "teaching": "Deep love for God creates an intense longing known as Virah. In this state, worldly pleasures lose their attraction, and the heart remains continuously absorbed in the desire for divine union."
+  },
+  {
+    "id": "25_1",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the agony of true love for God? What happened when a saint brought a prostitute to his hut?",
+    "category": "Saints and Exemplars",
+    "topic": "The story of Krishnadas and the dancer",
+    "keywords": [
+      "Krishnadas",
+      "Shrinathji",
+      "devotion",
+      "transformation",
+      "saint"
+    ],
+    "teaching": "The story illustrates how genuine devotion focuses on bringing souls closer to God rather than judging them by their past actions or social status. Spiritual transformation becomes possible through contact with divine grace."
+  },
+  {
+    "id": "25_2",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the agony of true love for God? What happened when a saint brought a prostitute to his hut?",
+    "category": "Bhakti",
+    "topic": "The overwhelming beauty of God",
+    "keywords": [
+      "beauty",
+      "Shrinathji",
+      "divine vision",
+      "bliss",
+      "love"
+    ],
+    "teaching": "God's beauty is described as infinitely captivating and beyond ordinary experience. Divine encounters are portrayed as overwhelming manifestations of spiritual bliss and attraction."
+  },
+  {
+    "id": "25_3",
+    "source": "Premanand Maharaj",
+    "video_title": "What is the agony of true love for God? What happened when a saint brought a prostitute to his hut?",
+    "category": "Spiritual Practice",
+    "topic": "Preparing the heart for divine bliss",
+    "keywords": [
+      "spiritual growth",
+      "devotion",
+      "practice",
+      "heart",
+      "bliss"
+    ],
+    "teaching": "Regular spiritual practice gradually strengthens the seeker's capacity to experience deeper levels of devotion and divine joy. The heart becomes increasingly capable of receiving and sustaining spiritual experiences."
+  }
+]
+]
