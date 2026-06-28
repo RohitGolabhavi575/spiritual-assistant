@@ -24,9 +24,7 @@ Instead of relying solely on a Large Language Model (LLM), the assistant retriev
 
 <img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/367f4a32-1792-4aaa-96be-ebc88b792b8c" />
 <img width="960" height="505" alt="Screenshot 2026-06-28 223453" src="https://github.com/user-attachments/assets/53025248-5c1b-4d5e-8d00-7159403b8e33" />
-<img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/367f4a32-1792-4aaa-96be-ebc88b792b8c" />
-<img width="960" height="505" alt="Screenshot 2026-06-28 223453" src="https://github.com/user-attachments/assets/53025248-5c1b-4d5e-8d00-7159403b8e33" />
-<img width="959" height="509" alt="image" src="https://github.com/user-attachments/assets/f5f1b30f-2045-4ae0-a8f9-2c3ffc060f62" />
+<img width="960" height="509" alt="Screenshot 2026-06-23 231926" src="https://github.com/user-attachments/assets/2b2b939b-093a-483f-9e2f-e46a5c6f9b27" />
 <img width="959" height="509" alt="image" src="https://github.com/user-attachments/assets/f5f1b30f-2045-4ae0-a8f9-2c3ffc060f62" />
 
 ## Project Architecture
